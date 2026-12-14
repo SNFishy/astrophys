@@ -1,5 +1,5 @@
 ---
-cssclasses: ["oc-wide", "oc-site", "oc-refcards"]
+cssclasses: ["oc-wide", "oc-site", "oc-datasheet"]
 tags: ["oc/databook"]
 ---
 

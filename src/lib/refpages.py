@@ -14,7 +14,7 @@ def _ref(title, kind, folder_lede):
 
 
 def _sheet(title, lede_txt, body, label):
-    return join(fm(["oc-wide", "oc-site", "oc-refcards"], ["oc/datasheet"]), site("Look Up"),
+    return join(fm(["oc-wide", "oc-site", "oc-datasheet"], ["oc/datasheet"]), site("Look Up"),
                 back([["00 Home", "⌂ Home"], ["Look Up", "Look Up"], [None, title]]), subnav(SUB["Look Up"], label),
                 f"# {title}", lede(lede_txt),
                 about("Values are rounded for exam use. Physical constants: CODATA 2018 recommended values (NIST). Planetary data: NASA planetary fact sheets (public domain). Cosmological parameters: Planck 2018, rounded. Star and galaxy values are approximate and arranged for this site. Formulae are the ones this course uses; each links to the chapter where it is taught."),
@@ -77,7 +77,7 @@ def planet_page():
 
 
 def _book(title, lede_txt, body, label):
-    return join(fm(["oc-wide", "oc-site", "oc-refcards"], ["oc/databook"]), site("Look Up"),
+    return join(fm(["oc-wide", "oc-site", "oc-datasheet"], ["oc/databook"]), site("Look Up"),
                 back([["00 Home", "⌂ Home"], ["Look Up", "Look Up"], ["Data Book", "Data Book"], [None, title]]), subnav(SUB["Data Book"], label),
                 f"# {title}", lede(lede_txt),
                 about("Values are rounded and approximate, collected for revision. Constants: CODATA 2018 (NIST). Planets: NASA planetary fact sheets. Cosmology: Planck 2018, rounded. Star and galaxy values are typical published figures, arranged for this site."),
