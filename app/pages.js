@@ -154,6 +154,16 @@
       const obs = card("Bring your Obsidian progress", "oc-set-obs");
       obs.createEl("p", { text: "In your Obsidian vault, open the page “Export progress for the website” and press Export. It saves a file called AstroPhys progress export.json in the vault folder. Import that file above, once on any device (sync carries it to the rest)." });
 
+      // --- desktop and phone apps
+      const dk = card("Get the app", "oc-set-app");
+      if (/AstroPhysDesktop/.test(navigator.userAgent)) dk.createEl("p", { text: "You're using the AstroPhys desktop app. It updates itself from the website every time it starts." });
+      else {
+        dk.createEl("p", { text: "Download AstroPhys for Windows or Mac. It runs in its own window, works offline and uses the same cloud sync as the website." });
+        const dr = dk.createDiv({ cls: "oc-set-row" });
+        dr.createEl("a", { cls: "oc-btn", text: "Windows and Mac downloads", href: "https://github.com/SNFishy/astrophys/releases/tag/astrophys-desktop", attr: { target: "_blank", rel: "noreferrer" } });
+        dk.createEl("p", { cls: "oc-set-hint", text: "iPhone and iPad: open this site in Safari, tap Share, then Add to Home Screen. Android: open the browser menu and choose Install app." });
+      }
+
       // --- about
       const ab = card("About", "oc-set-about");
       ab.createEl("p", { cls: "oc-set-hint", text: `Site built ${V.man.built} · content ${V.man.v} · app ${V.man.app}. Notes, questions and papers written for this site in plain words from Winn (Introduction to Astrophysics), the Open University Introduction to Astrophysics and Cosmology and Longair (High Energy Astrophysics); nothing is copied from them. Planetary data: NASA fact sheets (public domain). Constants: CODATA 2018. Cosmology: Planck 2018. Your progress is never part of a site update, so updates can't remove it.` });
