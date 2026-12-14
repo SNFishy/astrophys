@@ -21,6 +21,11 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Prog
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/syncnote")
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/decks", {silent: true})
 ```
 

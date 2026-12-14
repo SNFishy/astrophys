@@ -45,7 +45,7 @@ create index if not exists progress_updated on public.progress (user_id, updated
       const c = this.config(); if (!c) { this.set("off"); return null; }
       if (this.client) return this.client;
       await this.loadLib();
-      this.client = window.supabase.createClient(c.url, c.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "sb-astrophys-auth" } });
+      this.client = window.supabase.createClient(c.url, c.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "sb-orgchem-auth" } });
       const { data } = await this.client.auth.getSession();
       this.user = data && data.session ? data.session.user : null;
       this.client.auth.onAuthStateChange((ev, session) => { this.user = session ? session.user : null; if (ev === "SIGNED_IN") this.syncNow(); });

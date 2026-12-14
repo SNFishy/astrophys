@@ -18,7 +18,7 @@
   const header = (el, title, crumb) => {
     el.innerHTML = `<div class="el-div"><div class="callout" data-callout="site"><div class="callout-content"><p>
       <a class="internal-link" data-href="00 Home" href="#/00 Home">✦ AstroPhys</a>
-      <a class="internal-link" data-href="Search" href="#/Search">Search chapters, reagents, molecules…</a>
+      <a class="internal-link" data-href="Search" href="#/Search">Search chapters, equations, objects…</a>
       <a class="internal-link" data-href="Chapters" href="#/Chapters">Chapters</a>
       <a class="internal-link" data-href="Trainers" href="#/Trainers">Trainers</a>
       <a class="internal-link" data-href="Look Up" href="#/Look Up">Look Up</a>
@@ -58,26 +58,8 @@
       const c = Store.counts();
       const card = (title, cls) => { const s = wrap.createDiv({ cls: "oc-set-card " + (cls || "") }); s.createEl("h2", { text: title }); return s; };
 
-      // --- install
-      const ins = card("Install the app", "oc-set-install");
-      if (isStandalone()) ins.createEl("p", { text: "You're using the installed app. It opens in its own window and works offline for every page you've visited." });
-      else {
-        ins.createEl("p", { text: "Install AstroPhys so it opens in its own window from your desktop, Start menu or home screen, like a normal app." });
-        const row = ins.createDiv({ cls: "oc-set-row" });
-        const b = row.createEl("button", { cls: "oc-btn", text: "Install app" });
-        b.onclick = async () => {
-          if (installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === "accepted") { installEvt = null; b.textContent = "Installed ✓"; b.disabled = true; } }
-          else new Notice(/iPhone|iPad/.test(navigator.userAgent) ? "On iPhone: tap the Share button in Safari, then Add to Home Screen." : "Use your browser's menu: Install AstroPhys (Chrome/Edge: the install icon at the right of the address bar). On iPhone: Share, then Add to Home Screen.", 9000);
-        };
-        row.createSpan({ cls: "oc-set-hint", text: /iPhone|iPad/.test(navigator.userAgent) ? "iPhone: Share → Add to Home Screen" : "Chrome or Edge on Windows, Android and Mac" });
-      }
-      const off = ins.createDiv({ cls: "oc-set-row" });
-      const ob = off.createEl("button", { cls: "oc-btn is-quiet", text: "Save every page for offline" });
-      const os = off.createSpan({ cls: "oc-set-hint", text: "Downloads the whole site (about 200 MB) so it all works with no internet." });
-      ob.onclick = () => window.OCOffline ? window.OCOffline.all(ob, os) : new Notice("Offline saving needs the installed site (https).");
-
       // --- sync
-      const sy = card("Sync between devices", "oc-set-sync");
+      const sy = card("Sync across devices", "oc-set-sync");
       const cfg = Sync.config();
       const st = sy.createEl("p", { cls: "oc-set-status" });
       const paint = () => { st.innerHTML = `<i class="oc-syncdot ${Sync.state === "ok" ? "is-ok" : Sync.state === "err" ? "is-err" : Sync.state === "busy" ? "is-busy" : ""}"></i> ${esc(!cfg ? "Not set up yet. Progress is saved on this device." : !Sync.user ? "Set up. Sign in to sync this device." : (Sync.msg || "Signed in") + " · " + (Sync.user.email || ""))}`; };
@@ -111,7 +93,7 @@
           };
           f.onsubmit = e => { e.preventDefault(); go(false); };
           bu.onclick = () => go(true);
-          sy.createEl("p", { cls: "oc-set-hint", text: "Use the same account on your laptop and phone. Your progress is only readable by you." });
+          sy.createEl("p", { cls: "oc-set-hint", text: "Sign in with the same account on your laptop, phone and the desktop app and your progress follows you. It is the same account as OrgChem and Crystal Forge, so if you are signed in there you are signed in here. Your progress is only readable by you." });
         } else {
           const row = sy.createDiv({ cls: "oc-set-row" });
           row.createEl("button", { cls: "oc-btn", text: "Sync now" }).onclick = async () => { await Sync.syncNow(); paint(); };
@@ -122,6 +104,24 @@
         d.createEl("summary", { text: "Change sync project" });
         d.createEl("button", { cls: "oc-btn is-quiet", text: "Forget this Supabase project on this device" }).onclick = () => { Sync.setConfig(null); window.OC.rerender(); };
       }
+
+      // --- install
+      const ins = card("Install the app", "oc-set-install");
+      if (isStandalone()) ins.createEl("p", { text: "You're using the installed app. It opens in its own window and works offline for every page you've visited." });
+      else {
+        ins.createEl("p", { text: "Install AstroPhys so it opens in its own window from your desktop, Start menu or home screen, like a normal app." });
+        const row = ins.createDiv({ cls: "oc-set-row" });
+        const b = row.createEl("button", { cls: "oc-btn", text: "Install app" });
+        b.onclick = async () => {
+          if (installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === "accepted") { installEvt = null; b.textContent = "Installed ✓"; b.disabled = true; } }
+          else new Notice(/iPhone|iPad/.test(navigator.userAgent) ? "On iPhone: tap the Share button in Safari, then Add to Home Screen." : "Use your browser's menu: Install AstroPhys (Chrome/Edge: the install icon at the right of the address bar). On iPhone: Share, then Add to Home Screen.", 9000);
+        };
+        row.createSpan({ cls: "oc-set-hint", text: /iPhone|iPad/.test(navigator.userAgent) ? "iPhone: Share → Add to Home Screen" : "Chrome or Edge on Windows, Android and Mac" });
+      }
+      const off = ins.createDiv({ cls: "oc-set-row" });
+      const ob = off.createEl("button", { cls: "oc-btn is-quiet", text: "Save every page for offline" });
+      const os = off.createSpan({ cls: "oc-set-hint", text: "Downloads the whole site (about 200 MB) so it all works with no internet." });
+      ob.onclick = () => window.OCOffline ? window.OCOffline.all(ob, os) : new Notice("Offline saving needs the installed site (https).");
 
       // --- backups
       const bk = card("Backups", "oc-set-backups");
@@ -174,7 +174,7 @@
     title: "More",
     async render(el, comp) {
       header(el, "More");
-      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Reference pages and the Data Book"], ["3D Models", "🧊", "Molecules, orbitals, reactions in 3D"], ["Explore", "🔭", "Periodic table, pKa ladder, mind maps"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Practise", "✍️", "Every practice tool"], ["Study Plan", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
+      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Reference pages and the Data Book"], ["3D Models", "🧊", "Orbits, stars and galaxies in 3D"], ["Explore", "🔭", "Labs and chapter mind maps"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Practise", "✍️", "Every practice tool"], ["Study Plan", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
       const g = el.createDiv({ cls: "oc-more-grid" });
       for (const [p, ic, d, nm] of items) {
         const isApp = p.startsWith("!"), a = g.createEl("a", { cls: "oc-more-item" + (isApp ? "" : " internal-link"), href: isApp ? "#" + p : "#/" + p, attr: isApp ? {} : { "data-href": p } });

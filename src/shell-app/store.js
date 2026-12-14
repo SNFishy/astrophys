@@ -39,13 +39,18 @@
   // ---- this site shares its web address with other revision sites, so every key it keeps in localStorage is
   // stored under its own prefix. The vault's tools see plain keys; other sites' keys are invisible here.
   (function () {
-    const NS = "astro:", P = Storage.prototype, L = window.localStorage;
+    // the sign-in (sb-orgchem-auth) is the one exception: it's shared with OrgChem, Crystal Forge and the other
+    // apps on this address, so signing in to any of them signs you in here too
+    const NS = "astro:", SHARED = /^sb-orgchem-auth/, P = Storage.prototype, L = window.localStorage;
     const g = P.getItem, s = P.setItem, r = P.removeItem, k = P.key, c = P.clear;
     const lenDesc = Object.getOwnPropertyDescriptor(P, "length");
     const mine = () => { const out = []; const n = lenDesc.get.call(L); for (let i = 0; i < n; i++) { const x = k.call(L, i); if (x && x.startsWith(NS)) out.push(x.slice(NS.length)); } return out; };
-    P.getItem = function (key) { return this === L ? g.call(this, NS + key) : g.call(this, key); };
-    P.setItem = function (key, v) { return this === L ? s.call(this, NS + key, v) : s.call(this, key, v); };
-    P.removeItem = function (key) { return this === L ? r.call(this, NS + key) : r.call(this, key); };
+    const ns = key => SHARED.test(String(key)) ? String(key) : NS + key;
+    P.getItem = function (key) { return this === L ? g.call(this, ns(key)) : g.call(this, key); };
+    P.setItem = function (key, v) { return this === L ? s.call(this, ns(key), v) : s.call(this, key, v); };
+    P.removeItem = function (key) { return this === L ? r.call(this, ns(key)) : r.call(this, key); };
+    // carry over a sign-in made before the sign-in was shared
+    try { const old = g.call(L, NS + "sb-astrophys-auth"); if (old && !g.call(L, "sb-orgchem-auth")) s.call(L, "sb-orgchem-auth", old); } catch (e) {}
     P.key = function (i) { return this === L ? (mine()[i] ?? null) : k.call(this, i); };
     P.clear = function () { if (this !== L) return c.call(this); for (const x of mine()) r.call(this, NS + x); };
     Object.defineProperty(P, "length", { configurable: true, get() { return this === L ? mine().length : lenDesc.get.call(this); } });

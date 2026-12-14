@@ -133,7 +133,8 @@ async function gmCompute() {
   if (fresh.length) { await ad.write("_Data/badges.json", JSON.stringify(H)); if (!window.__gmToasted) { window.__gmToasted = 1; try { new Notice(`🏅 New: ${fresh.slice(0, 3).join(", ")}${fresh.length > 3 ? " …" : ""}`); } catch (e) {} } }
   const lv = gmLevel(xp);
   const trophies = B.filter(b => b.tier).sort((a, c) => (c.tier + 5 * (c.stars || 0)) - (a.tier + 5 * (a.stars || 0)) || (a.chapter ? 1 : 0) - (c.chapter ? 1 : 0)).slice(0, 5);
-  return { xp, lv, B, A, CH, H, quests, questWeeks, questsDone, season, sprint, toExam, pbs, trophies, cur, hours };
+  const G = { xp, lv, B, A, CH, H, quests, questWeeks, questsDone, season, sprint, toExam, pbs, trophies, cur, hours, xpDay };
+  return G;
 }
 
 async function gmPrestige(key) {

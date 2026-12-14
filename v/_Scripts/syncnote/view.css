@@ -1,0 +1,7 @@
+.sn { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin: 4px 0 14px; border-radius: 14px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); }
+.sn-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--text-faint); }
+.sn.is-on .sn-dot { background: #2dd4bf; box-shadow: 0 0 0 4px rgba(45, 212, 191, .18); } .sn.is-err .sn-dot { background: #fb7185; } .sn.is-off .sn-dot { background: #f5c542; }
+.sn-t { flex: 1; min-width: 0; display: flex; flex-direction: column; } .sn-t small { color: var(--text-muted); font-size: .84em; }
+.sn-b { flex: none; padding: 7px 14px; border-radius: 999px; font-weight: 700; text-decoration: none !important; border: 1px solid var(--background-modifier-border); color: var(--text-normal) !important; }
+.sn-b.is-main { background: var(--ot-accent, #f5c542); color: #111 !important; border-color: transparent; }
+@media (max-width: 560px) { .sn { flex-wrap: wrap; } .sn-b { margin-left: 22px; } }

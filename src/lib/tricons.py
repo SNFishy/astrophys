@@ -1,5 +1,6 @@
 """Line icons (24x24, stroke) for the trainers, so every trainer card has its own symbol."""
 NEW = {
+    "users": '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/>',
     "book": '<path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-5a2 2 0 0 0-2 2"/><path d="M20 4v14h-6"/>',
     "sigma": '<path d="M18 5H6l6 7-6 7h12"/>',
     "omega": '<path d="M4 20h5v-2a7 7 0 1 1 6 0v2h5"/>',
