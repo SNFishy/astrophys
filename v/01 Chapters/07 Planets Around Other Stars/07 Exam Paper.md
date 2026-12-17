@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 7
 page: "paper"
 paper: "CH07"
-marks: 59
+marks: 60
 type: "paper"
 markscheme: "07 Mark Scheme"
 chapters: [7]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Planets Around Other
 
 > [!paper] CH07 · Introduction to Astrophysics practice paper
 > **Chapter 7: Planets Around Other Stars**
-> Time allowed: **1 hour 15 minutes** · Total: **59 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (49 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Planets Around Other
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/07 Planets Around Other Stars/07 Exam Paper.md", "code": "CH07", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/07 Planets Around Other Stars/07 Exam Paper.md", "code": "CH07", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 13], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/07 Planets Around Other Stars/07 Exam Paper.md", "ms": "01 Chapters/07 Planets Around Other Stars/07 Mark Scheme.md", "code": "CH07", "marks": 59})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/07 Planets Around Other Stars/07 Exam Paper.md", "ms": "01 Chapters/07 Planets Around Other Stars/07 Mark Scheme.md", "code": "CH07", "marks": 60})
 ```
 
 
@@ -167,12 +167,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the known exoplanet sample is biased towards hot Jupiters. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the known exoplanet sample is biased towards hot Jupiters. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why close-in exoplanets have nearly circular orbits. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why close-in exoplanets have nearly circular orbits. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> A planet orbits a Sun-like star every 18 days. Estimate its maximum transit duration in hours, using $T \approx (P/\pi)(R_\star/a)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -216,9 +221,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the Doppler signal of an Earth twin is so hard to detect. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the Doppler signal of an Earth twin is so hard to detect. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> What fractional dip in brightness does a Neptune-sized planet (radius 24,622 km) cause when it transits a star of 0.2 $R_\odot$? <span class="xm">[2]</span>
@@ -229,6 +234,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> Estimate the distance of the habitable zone around a star of luminosity 0.11 $L_\odot$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why combining transits with radial velocities is so powerful. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about planets around other stars.
@@ -243,12 +253,22 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why combining transits with radial velocities is so powerful. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why transit surveys must watch many stars at once. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why transit surveys must watch many stars at once. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the Doppler method gives only a lower limit on the planet's mass. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Explain why the Solar System's circular, coplanar orbits point to formation in a disc. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why hot Jupiters challenged core accretion theory. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

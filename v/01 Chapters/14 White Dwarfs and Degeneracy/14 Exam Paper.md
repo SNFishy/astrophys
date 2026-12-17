@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 14
 page: "paper"
 paper: "CH14"
-marks: 61
+marks: 58
 type: "paper"
 markscheme: "14 Mark Scheme"
 chapters: [14]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 White Dwarfs and Deg
 
 > [!paper] CH14 · Introduction to Astrophysics practice paper
 > **Chapter 14: White Dwarfs and Degeneracy**
-> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (48 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 White Dwarfs and Deg
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "code": "CH14", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 13], [13, 12], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "code": "CH14", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 12], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "ms": "01 Chapters/14 White Dwarfs and Degeneracy/14 Mark Scheme.md", "code": "CH14", "marks": 61})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "ms": "01 Chapters/14 White Dwarfs and Degeneracy/14 Mark Scheme.md", "code": "CH14", "marks": 58})
 ```
 
 
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a star's core heats up when fusion stops. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why a star's core heats up when fusion stops. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -204,9 +204,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the non-relativistic degeneracy formula must fail at high densities. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the non-relativistic degeneracy formula must fail at high densities. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">13</span> This question is about white dwarfs and degeneracy.
@@ -248,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how a planetary nebula forms. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how a planetary nebula forms. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

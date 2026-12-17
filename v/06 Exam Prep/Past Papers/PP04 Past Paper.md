@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP04"
-marks: 85
+marks: 83
 type: "paper"
 markscheme: "PP04 Mark Scheme"
 chapters: [2, 3, 4, 8, 9, 10, 13, 14, 16, 17, 18, 19, 23, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP04 Mark 
 
 > [!paper] PP04 · Introduction to Astrophysics practice paper
 > **Past Paper 4 · whole course**
-> Time allowed: **2 hours** · Total: **85 marks**
+> Time allowed: **2 hours** · Total: **83 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP04 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "code": "PP04", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 17], [13, 14], [14, 14], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "code": "PP04", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 15], [14, 14], [15, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP04 Mark Scheme.md", "code": "PP04", "marks": 85})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP04 Mark Scheme.md", "code": "PP04", "marks": 83})
 ```
 
 
@@ -178,9 +178,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why outer planets have longer periods. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why outer planets have longer periods. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about telescopes across the spectrum.
@@ -195,7 +195,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why interferometers do not replace big single dishes entirely. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why different wavebands reveal different kinds of object. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -210,12 +210,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why different wavebands reveal different kinds of object. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why the infrared is used to study star formation and the Galactic Centre. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(g)</span> Explain why the infrared is used to study star formation and the Galactic Centre. <span class="xm">[4]</span>
+<span class="xp">(g)</span> Explain why a single radio dish has poor angular resolution. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -232,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why more massive white dwarfs are smaller. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why more massive white dwarfs are smaller. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -242,7 +242,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain how the uncertainty principle leads to degeneracy pressure. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how the uncertainty principle leads to degeneracy pressure. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Explain why electrons, not nuclei, provide the degeneracy pressure in white dwarfs. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -301,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain the minimum-energy argument for radio sources. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how Faraday rotation measures magnetic fields. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

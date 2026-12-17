@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 19
 page: "paper"
 paper: "CH19"
-marks: 62
+marks: 60
 type: "paper"
 markscheme: "19 Mark Scheme"
 chapters: [19]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/19 Accretion Power and 
 
 > [!paper] CH19 · Introduction to Astrophysics practice paper
 > **Chapter 19: Accretion Power and X-ray Binaries**
-> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/19 Accretion Power and 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "code": "CH19", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 13], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "code": "CH19", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 13], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "ms": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Mark Scheme.md", "code": "CH19", "marks": 62})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "ms": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Mark Scheme.md", "code": "CH19", "marks": 60})
 ```
 
 
@@ -199,9 +199,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how type I X-ray bursts reveal neutron stars. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how type I X-ray bursts reveal neutron stars. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> An accreting compact object radiates 4.50 × 10³⁰ W from a region of radius 100 km. Estimate the blackbody temperature. <span class="xm">[2]</span>
@@ -231,7 +231,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why black holes, which have no surface, still convert accreted mass to radiation efficiently. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why black holes, which have no surface, still convert accreted mass to radiation efficiently. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -241,9 +241,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain the origin of the Eddington limit. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain the origin of the Eddington limit. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Find the radius of the innermost stable circular orbit around a non-rotating black hole of 10.0 $M_\odot$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about accretion power and x-ray binaries.
@@ -263,12 +268,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why disc gas needs viscosity to accrete. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why disc gas needs viscosity to accrete. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xp">(e)</span> Find the radius of the innermost stable circular orbit around a non-rotating black hole of 4.00 × 10⁶ $M_\odot$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Find the Eddington luminosity of a 1.00 × 10⁶ $M_\odot$ object. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >

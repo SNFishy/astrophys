@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 16
 page: "paper"
 paper: "CH16"
-marks: 63
+marks: 60
 type: "paper"
 markscheme: "16 Mark Scheme"
 chapters: [16]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Supernovae, Neutron 
 
 > [!paper] CH16 · Introduction to Astrophysics practice paper
 > **Chapter 16: Supernovae, Neutron Stars and Pulsars**
-> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Supernovae, Neutron 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "code": "CH16", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 13], [13, 12], [14, 15]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "code": "CH16", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 13], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "ms": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Mark Scheme.md", "code": "CH16", "marks": 63})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "ms": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Mark Scheme.md", "code": "CH16", "marks": 60})
 ```
 
 
@@ -172,7 +172,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why there is a maximum mass for neutron stars. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why there is a maximum mass for neutron stars. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -194,9 +194,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why pulsars have very strong magnetic fields. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why pulsars have very strong magnetic fields. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Explain why newborn pulsars spin rapidly. <span class="xm">[3]</span>
@@ -221,12 +221,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how the neutron star radius can be estimated from the white dwarf result. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how the neutron star radius can be estimated from the white dwarf result. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the Crab pulsar powers the Crab Nebula. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how the Crab pulsar powers the Crab Nebula. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain how a pulsar's characteristic age is obtained and why it is only approximate. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -243,17 +248,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how a pulsar's characteristic age is obtained and why it is only approximate. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why dispersion of pulsar pulses gives the pulsar's distance. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why dispersion of pulsar pulses gives the pulsar's distance. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why a massive star's iron core must collapse. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why a massive star's iron core must collapse. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why Type Ia supernovae make good standard candles. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

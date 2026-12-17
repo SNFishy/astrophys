@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP06"
-marks: 83
+marks: 82
 type: "paper"
 markscheme: "PP06 Mark Scheme"
 chapters: [1, 3, 4, 5, 10, 11, 13, 15, 17, 20, 23]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP06 Mark 
 
 > [!paper] PP06 · Introduction to Astrophysics practice paper
 > **Past Paper 6 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **82 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP06 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "code": "PP06", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 14], [14, 14], [15, 16]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "code": "PP06", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 14], [14, 15], [15, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP06 Mark Scheme.md", "code": "PP06", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP06 Mark Scheme.md", "code": "PP06", "marks": 82})
 ```
 
 
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why rocky bodies follow $R \propto M^{1/3}$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how the uncertainty principle makes atoms stable. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -232,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why hot gas in galaxy clusters stays hot. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why every emission process must have a matching absorption process. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -242,7 +242,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why every emission process must have a matching absorption process. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why a thermal bremsstrahlung spectrum is flat at low frequencies and cuts off at $h\nu \approx kT$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -274,7 +274,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain what evidence shows cosmic rays are accelerated in supernova remnants. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain the physical meaning of flux freezing. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -285,6 +285,11 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(f)</span> Find the Alfvén speed in hydrogen gas of density 1.00 × 10⁵ protons m⁻³ with a 5.00 × 10⁻¹⁰ T field. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> A supernova blast wave moves at 4600 km s⁻¹. Estimate the post-shock temperature ($\mu = 0.6$). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -301,19 +306,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why tidal disruption events occur only for black holes below about $10^8M_\odot$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain the unified model of AGN. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the Eddington limit gives a minimum mass for a quasar's black hole. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why AGN must be powered by accretion onto black holes rather than by stars. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain the unified model of AGN. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how variability limits the size of an AGN's emitting region. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> How much mass per year must a quasar of 1.30 × 10⁴⁰ W accrete, if η = 0.1? <span class="xm">[3]</span>

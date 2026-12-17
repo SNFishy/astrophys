@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 23
 page: "paper"
 paper: "CH23"
-marks: 63
+marks: 65
 type: "paper"
 markscheme: "23 Mark Scheme"
 chapters: [23]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 Active Galaxies and 
 
 > [!paper] CH23 · Introduction to Astrophysics practice paper
 > **Chapter 23: Active Galaxies and Supermassive Black Holes**
-> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **65 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (55 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 Active Galaxies and 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "code": "CH23", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 15], [14, 14]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "code": "CH23", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 13], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "ms": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Mark Scheme.md", "code": "CH23", "marks": 63})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "ms": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Mark Scheme.md", "code": "CH23", "marks": 65})
 ```
 
 
@@ -172,12 +172,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how AGN feedback can limit galaxy growth. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how AGN feedback can limit galaxy growth. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xp">(e)</span> An AGN's broad lines lag the continuum by 61 days and have width 7200 km s⁻¹. Estimate the black-hole mass ($f = 1$). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Explain how the Event Horizon Telescope could see a black-hole shadow. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -199,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the Event Horizon Telescope could see a black-hole shadow. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how superluminal motion arises without anything moving faster than light. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -207,6 +212,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> A blob in a jet moves at 0.95c at 15° to our line of sight. Find its apparent transverse speed in units of c. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain the evidence that supermassive black holes and their host galaxies grew together. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about active galaxies and supermassive black holes.
@@ -221,7 +231,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how superluminal motion arises without anything moving faster than light. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why broad and narrow lines come from different regions. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -231,7 +241,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain the evidence that supermassive black holes and their host galaxies grew together. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why blazars are so bright and variable. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -258,7 +268,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why broad and narrow lines come from different regions. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how reverberation mapping measures a black hole's mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

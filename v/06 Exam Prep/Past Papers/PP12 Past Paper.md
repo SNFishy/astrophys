@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP12"
-marks: 86
+marks: 83
 type: "paper"
 markscheme: "PP12 Mark Scheme"
 chapters: [1, 2, 3, 5, 7, 8, 9, 10, 15, 16, 17, 18, 21, 22, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP12 Mark 
 
 > [!paper] PP12 · Introduction to Astrophysics practice paper
 > **Past Paper 12 · whole course**
-> Time allowed: **2 hours** · Total: **86 marks**
+> Time allowed: **2 hours** · Total: **83 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (76 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP12 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP12 Past Paper.md", "code": "PP12", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 16], [13, 15], [14, 14], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP12 Past Paper.md", "code": "PP12", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 14], [14, 14], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP12 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP12 Mark Scheme.md", "code": "PP12", "marks": 86})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP12 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP12 Mark Scheme.md", "code": "PP12", "marks": 83})
 ```
 
 
@@ -168,14 +168,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why collecting more photons improves a measurement only slowly. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why an order-of-magnitude estimate is often enough in astrophysics. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why an order-of-magnitude estimate is often enough in astrophysics. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why a straight line on a log–log plot implies a power law. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Calculate the gravitational force between the Sun (mass 1.99 × 10³⁰ kg) and the Earth (mass 5.97 × 10²⁴ kg), separated by 1 AU. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Individual parallax measurements of a star scatter with a standard deviation of 3.8 milliarcseconds. What is the uncertainty in the mean of 16 measurements? <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about mapping the sky: positions, distances and brightness.
@@ -200,7 +210,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why Type Ia supernovae can measure distances to gigaparsecs. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why Type Ia supernovae can measure distances to gigaparsecs. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -227,7 +237,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why orbits tend to become circular when energy is dissipated. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why orbits tend to become circular when energy is dissipated. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -254,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the boundaries between parts of the electromagnetic spectrum are arbitrary. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why it takes photons so long to leave the Sun's core. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -264,7 +274,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain what is meant by an optical depth of 1. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why each element has its own set of spectral lines. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -286,7 +296,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why radio telescopes can be much larger than optical telescopes. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why X-rays need grazing-incidence mirrors. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -296,9 +306,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why interferometers need many baselines. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain how very-high-energy gamma rays can be detected by ground telescopes. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 > [!pagefoot]

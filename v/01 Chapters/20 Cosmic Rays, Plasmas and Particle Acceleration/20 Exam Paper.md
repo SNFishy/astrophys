@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 20
 page: "paper"
 paper: "CH20"
-marks: 58
+marks: 61
 type: "paper"
 markscheme: "20 Mark Scheme"
 chapters: [20]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/20 Cosmic Rays, Plasmas
 
 > [!paper] CH20 · Introduction to Astrophysics practice paper
 > **Chapter 20: Cosmic Rays, Plasmas and Particle Acceleration**
-> Time allowed: **1 hour 15 minutes** · Total: **58 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (48 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/20 Cosmic Rays, Plasmas
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/20 Cosmic Rays, Plasmas and Particle Acceleration/20 Exam Paper.md", "code": "CH20", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/20 Cosmic Rays, Plasmas and Particle Acceleration/20 Exam Paper.md", "code": "CH20", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 12], [14, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/20 Cosmic Rays, Plasmas and Particle Acceleration/20 Exam Paper.md", "ms": "01 Chapters/20 Cosmic Rays, Plasmas and Particle Acceleration/20 Mark Scheme.md", "code": "CH20", "marks": 58})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/20 Cosmic Rays, Plasmas and Particle Acceleration/20 Exam Paper.md", "ms": "01 Chapters/20 Cosmic Rays, Plasmas and Particle Acceleration/20 Mark Scheme.md", "code": "CH20", "marks": 61})
 ```
 
 
@@ -167,12 +167,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why cosmic rays at Earth arrive almost isotropically. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why cosmic rays at Earth arrive almost isotropically. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the abundances of light elements in cosmic rays reveal how much matter they have passed through. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how the abundances of light elements in cosmic rays reveal how much matter they have passed through. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -180,6 +180,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> Find the plasma frequency for an electron density of 3.00 × 10⁴ m⁻³. <span class="xm">[1]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why a strong shock compresses gas by exactly a factor of 4 (for $\gamma = 5/3$). <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about cosmic rays, plasmas and particle acceleration.
@@ -199,12 +204,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a strong shock compresses gas by exactly a factor of 4 (for $\gamma = 5/3$). <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the highest-energy cosmic rays must come from outside the Galaxy. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xp">(e)</span> Find the plasma frequency for an electron density of 1.00 × 10¹⁰ m⁻³. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> A shock has compression ratio $r = 4$. What power-law index $p$ does diffusive shock acceleration give ($N(E) \propto E^{-p}$)? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -248,7 +258,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the highest-energy cosmic rays must come from outside the Galaxy. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how diffusive shock acceleration produces a power-law spectrum. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -258,7 +268,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how diffusive shock acceleration produces a power-law spectrum. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain what evidence shows cosmic rays are accelerated in supernova remnants. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> A shock has compression ratio $r = 4$. What power-law index $p$ does diffusive shock acceleration give ($N(E) \propto E^{-p}$)? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Explain why radio waves below the plasma frequency cannot travel through a plasma. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

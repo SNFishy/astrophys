@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP08"
-marks: 88
+marks: 82
 type: "paper"
 markscheme: "PP08 Mark Scheme"
 chapters: [1, 3, 4, 5, 6, 7, 10, 11, 13, 17, 19, 21, 22, 23, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP08 Mark 
 
 > [!paper] PP08 · Introduction to Astrophysics practice paper
 > **Past Paper 8 · whole course**
-> Time allowed: **2 hours** · Total: **88 marks**
+> Time allowed: **2 hours** · Total: **82 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (78 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP08 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP08 Past Paper.md", "code": "PP08", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 17], [13, 16], [14, 15], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP08 Past Paper.md", "code": "PP08", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 15], [13, 15], [14, 15], [15, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP08 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP08 Mark Scheme.md", "code": "PP08", "marks": 88})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP08 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP08 Mark Scheme.md", "code": "PP08", "marks": 82})
 ```
 
 
@@ -163,22 +163,22 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how the uncertainty principle makes atoms stable. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Explain the difference between random and systematic uncertainties. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain the difference between random and systematic uncertainties. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why we can feel contact forces at all if atoms are neutral. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why we can feel contact forces at all if atoms are neutral. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why astronomers use different units at different scales. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why astronomers use different units at different scales. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why dimensional analysis can predict the form of a formula. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -205,9 +205,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why Kepler's laws led Newton to an inverse-square law of gravity. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why Kepler's laws led Newton to an inverse-square law of gravity. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">13</span> This question is about light, photons and thermal radiation.
@@ -222,19 +222,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why stars show absorption lines rather than emission lines. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why radiation pressure matters in the most massive stars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how a gas exerts pressure. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how the Stefan–Boltzmann law lets you find a star's radius. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Explain why the number of photons in a box is not fixed, unlike the number of gas particles. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why radiation pressure matters in the most massive stars. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why the boundaries between parts of the electromagnetic spectrum are arbitrary. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about the properties of stars.
@@ -291,12 +296,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the simple model leads to $L \propto M^3$. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the central temperature of a star can be estimated without knowing its energy source. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the central temperature of a star can be estimated without knowing its energy source. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why a star does not collapse under its own gravity. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why photons take so long to escape from the Sun. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

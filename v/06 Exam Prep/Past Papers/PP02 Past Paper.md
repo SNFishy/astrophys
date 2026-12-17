@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP02"
-marks: 85
+marks: 80
 type: "paper"
 markscheme: "PP02 Mark Scheme"
 chapters: [2, 3, 4, 5, 7, 9, 12, 15, 16, 18, 19, 20, 22, 23, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP02 Mark 
 
 > [!paper] PP02 · Introduction to Astrophysics practice paper
 > **Past Paper 2 · whole course**
-> Time allowed: **2 hours** · Total: **85 marks**
+> Time allowed: **2 hours** · Total: **80 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (70 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP02 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "code": "PP02", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 16], [13, 13], [14, 15], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "code": "PP02", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 11], [14, 14], [15, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP02 Mark Scheme.md", "code": "PP02", "marks": 85})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP02 Mark Scheme.md", "code": "PP02", "marks": 80})
 ```
 
 
@@ -168,7 +168,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -227,9 +227,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how a two-element interferometer locates a source. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why infrared astronomy is best done from space. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> An interferometer has a longest baseline of 130 m. Estimate its resolution at λ = 0.0600 m, in arcseconds. <span class="xm">[2]</span>
@@ -242,9 +242,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why infrared astronomy is best done from space. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why interferometers do not replace big single dishes entirely. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about galaxies, clusters and dark matter.
@@ -264,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain the origin of the Tully–Fisher relation. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain the origin of the Tully–Fisher relation. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -291,7 +291,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why blazars are so bright and variable. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why tidal disruption events occur only for black holes below about $10^8M_\odot$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -306,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how reverberation mapping measures a black hole's mass. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain how the Eddington limit gives a minimum mass for a quasar's black hole. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

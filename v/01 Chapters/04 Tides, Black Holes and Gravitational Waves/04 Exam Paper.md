@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 4
 page: "paper"
 paper: "CH04"
-marks: 63
+marks: 61
 type: "paper"
 markscheme: "04 Mark Scheme"
 chapters: [4]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Tides, Black Holes a
 
 > [!paper] CH04 · Introduction to Astrophysics practice paper
 > **Chapter 4: Tides, Black Holes and Gravitational Waves**
-> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Tides, Black Holes a
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Exam Paper.md", "code": "CH04", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 15], [14, 14]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Exam Paper.md", "code": "CH04", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 13], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Exam Paper.md", "ms": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Mark Scheme.md", "code": "CH04", "marks": 63})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Exam Paper.md", "ms": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Mark Scheme.md", "code": "CH04", "marks": 61})
 ```
 
 
@@ -167,12 +167,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how tidal friction makes the Moon recede. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how tidal friction makes the Moon recede. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why there is an innermost stable circular orbit around a black hole. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why there is an innermost stable circular orbit around a black hole. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain why gravitational-wave strain falls as $1/d$ rather than $1/d^2$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -189,14 +194,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why gravitational-wave strain falls as $1/d$ rather than $1/d^2$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the ratio of solar to lunar tides equals the ratio of their densities. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the ratio of solar to lunar tides equals the ratio of their densities. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why there are two tidal bulges on Earth. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Two black holes of 16 solar masses each merge. Estimate the energy radiated in gravitational waves using $\Delta E \sim Mc^2/8$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">13</span> This question is about tides, black holes and gravitational waves.
@@ -211,7 +221,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why there are two tidal bulges on Earth. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why large bodies are spherical but small ones are not. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -221,9 +231,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why large bodies are spherical but small ones are not. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how the mass of Sgr A* is measured. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about tides, black holes and gravitational waves.
@@ -238,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how the mass of Sgr A* is measured. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why Sgr A* must be a black hole. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -248,9 +258,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why Sgr A* must be a black hole. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why the neutron-star merger GW170817 was so important. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 > [!pagefoot]

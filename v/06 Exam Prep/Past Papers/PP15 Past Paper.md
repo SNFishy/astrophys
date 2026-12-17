@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP15"
-marks: 83
+marks: 81
 type: "paper"
 markscheme: "PP15 Mark Scheme"
 chapters: [2, 8, 9, 11, 12, 14, 17, 18, 21, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP15 Mark 
 
 > [!paper] PP15 · Introduction to Astrophysics practice paper
 > **Past Paper 15 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **81 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (71 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP15 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "code": "PP15", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 15], [14, 12], [15, 16]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "code": "PP15", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 14], [14, 12], [15, 16]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP15 Mark Scheme.md", "code": "PP15", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP15 Mark Scheme.md", "code": "PP15", "marks": 81})
 ```
 
 
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why X-rays need grazing-incidence mirrors. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why ultraviolet, X-ray and gamma-ray astronomy must be done from space. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -173,12 +173,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how very-high-energy gamma rays can be detected by ground telescopes. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how a two-element interferometer locates a source. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> Find the angular resolution of a 76 m radio dish observing at a wavelength of 0.21 m, in arcminutes. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Estimate the optimal pinhole diameter for a pinhole camera with screen distance 1 m at a wavelength of 5.50 × 10⁻⁷ m. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -232,7 +237,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why a star's core heats up when fusion stops. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how white dwarfs can be used to estimate the ages of stellar populations. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -254,7 +259,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why synchrotron radiation is polarised and why the observed polarisation is usually less than the maximum. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why inverse Compton and synchrotron losses have the same form. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -286,7 +291,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why dust makes stars appear both fainter and redder. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain what determines the size of an H II region. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -301,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain what determines the size of an H II region. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain how the 21 cm line is produced and why it is so useful despite being highly forbidden. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

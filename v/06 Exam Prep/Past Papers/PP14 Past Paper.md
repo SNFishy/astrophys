@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP14"
-marks: 82
+marks: 83
 type: "paper"
 markscheme: "PP14 Mark Scheme"
 chapters: [3, 6, 7, 9, 10, 11, 12, 13, 17, 19, 20, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP14 Mark 
 
 > [!paper] PP14 · Introduction to Astrophysics practice paper
 > **Past Paper 14 · whole course**
-> Time allowed: **2 hours** · Total: **82 marks**
+> Time allowed: **2 hours** · Total: **83 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP14 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "code": "PP14", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 17], [12, 16], [13, 14], [14, 11], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "code": "PP14", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 14], [14, 11], [15, 17]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP14 Mark Scheme.md", "code": "PP14", "marks": 82})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP14 Mark Scheme.md", "code": "PP14", "marks": 83})
 ```
 
 
@@ -173,12 +173,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how Kepler's third law can be used to measure the mass of a star or planet. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how Kepler's third law can be used to measure the mass of a star or planet. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why in a binary the more massive star moves less. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why in a binary the more massive star moves less. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -232,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why main-sequence stars have radii roughly proportional to their masses. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the Sun's surface is about 1000 times cooler than its core. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -306,12 +306,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how Olbers' paradox shows the Universe is not infinite, eternal and static. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain the Newtonian derivation of the Friedmann equation. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain the evidence that the expansion of the Universe is accelerating. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why dark energy causes acceleration while matter causes deceleration. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Explain how inflation solves the horizon and flatness problems. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

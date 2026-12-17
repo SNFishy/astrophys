@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 6
 page: "paper"
 paper: "CH06"
-marks: 60
+marks: 64
 type: "paper"
 markscheme: "06 Mark Scheme"
 chapters: [6]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Planets of the Solar
 
 > [!paper] CH06 · Introduction to Astrophysics practice paper
 > **Chapter 6: Planets of the Solar System**
-> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **64 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (54 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Planets of the Solar
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "code": "CH06", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 14], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "code": "CH06", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 14], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "ms": "01 Chapters/06 Planets of the Solar System/06 Mark Scheme.md", "code": "CH06", "marks": 60})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "ms": "01 Chapters/06 Planets of the Solar System/06 Mark Scheme.md", "code": "CH06", "marks": 64})
 ```
 
 
@@ -172,9 +172,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the greenhouse effect warms a planet's surface. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how the greenhouse effect warms a planet's surface. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(e)</span> A planet has equilibrium temperature 214 K. Use the single-layer greenhouse model to estimate its surface temperature. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about planets of the solar system.
@@ -216,12 +221,22 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why Jupiter is made mostly of hydrogen and helium while Earth is rocky. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why Jupiter is made mostly of hydrogen and helium while Earth is rocky. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Explain how mean density tells us about a planet's interior. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how mean density tells us about a planet's interior. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why Mercury's night side is so cold. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why giant planets have strong magnetic fields. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -248,9 +263,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why Mercury's night side is so cold. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why visible light passes through CO₂ but infrared does not. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Find the thermal speed $\sqrt{2kT/m}$ of H₂O molecules (mass 18 u) at 100 K. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 > [!pagefoot]

@@ -37,7 +37,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP13 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP13 Past Paper.md", "code": "PP13", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 16], [14, 14], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP13 Past Paper.md", "code": "PP13", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 15], [13, 16], [14, 14], [15, 14]]})
 ```
 
 ```dataviewjs
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a straight line on a log–log plot implies a power law. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the radii of giant planets and brown dwarfs hardly change with mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -200,12 +200,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the Moon is geologically dead but Earth is active. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why a planet's equilibrium temperature does not depend on its size. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why Earth has lost its hydrogen but kept its nitrogen. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why Venus is so much hotter than Earth despite similar size. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Use $v_\text{esc} > 10v_\text{th}$ to find the minimum molecular mass (in units of the proton mass) that Earth (M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m, T = 300 K) can keep for billions of years. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -222,7 +227,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why pressure must decrease outwards in a star. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why main-sequence stars have radii roughly proportional to their masses. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -232,12 +237,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why a contracting star heats up rather than cools. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why a star's luminosity is set by radiative diffusion rather than by its fusion rate. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why the free-fall time shows that stars must be in equilibrium. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why massive stars have convective cores while the Sun has a convective envelope. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -281,12 +286,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how the Sunyaev–Zeldovich effect produces a decrement in the CMB at low frequencies. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why a scattered photon gains about $\gamma^2$ in energy in inverse Compton scattering. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a scattered photon gains about $\gamma^2$ in energy in inverse Compton scattering. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why synchrotron radiation is polarised and why the observed polarisation is usually less than the maximum. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

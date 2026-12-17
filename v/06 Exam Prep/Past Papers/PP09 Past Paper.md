@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP09"
-marks: 83
+marks: 85
 type: "paper"
 markscheme: "PP09 Mark Scheme"
 chapters: [1, 3, 4, 6, 7, 12, 13, 14, 15, 17, 18, 21, 23]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP09 Mark 
 
 > [!paper] PP09 · Introduction to Astrophysics practice paper
 > **Past Paper 9 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **85 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP09 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP09 Past Paper.md", "code": "PP09", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 15], [14, 14], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP09 Past Paper.md", "code": "PP09", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 15], [14, 16], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP09 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP09 Mark Scheme.md", "code": "PP09", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP09 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP09 Mark Scheme.md", "code": "PP09", "marks": 85})
 ```
 
 
@@ -168,12 +168,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why dimensional analysis can predict the form of a formula. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why gravity dominates the structure of the Universe even though it is by far the weakest force. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why gravity dominates the structure of the Universe even though it is by far the weakest force. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why collecting more photons improves a measurement only slowly. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -195,7 +195,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why visible light passes through CO₂ but infrared does not. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why Earth has lost its hydrogen but kept its nitrogen. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -217,12 +217,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the Solar System's circular, coplanar orbits point to formation in a disc. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how microlensing can reveal a planet. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why hot Jupiters challenged core accretion theory. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why habitable-zone planets around red dwarfs are easier to find than those around Sun-like stars. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -232,9 +232,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why the transit depth equals $(R_p/R_\star)^2$. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why direct imaging of exoplanets is so difficult. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Explain why the known exoplanet sample is biased towards hot Jupiters. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about simple models of stars.
@@ -254,12 +259,22 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a star does not collapse under its own gravity. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why pressure must decrease outwards in a star. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Explain why a contracting star heats up rather than cools. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why photons take so long to escape from the Sun. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Photons in a star of radius 1 $R_\odot$ have a mean free path of 0.0100 m. Estimate the photon diffusion time in years. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Explain why the free-fall time shows that stars must be in equilibrium. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -276,17 +291,22 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why an accelerated charge radiates but a uniformly moving one does not. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why a compact H II region is opaque at low radio frequencies. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a compact H II region is opaque at low radio frequencies. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why electrons, not protons, dominate radiation processes. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xp">(e)</span> An electron is accelerated at 1.30 × 10¹⁵ m s⁻². Find the power it radiates (Larmor formula). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Find the thermal bremsstrahlung power per unit volume of hydrogen plasma with $n_e = n_i = 130$ m⁻³ at $T = 9.20\times10^{7}$ K ($\bar g = 1.2$). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >

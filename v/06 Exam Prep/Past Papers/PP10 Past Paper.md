@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP10"
-marks: 81
+marks: 82
 type: "paper"
 markscheme: "PP10 Mark Scheme"
 chapters: [3, 4, 5, 8, 9, 11, 16, 18, 19, 20]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP10 Mark 
 
 > [!paper] PP10 · Introduction to Astrophysics practice paper
 > **Past Paper 10 · whole course**
-> Time allowed: **2 hours** · Total: **81 marks**
+> Time allowed: **2 hours** · Total: **82 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (71 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP10 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "code": "PP10", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 14], [13, 12], [14, 14], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "code": "PP10", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 12], [14, 14], [15, 16]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP10 Mark Scheme.md", "code": "PP10", "marks": 81})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP10 Mark Scheme.md", "code": "PP10", "marks": 82})
 ```
 
 
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how the Stefan–Boltzmann law lets you find a star's radius. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain what is meant by an optical depth of 1. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -178,9 +178,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why the number of photons in a box is not fixed, unlike the number of gas particles. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why the flux from a blackbody rises as $T^4$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(g)</span> Explain why hotter bodies look bluer. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about telescopes across the spectrum.
@@ -200,12 +205,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a single radio dish has poor angular resolution. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why there is an optimum size for a pinhole. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why there is an optimum size for a pinhole. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why radio telescopes can be much larger than optical telescopes. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why interferometers need many baselines. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -291,17 +301,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why radio waves below the plasma frequency cannot travel through a plasma. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how supernovae could power the Galactic cosmic rays. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain the physical meaning of flux freezing. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain the origin of the GZK cut-off. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how supernovae could power the Galactic cosmic rays. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why first-order Fermi acceleration at shocks is efficient. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

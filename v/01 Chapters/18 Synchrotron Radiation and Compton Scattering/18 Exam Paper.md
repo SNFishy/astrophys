@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 18
 page: "paper"
 paper: "CH18"
-marks: 61
+marks: 62
 type: "paper"
 markscheme: "18 Mark Scheme"
 chapters: [18]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Synchrotron Radiatio
 
 > [!paper] CH18 · Introduction to Astrophysics practice paper
 > **Chapter 18: Synchrotron Radiation and Compton Scattering**
-> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Synchrotron Radiatio
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/18 Synchrotron Radiation and Compton Scattering/18 Exam Paper.md", "code": "CH18", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 14], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/18 Synchrotron Radiation and Compton Scattering/18 Exam Paper.md", "code": "CH18", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 14], [14, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Synchrotron Radiation and Compton Scattering/18 Exam Paper.md", "ms": "01 Chapters/18 Synchrotron Radiation and Compton Scattering/18 Mark Scheme.md", "code": "CH18", "marks": 61})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Synchrotron Radiation and Compton Scattering/18 Exam Paper.md", "ms": "01 Chapters/18 Synchrotron Radiation and Compton Scattering/18 Mark Scheme.md", "code": "CH18", "marks": 62})
 ```
 
 
@@ -177,7 +177,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the spectrum of a radio source can reveal its age. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how the spectrum of a radio source can reveal its age. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -268,7 +268,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why a magnetic field cannot change the energy of a charged particle. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why a magnetic field cannot change the energy of a charged particle. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain the minimum-energy argument for radio sources. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

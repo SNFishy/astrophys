@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 5
 page: "paper"
 paper: "CH05"
-marks: 59
+marks: 61
 type: "paper"
 markscheme: "05 Mark Scheme"
 chapters: [5]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/05 Light, Photons and T
 
 > [!paper] CH05 · Introduction to Astrophysics practice paper
 > **Chapter 5: Light, Photons and Thermal Radiation**
-> Time allowed: **1 hour 15 minutes** · Total: **59 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (49 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/05 Light, Photons and T
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/05 Light, Photons and Thermal Radiation/05 Exam Paper.md", "code": "CH05", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 13], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/05 Light, Photons and Thermal Radiation/05 Exam Paper.md", "code": "CH05", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 12], [14, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/05 Light, Photons and Thermal Radiation/05 Exam Paper.md", "ms": "01 Chapters/05 Light, Photons and Thermal Radiation/05 Mark Scheme.md", "code": "CH05", "marks": 59})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/05 Light, Photons and Thermal Radiation/05 Exam Paper.md", "ms": "01 Chapters/05 Light, Photons and Thermal Radiation/05 Mark Scheme.md", "code": "CH05", "marks": 61})
 ```
 
 
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the number of photons in a box is not fixed, unlike the number of gas particles. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the number of photons in a box is not fixed, unlike the number of gas particles. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -177,9 +177,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the boundaries between parts of the electromagnetic spectrum are arbitrary. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the boundaries between parts of the electromagnetic spectrum are arbitrary. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Light passes through a cloud of optical depth τ = 1. What percentage is transmitted? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Light passes through a cloud of optical depth τ = 0.65. What percentage is transmitted? <span class="xm">[1]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about light, photons and thermal radiation.
@@ -199,7 +209,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the flux from a blackbody rises as $T^4$. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the flux from a blackbody rises as $T^4$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -216,9 +226,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why hotter bodies look bluer. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why hotter bodies look bluer. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Find the wavelength of the photon emitted when a hydrogen atom drops from $n = 4$ to $n = 3$. <span class="xm">[3]</span>
@@ -229,6 +239,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> A star has radius 4 $R_\odot$ and surface temperature 2.70 × 10⁴ K. Find its luminosity in watts. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Light passes through a cloud of optical depth τ = 0.7. What percentage is transmitted? <span class="xm">[1]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about light, photons and thermal radiation.
@@ -248,7 +263,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why each element has its own set of spectral lines. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why each element has its own set of spectral lines. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain how a photon can be absorbed by an atom only at certain wavelengths but by a hot dense gas at all wavelengths. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

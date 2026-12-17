@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP05"
-marks: 87
+marks: 84
 type: "paper"
 markscheme: "PP05 Mark Scheme"
 chapters: [1, 2, 6, 8, 13, 17, 19, 21, 22, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP05 Mark 
 
 > [!paper] PP05 · Introduction to Astrophysics practice paper
 > **Past Paper 5 · whole course**
-> Time allowed: **2 hours** · Total: **87 marks**
+> Time allowed: **2 hours** · Total: **84 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (77 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (74 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP05 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "code": "PP05", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 15], [13, 15], [14, 14], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "code": "PP05", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 14], [14, 15], [15, 16]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP05 Mark Scheme.md", "code": "PP05", "marks": 87})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP05 Mark Scheme.md", "code": "PP05", "marks": 84})
 ```
 
 
@@ -173,7 +173,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how parallax gives a star's distance. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how parallax gives a star's distance. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -200,7 +200,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why giant planets have strong magnetic fields. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the Moon is geologically dead but Earth is active. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -222,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why main-sequence stars all have similar central temperatures. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how the simple model leads to $L \propto M^3$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -254,7 +254,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the ionisation loss rate depends on $1/v^2$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why radiation from an accelerated charge is zero along the direction of acceleration. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -264,12 +264,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why radiation from an accelerated charge is zero along the direction of acceleration. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why hot gas in galaxy clusters stays hot. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> An electron is accelerated at 2.10 × 10²¹ m s⁻². Find the power it radiates (Larmor formula). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> An electron is accelerated at 2.10 × 10²⁰ m s⁻². Find the power it radiates (Larmor formula). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -301,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how we know galaxies are arranged in a cosmic web. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain how we know galaxies are arranged in a cosmic web. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

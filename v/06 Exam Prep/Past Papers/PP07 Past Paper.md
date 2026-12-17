@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP07"
-marks: 80
+marks: 79
 type: "paper"
 markscheme: "PP07 Mark Scheme"
 chapters: [1, 2, 3, 5, 7, 8, 9, 11, 16, 17, 19, 20, 22, 23, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP07 Mark 
 
 > [!paper] PP07 · Introduction to Astrophysics practice paper
 > **Past Paper 7 · whole course**
-> Time allowed: **2 hours** · Total: **80 marks**
+> Time allowed: **2 hours** · Total: **79 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (70 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (69 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP07 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP07 Past Paper.md", "code": "PP07", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 16], [13, 14], [14, 11], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP07 Past Paper.md", "code": "PP07", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 15], [14, 9], [15, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP07 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP07 Mark Scheme.md", "code": "PP07", "marks": 80})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP07 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP07 Mark Scheme.md", "code": "PP07", "marks": 79})
 ```
 
 
@@ -163,9 +163,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how a photon can be absorbed by an atom only at certain wavelengths but by a hot dense gas at all wavelengths. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why stars show absorption lines rather than emission lines. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> A photon random-walks with mean free path 1.00 × 10⁻³ m. About how many steps does it need to travel 1.00 × 10⁴ m from where it started? <span class="xm">[2]</span>
@@ -179,6 +179,11 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(f)</span> A star has radius 0.34 $R_\odot$ and surface temperature 5400 K. Find its luminosity in watts. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(g)</span> Explain how a gas exerts pressure. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -205,7 +210,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the Doppler method gives only a lower limit on the planet's mass. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the transit depth equals $(R_p/R_\star)^2$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -227,12 +232,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why Kepler's third law for a binary involves the total mass. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why Kepler's third law for a binary involves the total mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why eclipsing spectroscopic binaries give the most accurate stellar masses. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why eclipsing spectroscopic binaries give the most accurate stellar masses. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain why the brightest stars in the sky are mostly giants even though giants are rare. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -249,9 +259,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a thermal bremsstrahlung spectrum is flat at low frequencies and cuts off at $h\nu \approx kT$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why an accelerated charge radiates but a uniformly moving one does not. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Find the thermal bremsstrahlung power per unit volume of hydrogen plasma with $n_e = n_i = 8.70\times10^{4}$ m⁻³ at $T = 3.60\times10^{7}$ K ($\bar g = 1.2$). <span class="xm">[2]</span>
@@ -296,7 +306,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why elliptical galaxies are thought to form from mergers of spirals. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why elliptical galaxies are thought to form from mergers of spirals. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

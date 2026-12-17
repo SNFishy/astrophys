@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP16"
-marks: 85
+marks: 83
 type: "paper"
 markscheme: "PP16 Mark Scheme"
 chapters: [1, 2, 8, 9, 10, 11, 13, 15, 16, 17, 19, 21, 23]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP16 Mark 
 
 > [!paper] PP16 · Introduction to Astrophysics practice paper
 > **Past Paper 16 · whole course**
-> Time allowed: **2 hours** · Total: **85 marks**
+> Time allowed: **2 hours** · Total: **83 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP16 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "code": "PP16", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 14], [13, 15], [14, 15], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "code": "PP16", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 12], [13, 15], [14, 14], [15, 17]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP16 Mark Scheme.md", "code": "PP16", "marks": 85})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP16 Mark Scheme.md", "code": "PP16", "marks": 83})
 ```
 
 
@@ -168,12 +168,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why parallax only works out to about 10 kpc. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why parallax only works out to about 10 kpc. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> A star at 35 pc has proper motion 0.32″ per year and radial velocity -52 km s⁻¹. Find its space velocity. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> A star at 35 pc has proper motion 0.32″ per year and radial velocity -52 km s⁻¹. Find its space velocity. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain how interstellar dust affects distance measurements. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -190,9 +195,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why stars up to about 8 $M_\odot$ can end as white dwarfs below 1.4 $M_\odot$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why stars up to about 8 $M_\odot$ can end as white dwarfs below 1.4 $M_\odot$. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Estimate the Jeans mass $M_J \sim (kT/G\mu m_H)^{3/2}\rho^{-1/2}$ for H₂ gas ($\mu = 2$) at 10 K with $n = 1.00\times10^{8}$ m⁻³. <span class="xm">[3]</span>
@@ -222,14 +227,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why Type Ia supernovae make good standard candles. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain the lighthouse model of pulsars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain the lighthouse model of pulsars. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how supernovae enrich the Galaxy with heavy elements. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Find the characteristic age of a pulsar with $P = 0.22$ s and $\dot P = 1.30\times10^{-14}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about radiation from accelerated charges.
@@ -244,19 +254,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why electrons, not protons, dominate radiation processes. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how an electromagnetic shower develops. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how an electromagnetic shower develops. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how X-ray observations of thermal bremsstrahlung reveal the properties of hot cluster gas. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain how X-ray observations of thermal bremsstrahlung reveal the properties of hot cluster gas. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why a particle's ionisation is greatest near the end of its track. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">15</span> This question is about the milky way and the interstellar medium.
@@ -281,12 +291,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the 21 cm line is produced and why it is so useful despite being highly forbidden. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why spiral arms are thought to be density waves rather than material arms. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why spiral arms are thought to be density waves rather than material arms. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why stars form in cold, dense molecular clouds. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

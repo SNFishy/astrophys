@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 9
 page: "paper"
 paper: "CH09"
-marks: 65
+marks: 59
 type: "paper"
 markscheme: "09 Mark Scheme"
 chapters: [9]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Telescopes Across th
 
 > [!paper] CH09 · Introduction to Astrophysics practice paper
 > **Chapter 9: Telescopes Across the Spectrum**
-> Time allowed: **1 hour 15 minutes** · Total: **65 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (55 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (49 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Telescopes Across th
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/09 Telescopes Across the Spectrum/09 Exam Paper.md", "code": "CH09", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 13], [13, 15], [14, 15]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/09 Telescopes Across the Spectrum/09 Exam Paper.md", "code": "CH09", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 12], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/09 Telescopes Across the Spectrum/09 Exam Paper.md", "ms": "01 Chapters/09 Telescopes Across the Spectrum/09 Mark Scheme.md", "code": "CH09", "marks": 65})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/09 Telescopes Across the Spectrum/09 Exam Paper.md", "ms": "01 Chapters/09 Telescopes Across the Spectrum/09 Mark Scheme.md", "code": "CH09", "marks": 59})
 ```
 
 
@@ -167,12 +167,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why interferometers do not replace big single dishes entirely. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why interferometers do not replace big single dishes entirely. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why different wavebands reveal different kinds of object. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why different wavebands reveal different kinds of object. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -180,6 +180,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> Roughly how accurate must a mirror surface be to work well at 10 μm? <span class="xm">[1]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why the infrared is used to study star formation and the Galactic Centre. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about telescopes across the spectrum.
@@ -194,12 +199,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the infrared is used to study star formation and the Galactic Centre. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why a single radio dish has poor angular resolution. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a single radio dish has poor angular resolution. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why there is an optimum size for a pinhole. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -221,17 +226,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why there is an optimum size for a pinhole. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why radio telescopes can be much larger than optical telescopes. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Explain why interferometers need many baselines. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why radio telescopes can be much larger than optical telescopes. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Explain why interferometers need many baselines. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why X-rays need grazing-incidence mirrors. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -248,19 +253,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why X-rays need grazing-incidence mirrors. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how very-high-energy gamma rays can be detected by ground telescopes. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Explain why ultraviolet, X-ray and gamma-ray astronomy must be done from space. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how very-high-energy gamma rays can be detected by ground telescopes. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how a two-element interferometer locates a source. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why ultraviolet, X-ray and gamma-ray astronomy must be done from space. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Estimate the optimal pinhole diameter for a pinhole camera with screen distance 0.37 m at a wavelength of 1.00 × 10⁻⁹ m. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 > [!pagefoot]

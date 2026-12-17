@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP01"
-marks: 85
+marks: 84
 type: "paper"
 markscheme: "PP01 Mark Scheme"
 chapters: [2, 4, 5, 10, 11, 13, 14, 15, 16, 20]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP01 Mark 
 
 > [!paper] PP01 · Introduction to Astrophysics practice paper
 > **Past Paper 1 · whole course**
-> Time allowed: **2 hours** · Total: **85 marks**
+> Time allowed: **2 hours** · Total: **84 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (74 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP01 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "code": "PP01", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 16], [13, 15], [14, 14], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "code": "PP01", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 16], [13, 15], [14, 14], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP01 Mark Scheme.md", "code": "PP01", "marks": 85})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP01 Mark Scheme.md", "code": "PP01", "marks": 84})
 ```
 
 
@@ -173,12 +173,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the Doppler effect gives only part of a star's velocity. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain how the Doppler effect gives only part of a star's velocity. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why Cepheid variables are useful standard candles. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why Cepheid variables are useful standard candles. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -195,9 +195,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the neutron-star merger GW170817 was so important. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why black holes do not "suck in" everything around them. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Find the Schwarzschild radius of a 1.9 × 10⁹ solar-mass black hole. <span class="xm">[2]</span>
@@ -205,12 +205,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why black holes do not "suck in" everything around them. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the Roche limit exists. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why the Roche limit exists. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why spring tides are higher than neap tides. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(g)</span> Explain how LIGO detects gravitational waves. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -301,9 +306,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why white dwarfs are hot but faint. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why white dwarfs are hot but faint. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Find the mean density of a white dwarf of 0.88 $M_\odot$ and radius 7,300 km. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 > [!pagefoot]

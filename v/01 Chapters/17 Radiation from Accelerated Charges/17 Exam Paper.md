@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 17
 page: "paper"
 paper: "CH17"
-marks: 58
+marks: 59
 type: "paper"
 markscheme: "17 Mark Scheme"
 chapters: [17]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Radiation from Accel
 
 > [!paper] CH17 · Introduction to Astrophysics practice paper
 > **Chapter 17: Radiation from Accelerated Charges**
-> Time allowed: **1 hour 15 minutes** · Total: **58 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (48 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (49 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Radiation from Accel
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/17 Radiation from Accelerated Charges/17 Exam Paper.md", "code": "CH17", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/17 Radiation from Accelerated Charges/17 Exam Paper.md", "code": "CH17", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 11], [14, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/17 Radiation from Accelerated Charges/17 Exam Paper.md", "ms": "01 Chapters/17 Radiation from Accelerated Charges/17 Mark Scheme.md", "code": "CH17", "marks": 58})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/17 Radiation from Accelerated Charges/17 Exam Paper.md", "ms": "01 Chapters/17 Radiation from Accelerated Charges/17 Mark Scheme.md", "code": "CH17", "marks": 59})
 ```
 
 
@@ -226,9 +226,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a particle's ionisation is greatest near the end of its track. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a particle's ionisation is greatest near the end of its track. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> A nucleus of charge 26e passes an electron at collision parameter 3.50 × 10⁻¹⁰ m with speed 2.70 × 10⁶ m s⁻¹. Find the momentum given to the electron. <span class="xm">[2]</span>
@@ -263,7 +263,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the logarithm appears in the ionisation loss formula. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the logarithm appears in the ionisation loss formula. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain why the ionisation loss rate depends on $1/v^2$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 2
 page: "paper"
 paper: "CH02"
-marks: 63
+marks: 60
 type: "paper"
 markscheme: "02 Mark Scheme"
 chapters: [2]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Mapping the Sky - Po
 
 > [!paper] CH02 · Introduction to Astrophysics practice paper
 > **Chapter 2: Mapping the Sky: Positions, Distances and Brightness**
-> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Mapping the Sky - Po
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "code": "CH02", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 14], [13, 15], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "code": "CH02", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 12], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "ms": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Mark Scheme.md", "code": "CH02", "marks": 63})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "ms": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Mark Scheme.md", "code": "CH02", "marks": 60})
 ```
 
 
@@ -172,9 +172,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(e)</span> A star at 180 pc has apparent magnitude 5.5. What is its absolute magnitude? <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about mapping the sky: positions, distances and brightness.
@@ -189,7 +194,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how parallax gives a star's distance. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how parallax gives a star's distance. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -199,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the magnitude scale is logarithmic. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why the magnitude scale is logarithmic. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -221,14 +226,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why Type Ia supernovae can measure distances to gigaparsecs. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why Type Ia supernovae can measure distances to gigaparsecs. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why parallax only works out to about 10 kpc. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why parallax only works out to about 10 kpc. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about mapping the sky: positions, distances and brightness.
@@ -243,14 +248,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how interstellar dust affects distance measurements. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how interstellar dust affects distance measurements. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why we need several different distance methods. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why we need several different distance methods. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> A star of absolute magnitude 1.9 has apparent magnitude 8.8. Ignoring extinction, how far away is it? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> What angle, in arcminutes, does the Sun subtend? (diameter 1.39 × 10⁹ m, distance 1.50 × 10¹¹ m) <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 > [!pagefoot]

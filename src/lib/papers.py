@@ -57,13 +57,25 @@ def _calc_ms(q):
 
 
 def _why_ms(w, mk):
+    """Mark points for an explain question: never the same point twice. Returns (marks, points)."""
     sents = [x.strip() for x in re.split(r"(?<=[.])\s+", w["a"]) if len(x.strip()) > 8]
-    while len(sents) < mk:
-        sents.append(sents[-1])
+    if len(sents) < mk:   # split long sentences at clause breaks to get more distinct points
+        finer = []
+        for x in sents:
+            bits = [b.strip() for b in re.split(r";\s+|,\s+(?=so |which |because |while |and so |giving |making )", x) if len(b.strip()) > 12]
+            finer.extend(bits if len(bits) > 1 else [x])
+        sents = finer
+    seen, uniq = set(), []
+    for x in sents:
+        if x.lower() not in seen:
+            seen.add(x.lower()); uniq.append(x)
+    sents = uniq or [w["a"].strip()]
+    mk = max(1, min(mk, len(sents)))
     if len(sents) > mk:
         k = math.ceil(len(sents) / mk)
-        sents = [" ".join(sents[i:i + k]) for i in range(0, len(sents), k)][:mk]
-    return [s + " ✓" for s in sents]
+        sents = [" ".join(sents[i:i + k]) for i in range(0, len(sents), k)]
+        mk = len(sents)
+    return mk, [x[0].upper() + x[1:] + ("" if x.endswith(".") else ".") + " ✓" for x in sents]
 
 
 def _def_ms(term, d):
@@ -117,8 +129,8 @@ def qbank(CHS):
             mk = _marks(s["q"])
             add(topic=C["meta"].get("short", C["title"]), type=typ, level=2 if mk <= 3 else 3, marks=mk, q=s["q"], options=None, answer=None, ms=s["ms"], guidance=s["g"] or "")
         for w in C["why"][:1]:
-            mk = min(4, max(2, len(w["kw"])))
-            add(topic=C["meta"].get("short", C["title"]), type="explain", level=2, marks=mk, q=f"{w['q']} [{mk}]", options=None, answer=None, ms=_why_ms(w, mk), guidance="Credit any clear wording that makes each point.")
+            mk, pts = _why_ms(w, min(4, max(2, len(w["kw"]))))
+            add(topic=C["meta"].get("short", C["title"]), type="explain", level=2, marks=mk, q=f"{w['q']} [{mk}]", options=None, answer=None, ms=pts, guidance="Credit any clear wording that makes each point.")
         # 14 questions per chapter (15 for chapters 1-5): 24 chapters give 341, the same as OrgChem's bank
         ncalc = 14 - (min(5, len(C["mcq"])) + min(5, len(C["short"])) + min(1, len(C["why"]))) + (1 if n <= 5 else 0)
         for i in range(ncalc):
@@ -167,8 +179,8 @@ def _structured(P, n, qnum, seed, target):
         parts.append((_strip_marks(s["q"]), _marks(s["q"]), " <br> ".join(s["ms"]), s["g"] or "Credit equivalent wording.", "AO1.2"))
     else:
         w = P.take(n, "why")
-        mk = min(4, max(2, len(w["kw"])))
-        parts.append((w["q"], mk, " <br> ".join(_why_ms(w, mk)), "Each point needs a clear statement; IGNORE irrelevant material.", "AO2.2"))
+        mk, pts = _why_ms(w, min(4, max(2, len(w["kw"]))))
+        parts.append((w["q"], mk, " <br> ".join(pts), "Each point needs a clear statement; IGNORE irrelevant material.", "AO2.2"))
     tot = sum(p[1] for p in parts)
     tries = 0
     while tot < target and tries < 4:
@@ -180,8 +192,8 @@ def _structured(P, n, qnum, seed, target):
             parts.append((_strip_marks(g["q"]), g["marks"], " <br> ".join(_calc_ms(g)), f"Accept {g['ans_text']} ± 3 %.", "AO2.1"))
         else:
             w = P.take(n, "why")
-            mk = min(4, max(2, len(w["kw"])))
-            parts.append((w["q"], mk, " <br> ".join(_why_ms(w, mk)), "Credit equivalent physics.", "AO3.1"))
+            mk, pts = _why_ms(w, min(4, max(2, len(w["kw"]))))
+            parts.append((w["q"], mk, " <br> ".join(pts), "Credit equivalent physics.", "AO3.1"))
         tot = sum(p[1] for p in parts)
     return parts
 
@@ -201,21 +213,24 @@ def _paper_md(P, code, title, chapters_in, mcqs, sqs, paper_path, ms_path, mins,
           site("Exam Prep" if not n_for_fm else "Chapters"), crumbs, tabs_ms or "",
           dv("openx", {"items": [[paper_path, "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"}),
           f"> [!ms] {code} Mark Scheme · {title}\n> Maximum mark **{total}**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis, interpretation and evaluation.\n> **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **ORA** = or reverse argument · **/** = alternative wording · **()** = words not needed for the mark.",
-          "## Section A\n\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|"]
+          ]
+    tab = ["## Section A\n\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|"]
     for i, (m, chn) in enumerate(mcqs):
         body.append(f'<span class="xq">{i+1}</span> {m["q"]}\n\n> [!mcq|c{2 if max(len(o) for o in m["opts"]) > 28 else 4}]\n' + "\n".join(f"> - **{LET[k]}** {o}" for k, o in enumerate(m["opts"])) +
                     '\n\n<div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>\n')
-        ms.append(f"| {i+1} | {LET[m['ans']]} | 1 | AO1.1 | {(m['ex'] or '').replace('|', '/')} |")
+        tab.append(f"| {i+1} | {LET[m['ans']]} | 1 | AO1.1 | {(m['ex'] or '').replace('|', '/')} |")
+    ms.append("\n".join(tab))
     body.append("## Section B\n")
     for k, (stem, parts) in enumerate(sqs):
         qn = len(mcqs) + k + 1
         body.append(f'<span class="xq">{qn}</span> {stem}\n')
-        ms.append(f"\n### Question {qn}\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|")
+        tab = [f"### Question {qn}\n| Question | Answer | Marks | AO | Guidance |\n|---|---|---|---|---|"]
         for pi, (txt, mk, ans, guide, ao) in enumerate(parts):
             L = "abcdefgh"[pi]
             lines = 2 if mk <= 2 else 4
             body.append(f'<span class="xp">({L})</span> {txt} <span class="xm">[{mk}]</span>\n\n> [!answerlines|{lines}]\n>\n')
-            ms.append(f"| {qn} ({L}) | {ans.replace('|', '/')} | {mk} | {ao} | {guide.replace('|', '/')} |")
+            tab.append(f"| {qn} ({L}) | {ans.replace('|', '/')} | {mk} | {ao} | {guide.replace('|', '/')} |")
+        ms.append("\n".join(tab))
     foot = pagefoot([("Past Papers", "← Back to Past Papers"), ("00 Home", "⌂ Home")])
     return join(*body, foot), join(*ms, foot), total
 
@@ -310,7 +325,8 @@ def build(CHS, TOTAL):
                     mk = 30 - m
                     if mk < 2:
                         continue
-                q = {"type": "explain", "marks": mk, "q": f"{w['q']} [{mk}]", "ms": _why_ms(w, mk), "guidance": "Credit equivalent wording."}
+                mk, pts = _why_ms(w, mk)
+                q = {"type": "explain", "marks": mk, "q": f"{w['q']} [{mk}]", "ms": pts, "guidance": "Credit equivalent wording."}
             k += 1
             q.update({"id": f"mp{s}-{k}", "chapter": n, "options": None, "answer": None})
             qs.append(q)

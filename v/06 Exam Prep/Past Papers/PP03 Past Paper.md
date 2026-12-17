@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP03"
-marks: 85
+marks: 83
 type: "paper"
 markscheme: "PP03 Mark Scheme"
 chapters: [1, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 18, 19, 22, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Mark 
 
 > [!paper] PP03 · Introduction to Astrophysics practice paper
 > **Past Paper 3 · whole course**
-> Time allowed: **2 hours** · Total: **85 marks**
+> Time allowed: **2 hours** · Total: **83 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,12 +37,12 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "code": "PP03", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 16], [14, 13], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "code": "PP03", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 14], [13, 16], [14, 14], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP03 Mark Scheme.md", "code": "PP03", "marks": 85})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP03 Mark Scheme.md", "code": "PP03", "marks": 83})
 ```
 
 
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the radii of giant planets and brown dwarfs hardly change with mass. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the neutrino was predicted from beta decay. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -178,9 +178,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why the neutrino was predicted from beta decay. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why rocky bodies follow $R \propto M^{1/3}$. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(g)</span> Calculate the gravitational force between the Earth (mass 5.97 × 10²⁴ kg) and the Moon (mass 7.35 × 10²² kg), separated by 3.84 × 10⁸ m. <span class="xm">[2]</span>
@@ -264,12 +264,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why massive stars have convective cores while the Sun has a convective envelope. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the Sun's surface is about 1000 times cooler than its core. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the Sun's surface is about 1000 times cooler than its core. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why main-sequence stars all have similar central temperatures. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -291,12 +291,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how mass transfer starts in a close binary. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how mass transfer starts in a close binary. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why the mass function gives a lower limit on the mass of a compact object. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why the mass function gives a lower limit on the mass of a compact object. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -306,9 +306,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why the temperature of a thin accretion disc varies as $R^{-3/4}$. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why the temperature of a thin accretion disc varies as $R^{-3/4}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(g)</span> Find the radius of the innermost stable circular orbit around a non-rotating black hole of 1.00 × 10⁹ $M_\odot$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 > [!pagefoot]

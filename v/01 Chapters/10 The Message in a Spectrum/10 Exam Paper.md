@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 10
 page: "paper"
 paper: "CH10"
-marks: 61
+marks: 64
 type: "paper"
 markscheme: "10 Mark Scheme"
 chapters: [10]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 The Message in a Spe
 
 > [!paper] CH10 · Introduction to Astrophysics practice paper
 > **Chapter 10: The Message in a Spectrum**
-> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **64 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (54 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,12 +41,12 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 The Message in a Spe
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "code": "CH10", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 13], [13, 13], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "code": "CH10", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 13], [13, 13], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "ms": "01 Chapters/10 The Message in a Spectrum/10 Mark Scheme.md", "code": "CH10", "marks": 61})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "ms": "01 Chapters/10 The Message in a Spectrum/10 Mark Scheme.md", "code": "CH10", "marks": 64})
 ```
 
 
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a classical model of the atom fails. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why a classical model of the atom fails. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -180,6 +180,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> The Hα line (rest 656.3 nm) is observed at 656.311 nm. Find the radial velocity. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why the spectral sequence is a temperature sequence, not a composition sequence. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about the message in a spectrum.
@@ -231,7 +236,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the spectral sequence is a temperature sequence, not a composition sequence. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why the hydrogen Balmer lines are strongest in A stars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -248,7 +253,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the hydrogen Balmer lines are strongest in A stars. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain limb darkening. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -258,9 +263,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain limb darkening. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why rare elements like sodium can produce strong absorption lines. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Use the Rydberg formula to find the wavelength of the hydrogen line from $n = 7$ to $n = 3$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 > [!pagefoot]

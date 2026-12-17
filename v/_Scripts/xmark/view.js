@@ -145,7 +145,7 @@ if (typeof dv !== "undefined") {
     // where each answer box sits: read the paper's own markdown, paragraph by paragraph
     let src = ""; try { src = await ad.read(o.paper); } catch (e) {}
     const plain = s => String(s).replace(/<[^>]+>/g, "").replace(/!\[\[[^\]]*\]\]/g, "").replace(/\[\[([^\]|]*\|)?([^\]]*)\]\]/g, "$2").replace(/[*_`$\\]/g, "").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase();
-    const parts = window.ocMS.partsOf(src).map(x => Object.assign(x, { fp: x.mcq ? "" : plain(x.para).slice(0, 48) }));
+    const parts = window.ocMS.partsOf(src).map(x => Object.assign(x, { fp: x.mcq ? "" : plain(String(x.para).replace(/\$\$[\s\S]*?\$\$|\$[^$\n]*\$/g, " ")).slice(0, 48) }));
     const rowFor = (key) => {
       let r = byK[window.ocMS.norm(key)] || window.ocMS.subRow(rows, key) || byK[window.ocMS.norm(key.replace(/\s.*$/, ""))] || null;
       const p = parts.find(x => x.key === key);
@@ -238,7 +238,8 @@ if (typeof dv !== "undefined") {
       sc.querySelectorAll("span.xm").forEach(xm => {
         if (xm.closest(".xans") || xm.dataset.xm) return;
         const blk = xm.closest("p, li, td") || xm.parentElement; const holder = blk;
-        const fp = (blk.textContent || "").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase().slice(0, 48);
+        const cl = blk.cloneNode(true); cl.querySelectorAll(".katex, .math, mjx-container, math").forEach(m => m.remove());   // maths is left out of the match on both sides
+        const fp = (cl.textContent || "").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase().slice(0, 48);
         const used = new Set([...hosts.keys()]);
         const p = written.find(x => !used.has(x.key) && x.fp && (x.fp.startsWith(fp.slice(0, 30)) || fp.startsWith(x.fp.slice(0, 30)))) || null;
         xm.dataset.xm = "1"; if (!p) return;
