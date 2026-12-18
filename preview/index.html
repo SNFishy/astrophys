@@ -170,6 +170,11 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
 .bars div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; justify-content: flex-end; }
 .bars i { width: 100%; max-width: 40px; border-radius: 12px; background: linear-gradient(180deg, #d9d3ff, #efedff); transition: height 1s var(--ease); }
 .bars div.today i { background: linear-gradient(180deg, #8b7cf6, #6c5ce7); box-shadow: 0 10px 20px -8px rgba(108,92,231,.7); }
+.tot { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 22px; }
+.tot .card { padding: 20px 22px; transition: transform .3s var(--ease); }
+.tot .card:hover { transform: translateY(-3px); }
+.tot b { display: block; font-family: Sora, sans-serif; font-weight: 400; font-size: 26px; color: var(--text); }
+.tot span { font-size: 12.5px; color: var(--muted); }
 .bars span { font-size: 12px; color: var(--muted); }
 .heat { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; margin-top: 16px; }
 .heat i { aspect-ratio: 1; border-radius: 7px; }
@@ -194,6 +199,39 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
   .note-bar { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* ---------- dark mode ---------- */
+.iconbtn.theme::after { display: none; }
+html, body, .rail, .search, .iconbtn, .card, .field, .fcard, .seg, .tabbar, .side-l a, .opt, .ch, .stat { transition: background-color .45s var(--ease), color .45s var(--ease), border-color .45s var(--ease), box-shadow .45s var(--ease); }
+html.dark { --bg: #0f0d1f; --card: #1b1833; --card2: #252145; --line: rgba(255,255,255,.07); --text: #ecebfa; --muted: #a29fc4; --faint: #6f6b93; --accent: #8b7cf6;
+  --shadow: 0 12px 32px -14px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.04); background: #0f0d1f; color-scheme: dark; }
+html.dark body { background: radial-gradient(900px 500px at 85% -5%, rgba(108,92,231,.28), transparent 60%), radial-gradient(800px 500px at -10% 100%, rgba(60,90,200,.18), transparent 60%), linear-gradient(180deg, #13112a, #0c0a1a); background-attachment: fixed; }
+html.dark .rail { background: rgba(27,24,51,.8); }
+html.dark .search, html.dark .iconbtn, html.dark .seg, html.dark .field, html.dark .fcard, html.dark .side-l a, html.dark .btn.ghost, html.dark .tabbar { background: var(--card); }
+html.dark .iconbtn::after { border-color: var(--card); }
+html.dark .nav.on, html.dark .ch .n { background: #2a2552; }
+html.dark .ch .n { color: #c9c2ff; box-shadow: none; }
+html.dark .stat:nth-child(1) { background: #241f47; } html.dark .stat:nth-child(2) { background: #1a2544; } html.dark .stat:nth-child(3) { background: #16302a; } html.dark .stat:nth-child(4) { background: #33261a; }
+html.dark .stat .ic { background: rgba(255,255,255,.08); color: #c9c2ff; }
+html.dark .opt { background: var(--card2); border-color: transparent; }
+html.dark .opt.ok { background: #143329; border-color: #22b07d; } html.dark .opt.bad { background: #3a1b26; border-color: #ff8fa3; }
+html.dark .bars i { background: linear-gradient(180deg, #3a3470, #262150); }
+html.dark .tabbar .fab { border-color: #0f0d1f; }
+html.dark .play { color: #1d1a3a; }
+html.dark .note-bar { background: #ecebfa; color: #1d1a3a; }
+html.dark .tag { background: #2a2552; }
+html.dark svg text[fill="#1d1a3a"] { fill: #ecebfa; }
+html.dark svg circle[stroke="#efedff"] { stroke: #2a2552; }
+html.dark .fh .pc div { background: #2a2552; }
+html.dark .ch:hover { background: #2a2552; }
+html.dark .idea { border-top-color: rgba(255,255,255,.07); }
+html.dark .chev, html.dark .ch, html.dark .eq { background: var(--card2); }
+html.dark .field.open .chev { background: var(--accent); }
+html.dark .note p { color: #c4c1e0; }
+html.dark .explain { background: var(--card2); color: #c4c1e0; }
+html.dark .opt .l { background: rgba(255,255,255,.08); color: #c9c2ff; }
+html.dark .bars div.today i { background: linear-gradient(180deg, #8b7cf6, #6c5ce7); }
+html.dark .heat i { filter: brightness(1.15); }
 </style>
 </head>
 <body>
@@ -207,6 +245,8 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-set" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -239,6 +279,7 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
   <div class="top">
     <div class="search"><svg width="18" height="18"><use href="#i-search"/></svg>Search chapters, equations, objects…<kbd>Ctrl K</kbd></div>
     <div class="grow"></div>
+    <button class="iconbtn theme" id="theme" aria-label="Dark mode" title="Dark mode"><svg width="20" height="20"><use href="#i-moon"/></svg></button>
     <button class="iconbtn" aria-label="Notifications"><svg width="20" height="20"><use href="#i-bell"/></svg></button>
     <div class="avatar">F</div>
   </div>
@@ -343,10 +384,10 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
 
   <!-- PROGRESS -->
   <section class="view" id="v-progress">
-    <div class="page-h"><div class="k">Overview</div><h1>Your progress</h1></div><div class="seg" style="margin-top:20px"><button>Day</button><button class="on">Week</button><button>Month</button><button>All time</button></div>
+    <div class="page-h"><div class="k">Overview</div><h1>Your progress</h1></div><div class="seg" id="period" style="margin-top:20px"><button>Day</button><button class="on">Week</button><button>Month</button><button>All time</button></div>
     <div class="prog-top">
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div class="big">142<small> min</small></div><div class="k" style="margin-top:10px">This week</div></div><span class="tag" style="background:#e3f7ef;color:#22b07d">↑ 18 min</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div class="big" id="p-big">142<small> min</small></div><div class="k" style="margin-top:10px" id="p-lab">This week</div></div><span class="tag" id="p-tag" style="background:#e3f7ef;color:#22b07d">↑ 18 min</span></div>
         <div class="bars" id="bars"></div>
       </div>
       <div class="grid" style="grid-template-columns:1fr 1fr">
@@ -354,9 +395,10 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
           <svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#efedff" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="230 314" transform="rotate(-90 60 60)"/><defs><linearGradient id="g"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#4fd1a5"/></linearGradient></defs><text x="60" y="66" text-anchor="middle" fill="#1d1a3a" font-size="30" font-family="Sora" font-weight="300">7</text></svg>
           <div style="font-size:12.5px;color:var(--muted);text-align:center">day streak<br>best 12</div>
         </div>
-        <div class="card"><div class="k">Last 4 weeks</div><div class="heat" id="heat"></div></div>
+        <div class="card"><div class="k" id="p-heat">Last 4 weeks</div><div class="heat" id="heat"></div></div>
       </div>
     </div>
+    <div class="tot" id="p-tot"></div>
     <div class="sec-h"><h2>Badges</h2><a href="#">All badges</a></div>
     <div class="badges">
       <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#ffe08a,#c9961f)">🔥</div><b>Best streak</b><span>Gold · 12 days</span></div>
@@ -405,11 +447,40 @@ document.querySelectorAll(".seg").forEach(s => s.addEventListener("click", e => 
 // practise
 document.querySelectorAll(".opt").forEach(o => o.onclick = () => { document.querySelectorAll(".opt").forEach(x => { x.classList.remove("ok", "bad"); if (x.dataset.ok) x.classList.add("ok"); }); if (!o.dataset.ok) o.classList.add("bad"); $("#explain").classList.add("on"); });
 
-// progress
-const W = [["M", 18], ["T", 26], ["W", 9], ["T", 22], ["F", 31], ["S", 14], ["S", 22]];
-$("#bars").innerHTML = W.map(([d], i) => `<div class="${i === 6 ? "today" : ""}"><i style="height:0"></i><span>${d}</span></div>`).join("");
-const grow = () => setTimeout(() => document.querySelectorAll("#bars i").forEach((x, i) => x.style.height = (W[i][1] / 31 * 100) + "%"), 60);
-$("#heat").innerHTML = Array.from({ length: 28 }, (_, i) => { const v = [0, .2, .4, .7, 1][(i * 7 + 3) % 5]; return `<i style="background:rgba(108,92,231,${.08 + v * .8})"></i>`; }).join("");
+// theme: remembers your choice, otherwise follows the device
+const setTheme = d => { document.documentElement.classList.toggle("dark", d); $("#theme use").setAttribute("href", d ? "#i-sun" : "#i-moon"); $("#theme").title = d ? "Light mode" : "Dark mode"; document.querySelector('meta[name="theme-color"]').content = d ? "#0f0d1f" : "#ece9fb"; };
+setTheme(localStorage.getItem("astro:theme") ? localStorage.getItem("astro:theme") === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
+$("#theme").onclick = () => { const d = !document.documentElement.classList.contains("dark"); localStorage.setItem("astro:theme", d ? "dark" : "light"); setTheme(d); };
+
+// progress (example numbers)
+const P = {
+  "Day":      { big: "31", unit: " min", lab: "Today", tag: "↑ 9 min vs yesterday", max: 12,
+                bars: [["9a",6],["11a",0],["1p",12],["3p",4],["5p",0],["7p",9],["9p",0]], heat: "Last 4 weeks", cells: 28,
+                tot: [["31 min","studied"],["24","cards reviewed"],["10","questions answered"],["80%","quiz accuracy"],["1","section read"]] },
+  "Week":     { big: "142", unit: " min", lab: "This week", tag: "↑ 18 min", max: 31,
+                bars: [["M",18],["T",26],["W",9],["T",22],["F",31],["S",14],["S",22]], heat: "Last 4 weeks", cells: 28,
+                tot: [["2h 22m","studied"],["156","cards reviewed"],["64","questions answered"],["74%","quiz accuracy"],["1","paper sat"]] },
+  "Month":    { big: "9.8", unit: " h", lab: "December", tag: "↑ 2.1 h vs November", max: 190,
+                bars: [["Wk1",120],["Wk2",165],["Wk3",142],["Wk4",0]], heat: "Last 12 weeks", cells: 84,
+                tot: [["9h 47m","studied"],["612","cards reviewed"],["238","questions answered"],["71%","quiz accuracy"],["2","papers sat"]] },
+  "All time": { big: "41", unit: " h", lab: "Since you started · 9 Oct", tag: "68 study days", max: 14,
+                bars: [["Oct",6.5],["Nov",14],["Dec",9.8],["Jan",0]], heat: "Every day since you started", cells: 84,
+                tot: [["41h 12m","studied"],["6","of 24 chapters done"],["312","flashcards learned"],["1,184","questions answered"],["2","papers sat · best 68%"],["12 days","best streak"]] },
+};
+let cur = P["Week"];
+const draw = k => {
+  cur = P[k];
+  $("#p-big").innerHTML = cur.big + "<small>" + cur.unit + "</small>"; $("#p-lab").textContent = cur.lab; $("#p-tag").textContent = cur.tag; $("#p-heat").textContent = cur.heat;
+  const last = cur.bars.reduce((a, [, v], i) => v ? i : a, 0);
+  $("#bars").innerHTML = cur.bars.map(([d], i) => `<div class="${i === last ? "today" : ""}"><i style="height:0"></i><span>${d}</span></div>`).join("");
+  $("#heat").style.gridTemplateColumns = cur.cells > 28 ? "repeat(12, 1fr)" : ""; $("#heat").style.gap = cur.cells > 28 ? "4px" : "";
+  $("#heat").innerHTML = Array.from({ length: cur.cells }, (_, i) => { const v = [0, .2, .4, .7, 1][(i * 7 + 3) % 5]; return `<i style="background:rgba(108,92,231,${.08 + v * .8})"></i>`; }).join("");
+  $("#p-tot").innerHTML = cur.tot.map(([n, l]) => `<div class="card"><b>${n}</b><span>${l}</span></div>`).join("");
+  grow();
+};
+const grow = () => setTimeout(() => document.querySelectorAll("#bars i").forEach((x, i) => x.style.height = (cur.bars[i][1] / cur.max * 100) + "%"), 60);
+$("#period").addEventListener("click", e => { const b = e.target.closest("button"); if (b) draw(b.textContent); });
+draw("Week");
 </script>
 </body>
 </html>
