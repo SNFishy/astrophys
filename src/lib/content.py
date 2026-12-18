@@ -23,6 +23,23 @@ Sections start with a line '=== name'. Formats:
 import re
 
 
+def _weave(simple, EX):
+    """Put each section's longer explanation under its simple-notes heading, after the bullets and before 'Why it matters'."""
+    parts = re.split(r"^(## .+)$", simple, flags=re.M)
+    out = [parts[0]]
+    for i in range(1, len(parts), 2):
+        h, body = parts[i], parts[i + 1]
+        m = re.search(r"\((\d+)\.(\d+)(?:\s*[–-]\s*(?:\d+\.)?(\d+))?\)", h)
+        ids = [f"{m.group(1)}.{k}" for k in range(int(m.group(2)), int(m.group(3) or m.group(2)) + 1)] if m else []
+        txt = "\n\n".join(EX[x] for x in ids if x in EX)
+        if txt:
+            block = "\n\n" + txt + "\n\n"
+            w = body.find("> [!why]")
+            body = (body[:w].rstrip() + block + body[w:]) if w >= 0 else (body.rstrip() + block)
+        out += [h, body]
+    return "".join(out)
+
+
 def parse(path):
     text = open(path, encoding="utf-8").read()
     secs, cur, buf = {}, None, []
@@ -61,6 +78,14 @@ def parse(path):
     C["title"] = meta["title"]
     C["source"] = secs.get("source", "")
     C["simple"] = secs.get("simple", "")
+    # longer plain-words explanations per section: '@ 12.1' then paragraphs, inserted into the simple notes
+    C["explain"] = {}
+    for blk in re.split(r"^@ ", secs.get("explain", ""), flags=re.M):
+        if blk.strip():
+            sid, _, body = blk.partition("\n")
+            C["explain"][sid.strip()] = body.strip()
+    if C["explain"]:
+        C["simple"] = _weave(C["simple"], C["explain"])
     C["defs"] = [tuple(x.strip() for x in l.split("::", 1)) for l in lines(secs.get("defs"))]
     C["eqns"] = blocks_h3(secs.get("eqns", ""))
     C["cards"] = [tuple(x.strip() for x in l.split("::", 1)) for l in lines(secs.get("cards"))]

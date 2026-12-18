@@ -70,7 +70,7 @@ for n, C in sorted(CHS.items()):
             pts = [x.strip() for x in re.split(r"(?<=\.)\s+", re.sub(r"\s+", " ", re.sub(r"^>.*$", "", body, flags=re.M))) if len(x.strip()) > 30][:4]
         secs.append({"id": sid, "t": st, "items": [{"t": (x[:60] + "…") if len(x) > 60 else x, "d": x, "id": f"{sid}.{i+1}"} for i, x in enumerate(pts[:8])]})
     book_spec.append({"n": n, "t": C["title"], "secs": secs, "src": f"{nn} Source Notes", "simple": f"{nn} Simple Notes"})
-    for gi, (g, pts) in enumerate(C["spec"]):
+    for gi, (g, pts) in enumerate((x["t"], x["pts"]) for x in C["spec"]):
         spec_modules.append({"id": f"{n}.{gi+1}", "title": f"Chapter {n} · {g}", "points": [{"id": f"{n}.{gi+1}.{k+1}", "text": p, "chapters": [n], "links": [{"ch": n, "t": C["title"]}]} for k, p in enumerate(pts)]})
 
 SUB = subtopics.Matcher(CHS)
