@@ -200,6 +200,34 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
+
+/* ---------- added sections ---------- */
+.rail { gap: 2px; padding: 16px 0; overflow-y: auto; scrollbar-width: none; }
+.rail .logo { margin-bottom: 12px; }
+.rail .nav { padding: 8px 0 6px; font-size: 10.5px; }
+.tgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; margin-top: 16px; }
+.tr { display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 22px; background: var(--card); box-shadow: var(--shadow); text-align: left; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.tr:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -14px rgba(76,60,180,.32); }
+.tr .em { width: 46px; height: 46px; border-radius: 15px; display: grid; place-items: center; font-size: 22px; flex: none; background: var(--card2); }
+.tr b { display: block; font-weight: 600; font-size: 14.5px; line-height: 1.3; }
+.tr span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.tr .mini { height: 5px; border-radius: 5px; background: var(--card2); margin-top: 10px; overflow: hidden; } .tr .mini i { display: block; height: 100%; border-radius: 5px; background: var(--accent); }
+.tr small { display: block; font-size: 11.5px; color: var(--faint); margin-top: 5px; }
+.grp-h { display: flex; align-items: baseline; gap: 10px; margin: 30px 0 0; } .grp-h h3 { font-size: 18px; font-weight: 600; } .grp-h span { font-size: 13px; color: var(--muted); }
+.trt { margin-top: 22px; padding: 8px 8px 14px; }
+.trt .head, .trt .row { display: grid; grid-template-columns: 34px minmax(150px, 1.6fr) 90px minmax(120px, 1.4fr) 70px 90px; gap: 12px; align-items: center; padding: 10px 14px; }
+.trt .head { font-size: 12px; font-weight: 600; color: var(--faint); text-transform: uppercase; letter-spacing: .04em; }
+.trt .row { border-radius: 14px; transition: background .2s; } .trt .row:hover { background: var(--card2); }
+.trt .row.off { opacity: .5; }
+.trt .g { grid-column: 1 / -1; padding: 16px 14px 4px; font-weight: 600; font-size: 14px; color: var(--accent); }
+.trt .em { font-size: 18px; } .trt .nm b { font-weight: 600; font-size: 14px; display: block; } .trt .nm span { font-size: 12px; color: var(--muted); }
+.trt .num { font-weight: 600; font-variant-numeric: tabular-nums; } .trt .num small { color: var(--faint); font-weight: 400; }
+.trt .bar { height: 8px; border-radius: 8px; background: var(--card2); overflow: hidden; } .trt .bar i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(90deg, #8b7cf6, #6c5ce7); transition: width .8s var(--ease); }
+.trt .acc { font-weight: 600; } .trt .last { font-size: 12.5px; color: var(--muted); }
+.trt .sumrow { display: flex; gap: 26px; flex-wrap: wrap; padding: 12px 14px 4px; }
+.trt .sumrow div b { font-size: 22px; font-weight: 600; display: block; } .trt .sumrow div span { font-size: 12.5px; color: var(--muted); }
+@media (max-width: 760px) { .trt .head { display: none; } .trt .row { grid-template-columns: 30px 1fr 70px; } .trt .row .bar, .trt .row .last { display: none; } .trt .row .acc { grid-column: 3; } .trt .row .num { grid-column: 3; grid-row: 1; } .trt .row { row-gap: 2px; } }
+
 /* ---------- dark mode ---------- */
 .iconbtn.theme::after { display: none; }
 html, body, .rail, .search, .iconbtn, .card, .field, .fcard, .seg, .tabbar, .side-l a, .opt, .ch, .stat { transition: background-color .45s var(--ease), color .45s var(--ease), border-color .45s var(--ease), box-shadow .45s var(--ease); }
@@ -262,8 +290,12 @@ html.dark .heat i { filter: brightness(1.15); }
   <a class="nav on" data-v="home"><svg width="22" height="22"><use href="#i-home"/></svg>Home</a>
   <a class="nav" data-v="learn"><svg width="22" height="22"><use href="#i-learn"/></svg>Learn</a>
   <a class="nav" data-v="practise"><svg width="22" height="22"><use href="#i-prac"/></svg>Practise</a>
-  <a class="nav" data-v="chapter"><svg width="22" height="22"><use href="#i-book"/></svg>Chapter</a>
+  <a class="nav" data-v="lookup"><svg width="22" height="22"><use href="#i-search"/></svg>Look Up</a>
+  <a class="nav" data-v="models"><svg width="22" height="22"><use href="#i-3d"/></svg>3D</a>
+  <a class="nav" data-v="explore"><svg width="22" height="22"><use href="#i-star"/></svg>Explore</a>
+  <a class="nav" data-v="exams"><svg width="22" height="22"><use href="#i-exam"/></svg>Exams</a>
   <a class="nav" data-v="progress"><svg width="22" height="22"><use href="#i-prog"/></svg>Progress</a>
+  <a class="nav" data-v="chapter"><svg width="22" height="22"><use href="#i-book"/></svg>Chapter</a>
   <div class="spacer"></div>
   <a class="nav"><svg width="22" height="22"><use href="#i-set"/></svg>Settings</a>
 </aside>
@@ -271,8 +303,8 @@ html.dark .heat i { filter: brightness(1.15); }
   <a class="nav on" data-v="home"><svg width="22" height="22"><use href="#i-home"/></svg>Home</a>
   <a class="nav" data-v="learn"><svg width="22" height="22"><use href="#i-learn"/></svg>Learn</a>
   <a class="fab" data-v="practise" aria-label="Quick practice"><svg width="24" height="24"><use href="#i-play"/></svg></a>
-  <a class="nav" data-v="chapter"><svg width="22" height="22"><use href="#i-book"/></svg>Chapter</a>
   <a class="nav" data-v="progress"><svg width="22" height="22"><use href="#i-prog"/></svg>Progress</a>
+  <a class="nav" data-v="more"><svg width="22" height="22"><use href="#i-3d"/></svg>More</a>
 </nav>
 
 <main>
@@ -368,6 +400,10 @@ html.dark .heat i { filter: brightness(1.15); }
       <a class="card pc2 hov"><div class="pi" style="background:linear-gradient(135deg,#fbbf6a,#e08a1e)"><svg width="22" height="22"><use href="#i-sigma"/></svg></div><b>Calculations</b><span>Endless numeric problems</span></a>
       <a class="card pc2 hov"><div class="pi" style="background:linear-gradient(135deg,#f49ac1,#c94f8a)"><svg width="22" height="22"><use href="#i-exam"/></svg></div><b>Papers</b><span>40 papers, 50 mini papers</span></a>
     </div>
+    <div class="sec-h"><h2>All 40 trainers</h2><a data-v="progress">Your stats →</a></div>
+    <div class="seg" id="tr-filter"><button class="on">All</button><button>Recall</button><button>Understanding</button><button>Calculation</button><button>Exam Practice</button></div>
+    <div id="tr-all"></div>
+    <div class="sec-h"><h2>Try one</h2></div>
     <div class="card q">
       <div class="tags"><span class="tag">Chapter 12</span><span class="tag">Multiple choice</span><span class="tag">1 mark</span></div>
       <h2>Why is the first step of the proton–proton chain so slow?</h2>
@@ -382,6 +418,18 @@ html.dark .heat i { filter: brightness(1.15); }
     </div>
   </section>
 
+
+  <!-- LOOK UP -->
+  <section class="view" id="v-lookup"><div class="page-h"><div class="k">Look Up</div><h1>Reference</h1></div><div class="tgrid"><a class="tr"><div class="em">✅</div><div><b>Spec Checklist</b><span>Course spec + notes, red/yellow/green</span></div></a><a class="tr"><div class="em">📋</div><div><b>Physics Data Sheet</b><span>Constants, units, prefixes, formulae</span></div></a><a class="tr"><div class="em">🌌</div><div><b>Astrophysics Data Sheet</b><span>Astro constants and formulae</span></div></a><a class="tr"><div class="em">📒</div><div><b>Data Book</b><span>Stars, planets, galaxies, cosmology, lines</span></div></a><a class="tr"><div class="em">🧮</div><div><b>All Equations</b><span>242 equations, searchable</span></div></a><a class="tr"><div class="em">📖</div><div><b>All Definitions</b><span>754 definitions, searchable</span></div></a><a class="tr"><div class="em">✍️</div><div><b>Derivation Index</b><span>Every derivation by chapter</span></div></a><a class="tr"><div class="em">🗝️</div><div><b>Command Words</b><span>What each exam word asks</span></div></a><a class="tr"><div class="em">🔎</div><div><b>Search</b><span>Search the whole site</span></div></a></div></section>
+  <!-- 3D -->
+  <section class="view" id="v-models"><div class="page-h"><div class="k">3D</div><h1>3D models</h1></div><div class="tgrid"><a class="tr"><div class="em">🌀</div><div><b>Orbits & gravity</b><span>Ellipses, energy, Lagrange points</span></div></a><a class="tr"><div class="em">🕳️</div><div><b>Tides & black holes</b><span>Tidal stretch, horizons, lensing</span></div></a><a class="tr"><div class="em">🌈</div><div><b>Light & spectra</b><span>Blackbodies and spectral lines</span></div></a><a class="tr"><div class="em">🪐</div><div><b>Planets</b><span>The Solar System to scale</span></div></a><a class="tr"><div class="em">🔭</div><div><b>Exoplanets</b><span>Transits and radial velocity</span></div></a><a class="tr"><div class="em">⭐</div><div><b>Stars</b><span>Inside a star, the HR diagram</span></div></a><a class="tr"><div class="em">💥</div><div><b>Stellar death</b><span>White dwarfs, neutron stars, supernovae</span></div></a><a class="tr"><div class="em">⚡</div><div><b>High energy</b><span>Synchrotron, jets, accretion discs</span></div></a><a class="tr"><div class="em">🌌</div><div><b>Galaxies</b><span>Spirals, rotation curves, AGN</span></div></a><a class="tr"><div class="em">🎆</div><div><b>Cosmology</b><span>Expansion and the CMB</span></div></a></div></section>
+  <!-- EXPLORE -->
+  <section class="view" id="v-explore"><div class="page-h"><div class="k">Explore</div><h1>Labs and tools</h1></div><div class="tgrid"><a class="tr"><div class="em">🌀</div><div><b>Orbit Lab</b><span>Kepler's laws, energy, Lagrange points</span></div></a><a class="tr"><div class="em">🌈</div><div><b>Light Lab</b><span>Blackbodies, parallax, resolution, spectra</span></div></a><a class="tr"><div class="em">⭐</div><div><b>Star Lab</b><span>HR diagram, binaries, fusion, cluster ages</span></div></a><a class="tr"><div class="em">💥</div><div><b>Stellar Death Lab</b><span>White dwarfs, pulsars, core collapse</span></div></a><a class="tr"><div class="em">⚡</div><div><b>High-Energy Lab</b><span>Synchrotron, Compton, accretion, shocks</span></div></a><a class="tr"><div class="em">🌌</div><div><b>Galaxy Lab</b><span>Rotation curves, lensing, AGN</span></div></a><a class="tr"><div class="em">🎆</div><div><b>Cosmology Lab</b><span>Expansion, Friedmann, the CMB</span></div></a><a class="tr"><div class="em">📒</div><div><b>Data Book</b><span>Every table of numbers</span></div></a><a class="tr"><div class="em">🕸️</div><div><b>Chapter Mind Maps</b><span>Each chapter on one page</span></div></a><a class="tr"><div class="em">🌙</div><div><b>Study Ambience</b><span>Calm full-screen focus mode</span></div></a><a class="tr"><div class="em">🎨</div><div><b>Look and Feel</b><span>Accent colour, text size, width</span></div></a></div></section>
+  <!-- EXAMS -->
+  <section class="view" id="v-exams"><div class="page-h"><div class="k">Exams</div><h1>Exam prep</h1></div><div class="tgrid"><a class="tr"><div class="em">📄</div><div><b>Past Papers</b><span>40 papers + mark schemes</span></div></a><a class="tr"><div class="em">⏱️</div><div><b>Mini Papers</b><span>50 papers, 30 min, 30 marks</span></div></a><a class="tr"><div class="em">🕐</div><div><b>Mock Exams</b><span>Pick chapters + length, grade estimate</span></div></a><a class="tr"><div class="em">🗓️</div><div><b>Revision Planner</b><span>Daily plan to a goal date</span></div></a><a class="tr"><div class="em">✅</div><div><b>Spec Checklist</b><span>Course spec + notes</span></div></a><a class="tr"><div class="em">🌌</div><div><b>Astrophysics Data Sheet</b><span>Use it in every paper</span></div></a><a class="tr"><div class="em">📒</div><div><b>Mistake Log</b><span>Every mark you dropped</span></div></a><a class="tr"><div class="em">🎯</div><div><b>Missed Topics Deck</b><span>Cards from your weak topics</span></div></a><a class="tr"><div class="em">♻️</div><div><b>Trainer Mistakes Deck</b><span>Cards from trainer misses</span></div></a><a class="tr"><div class="em">🔀</div><div><b>Weekly Interleaved Deck</b><span>A mixed deck each week</span></div></a></div></section>
+  <!-- MORE (phone) -->
+  <section class="view" id="v-more"><div class="page-h"><div class="k">Everything</div><h1>More</h1></div>
+    <div class="tgrid"><a class="tr" data-v="practise"><div class="em">🎯</div><div><b>Practise</b><span>All 40 trainers</span></div></a><a class="tr" data-v="lookup"><div class="em">🔎</div><div><b>Look Up</b><span>Data sheets, equations, definitions</span></div></a><a class="tr" data-v="models"><div class="em">🧊</div><div><b>3D models</b><span>10 interactive scenes</span></div></a><a class="tr" data-v="explore"><div class="em">🔭</div><div><b>Explore</b><span>7 labs and tools</span></div></a><a class="tr" data-v="exams"><div class="em">📄</div><div><b>Exams</b><span>Papers, mocks, planner</span></div></a><a class="tr" data-v="chapter"><div class="em">📘</div><div><b>Chapter page</b><span>Example chapter</span></div></a></div></section>
   <!-- PROGRESS -->
   <section class="view" id="v-progress">
     <div class="page-h"><div class="k">Overview</div><h1>Your progress</h1></div><div class="seg" id="period" style="margin-top:20px"><button>Day</button><button class="on">Week</button><button>Month</button><button>All time</button></div>
@@ -399,6 +447,8 @@ html.dark .heat i { filter: brightness(1.15); }
       </div>
     </div>
     <div class="tot" id="p-tot"></div>
+    <div class="card trt" id="p-trt"></div>
+    <div class="sec-h"><h2>More progress pages</h2></div><div class="tgrid"><a class="tr"><div class="em">📈</div><div><b>All-Time Stats</b><span>Everything, all time</span></div></a><a class="tr"><div class="em">🗺️</div><div><b>Quests and Records</b><span>Quests and bests</span></div></a><a class="tr"><div class="em">🏅</div><div><b>Badges</b><span>Bronze to diamond</span></div></a><a class="tr"><div class="em">🔥</div><div><b>Weak Spots</b><span>Where marks are lost</span></div></a><a class="tr"><div class="em">📊</div><div><b>Progress Report</b><span>This week vs last</span></div></a><a class="tr"><div class="em">⏱️</div><div><b>Focus Timer</b><span>Timed sessions</span></div></a><a class="tr"><div class="em">🧭</div><div><b>Study Plan</b><span>What to do next</span></div></a><a class="tr"><div class="em">🗓️</div><div><b>Revision Planner</b><span>Daily plan to a goal date</span></div></a></div>
     <div class="sec-h"><h2>Badges</h2><a href="#">All badges</a></div>
     <div class="badges">
       <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#ffe08a,#c9961f)">🔥</div><b>Best streak</b><span>Gold · 12 days</span></div>
@@ -452,6 +502,28 @@ const setTheme = d => { document.documentElement.classList.toggle("dark", d); $(
 setTheme(localStorage.getItem("astro:theme") ? localStorage.getItem("astro:theme") === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
 $("#theme").onclick = () => { const d = !document.documentElement.classList.contains("dark"); localStorage.setItem("astro:theme", d ? "dark" : "light"); setTheme(d); };
 
+
+// every trainer (real names and pool sizes from the app)
+const TR = [["t-flip", "🃏", "Flashcard Flip", "Every card, think then flip", "Recall", 5010], ["glossary", "🔤", "Glossary Quiz", "Definition → term, typed", "Recall", 754], ["t-define", "📖", "Define It", "Term → write the definition", "Recall", 754], ["t-eqrecall", "🧮", "Equation Recall", "Name → pick the equation", "Recall", 242], ["t-symbols", "🔣", "Symbols and Units", "What each symbol means", "Recall", 317], ["t-constants", "📋", "Constants and Data", "Values off the data sheet", "Recall", 112], ["t-bodies", "✨", "Object Facts", "Stars, galaxies, lines and bands", "Recall", 184], ["t-cloze", "✏️", "Fill the Gap", "Type the missing word", "Recall", 844], ["t-tf", "⚖️", "True or False", "Quick-fire statements", "Recall", 480], ["t-speed", "⚡", "Speed Round", "As many as you can in 60 s", "Recall", 480], ["t-why", "🧠", "Explain Why", "Written explanations, auto-marked", "Understanding", 289], ["t-concept", "💡", "Concept Check", "Multiple choice on the ideas", "Understanding", 480], ["t-oddone", "🧩", "Odd One Out", "Which doesn't belong, and why", "Understanding", 120], ["t-classify", "🗂️", "Sort It", "Put each item in its group", "Understanding", 48], ["t-order", "🔢", "Put It in Order", "Processes and sequences", "Understanding", 72], ["t-cause", "🔗", "Cause and Effect", "What does this lead to?", "Understanding", 240], ["t-mistake", "🔍", "Spot the Mistake", "Fix the wrong statement", "Understanding", 192], ["t-higher", "📊", "Higher or Lower", "Compare stars and galaxies", "Understanding", 309], ["t-derive", "✍️", "Build the Derivation", "Put each derivation's steps in order", "Understanding", 73], ["t-teach", "🗣️", "Teach It Back", "Explain a chapter in your own words", "Understanding", 79], ["t-numeric", "🔢", "Numeric Drill", "Every calculation, all chapters", "Calculation", 1000], ["t-kepler", "🌀", "Orbits and Masses", "Kepler, binaries, exoplanets", "Calculation", 84], ["t-gravity", "🕳️", "Gravity and Black Holes", "Escape, tides, R_S, Eddington", "Calculation", 105], ["t-tides", "🌌", "Galaxies and Cosmology", "Rotation curves, Hubble, early Universe", "Calculation", 117], ["t-radiation", "🌈", "Light and Spectra", "Photons, blackbodies, telescopes", "Calculation", 137], ["t-interior", "☀️", "Inside Stars", "Timescales, fusion, degeneracy, pulsars", "Calculation", 114], ["t-plasma", "⚡", "High-Energy Processes", "Synchrotron, Compton, accretion", "Calculation", 108], ["t-units", "📏", "Units and Distances", "AU, pc, ly and magnitudes", "Calculation", 279], ["t-rearrange", "🔀", "Rearrange It", "Make the variable the subject", "Calculation", 32], ["t-scaling", "📈", "Scaling Laws", "If this doubles, what happens?", "Calculation", 168], ["qbank", "❓", "Question Bank", "Exam questions, typed + auto-marked", "Exam Practice", 341], ["chq", "📝", "Chapter Questions", "Every chapter's practice questions", "Exam Practice", 1228], ["daily", "🌟", "Daily 10", "10 mixed questions a day", "Exam Practice", null], ["mini", "⏱️", "Mini Papers", "50 papers, 30 marks in 30 min", "Exam Practice", 50], ["mock", "🕐", "Mock Exams", "Timed, auto-marked, grade estimate", "Exam Practice", 341], ["paper", "📄", "Past Papers", "40 papers with mark schemes", "Exam Practice", 40], ["srs", "🔁", "Spaced Review", "Equations, definitions and misses, spaced", "Exam Practice", 996], ["redo", "♻️", "Redo Mistakes", "Everything you got wrong", "Exam Practice", null], ["t-command", "🗝️", "Command Words", "What each exam word asks for", "Exam Practice", 40], ["t-examiner", "🖊️", "Mark It Yourself", "Be the examiner: mark an answer", "Exam Practice", 369]];
+const GRP = ["Recall", "Understanding", "Calculation", "Exam Practice"];
+const hash = (k, m) => { let h = 7; for (const c of k) h = (h * 31 + c.charCodeAt(0)) % 9973; return h % m; };
+const EXF = { paper: 2, mini: 4, mock: 1, qbank: 235, chq: 502, "t-flip": 390 };
+const exN = k => { if (k in EXF) return EXF[k]; const h = hash(k, 100); return h < 12 ? 0 : 6 + h * 4; };   // example answer counts, all time
+const exA = k => .5 + hash(k + "a", 45) / 100;
+const fmtN = n => n.toLocaleString("en-GB");
+const drawTr = g => { $("#tr-all").innerHTML = GRP.filter(x => g === "All" || x === g).map(x => `<div class="grp-h"><h3>${x}</h3><span>10 trainers</span></div><div class="tgrid">${TR.filter(t => t[4] === x).map(([k, i, t, d, , n]) => { const a = exN(k), tried = n ? Math.min(n, k in EXF ? a : Math.round(a * .8)) : 0; return `<a class="tr"><div class="em">${i}</div><div style="flex:1"><b>${t}</b><span>${d}</span>${n ? `<div class="mini"><i style="width:${Math.round(100 * tried / n)}%"></i></div><small>${fmtN(tried)} of ${fmtN(n)} tried</small>` : `<small>${a ? fmtN(a) + " answered" : "Not tried yet"}</small>`}</div></a>`; }).join("")}</div>`).join(""); };
+$("#tr-filter").addEventListener("click", e => { const b = e.target.closest("button"); if (b) drawTr(b.textContent); });
+drawTr("All");
+const drawTrt = (k0, f) => {
+  const rows = TR.map(([k, i, t, d, g, n]) => { const a = Math.round(exN(k) * f); return { k, i, t, d, g, n, a, tried: n ? Math.min(n, k in EXF ? a : Math.round(a * .8)) : a, acc: a ? exA(k) : null, last: a ? (f < .05 ? "today" : ["today", "yesterday", "2 days ago", "4 days ago", "last week"][hash(k, 5)]) : "–" }; });
+  const used = rows.filter(r => r.a).length, ans = rows.reduce((s, r) => s + r.a, 0), sc = rows.filter(r => r.acc != null), acc = sc.length ? sc.reduce((s, r) => s + r.acc * r.a, 0) / Math.max(1, ans) : 0;
+  const col = v => v == null ? "var(--faint)" : v >= .75 ? "#22b07d" : v >= .5 ? "#e0a11e" : "#e5566f";
+  $("#p-trt").innerHTML = `<div class="sec-h" style="margin:10px 14px 0"><h2>Every trainer · ${k0}</h2></div>
+    <div class="sumrow"><div><b>${used}<small style="font-size:14px;color:var(--faint)">/40</small></b><span>trainers used</span></div><div><b>${fmtN(ans)}</b><span>answers marked</span></div><div><b>${Math.round(acc * 100)}%</b><span>overall accuracy</span></div></div>
+    <div class="head"><span></span><span>Trainer</span><span>Answers</span><span>Tried of pool</span><span>Accuracy</span><span>Last used</span></div>` +
+    GRP.map(g => `<div class="g">${g}</div>` + rows.filter(r => r.g === g).map(r => `<div class="row ${r.a ? "" : "off"}"><span class="em">${r.i}</span><div class="nm"><b>${r.t}</b><span>${r.d}</span></div><span class="num">${fmtN(r.a)}</span><div>${r.n ? `<div class="bar"><i style="width:${Math.round(100 * r.tried / r.n)}%"></i></div><span class="last">${fmtN(r.tried)} / ${fmtN(r.n)}</span>` : `<span class="last">no fixed pool</span>`}</div><span class="acc" style="color:${col(r.acc)}">${r.acc == null ? "–" : Math.round(r.acc * 100) + "%"}</span><span class="last">${r.last}</span></div>`).join("")).join("");
+};
+
 // progress (example numbers)
 const P = {
   "Day":      { big: "31", unit: " min", lab: "Today", tag: "↑ 9 min vs yesterday", max: 12,
@@ -465,7 +537,7 @@ const P = {
                 tot: [["9h 47m","studied"],["612","cards reviewed"],["238","questions answered"],["71%","quiz accuracy"],["2","papers sat"]] },
   "All time": { big: "41", unit: " h", lab: "Since you started · 9 Oct", tag: "68 study days", max: 14,
                 bars: [["Oct",6.5],["Nov",14],["Dec",9.8],["Jan",0]], heat: "Every day since you started", cells: 84,
-                tot: [["41h 12m","studied"],["6","of 24 chapters done"],["312","flashcards learned"],["1,184","questions answered"],["2","papers sat · best 68%"],["12 days","best streak"]] },
+                tot: [["41h 12m","studied"],["68","days studied"],["3,962","things done"],["72%","accuracy"],["12 days","best streak · now 7"],["Level 6","Star Charter · 2,480 XP"],["312 / 5,010","flashcards learned · 41 mature · 38 due"],["188 / 341","Question Bank answered"],["402 / 1,228","chapter questions tried"],["2 / 40","past papers sat · best 68%"],["4 / 50","mini papers marked"],["1","mock exam sat"],["18 / 24","chapters practised"],["9","badges started"],["14","achievements"],["126","mistakes redone"]] },
 };
 let cur = P["Week"];
 const draw = k => {
@@ -475,6 +547,7 @@ const draw = k => {
   $("#bars").innerHTML = cur.bars.map(([d], i) => `<div class="${i === last ? "today" : ""}"><i style="height:0"></i><span>${d}</span></div>`).join("");
   $("#heat").style.gridTemplateColumns = cur.cells > 28 ? "repeat(12, 1fr)" : ""; $("#heat").style.gap = cur.cells > 28 ? "4px" : "";
   $("#heat").innerHTML = Array.from({ length: cur.cells }, (_, i) => { const v = [0, .2, .4, .7, 1][(i * 7 + 3) % 5]; return `<i style="background:rgba(108,92,231,${.08 + v * .8})"></i>`; }).join("");
+  drawTrt(k, { "Day": .02, "Week": .12, "Month": .4, "All time": 1 }[k]);
   $("#p-tot").innerHTML = cur.tot.map(([n, l]) => `<div class="card"><b>${n}</b><span>${l}</span></div>`).join("");
   grow();
 };
