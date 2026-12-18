@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 11
 page: "paper"
 paper: "CH11"
-marks: 63
+marks: 60
 type: "paper"
 markscheme: "11 Mark Scheme"
 chapters: [11]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/11 The Properties of St
 
 > [!paper] CH11 · Introduction to Astrophysics practice paper
 > **Chapter 11: The Properties of Stars**
-> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/11 The Properties of St
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/11 The Properties of Stars/11 Exam Paper.md", "code": "CH11", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 14], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/11 The Properties of Stars/11 Exam Paper.md", "code": "CH11", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 13], [13, 12], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/11 The Properties of Stars/11 Exam Paper.md", "ms": "01 Chapters/11 The Properties of Stars/11 Mark Scheme.md", "code": "CH11", "marks": 63})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/11 The Properties of Stars/11 Exam Paper.md", "ms": "01 Chapters/11 The Properties of Stars/11 Mark Scheme.md", "code": "CH11", "marks": 60})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Spectroscopic binaries without eclipses give
+<span class="xq">1</span> An eclipsing binary can give the stars'
 
-> [!mcq|c4]
-> - **A** $m\sin^3 i$
-> - **B** Distances
-> - **C** Radii
-> - **D** Exact masses
+> [!mcq|c2]
+> - **A** Radii, when combined with velocities
+> - **B** Compositions only
+> - **C** Distances only
+> - **D** Ages directly
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Most of the nearest stars are
+<span class="xq">2</span> On an HR diagram temperature conventionally
 
 > [!mcq|c4]
-> - **A** White dwarfs
-> - **B** Supergiants
-> - **C** Blue giants
-> - **D** Faint red dwarfs
+> - **A** Is not shown
+> - **B** Increases upwards
+> - **C** Increases to the right
+> - **D** Increases to the left
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The lowest mass for hydrogen fusion is about
+<span class="xq">4</span> Algol dims periodically because it is
 
 > [!mcq|c4]
-> - **A** 0.008 $M_\odot$
-> - **B** 0.08 $M_\odot$
-> - **C** 0.8 $M_\odot$
-> - **D** 8 $M_\odot$
+> - **A** A supernova
+> - **B** An eclipsing binary
+> - **C** A pulsating star
+> - **D** A flare star
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A star has the Sun's radius and twice its temperature. Its luminosity is
+<span class="xq">5</span> Two stars have orbital speeds 30 and 60 km s⁻¹. Their mass ratio $m_1/m_2$ (star 1 slower) is
 
 > [!mcq|c4]
-> - **A** 4 $L_\odot$
-> - **B** 2 $L_\odot$
-> - **C** 8 $L_\odot$
-> - **D** 16 $L_\odot$
+> - **A** 4
+> - **B** 0.5
+> - **C** 1
+> - **D** 2
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Kepler's third law for a binary gives
+<span class="xq">7</span> A star has the Sun's radius and twice its temperature. Its luminosity is
 
 > [!mcq|c4]
-> - **A** The inclination
-> - **B** The mass ratio
-> - **C** The total mass
-> - **D** The heavier mass only
+> - **A** 8 $L_\odot$
+> - **B** 4 $L_\odot$
+> - **C** 16 $L_\odot$
+> - **D** 2 $L_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Two stars have orbital speeds 30 and 60 km s⁻¹. Their mass ratio $m_1/m_2$ (star 1 slower) is
+<span class="xq">8</span> Eclipsing binaries are valuable because
 
-> [!mcq|c4]
-> - **A** 1
-> - **B** 0.5
-> - **C** 2
-> - **D** 4
+> [!mcq|c2]
+> - **A** They are visual binaries
+> - **B** They are always nearby
+> - **C** $i \approx 90°$, giving true masses and radii
+> - **D** They have circular orbits
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> A main-sequence star of 2 $M_\odot$ has luminosity about
+<span class="xq">10</span> Alpha Centauri's total mass is about
 
 > [!mcq|c4]
-> - **A** 100 $L_\odot$
-> - **B** 2 $L_\odot$
-> - **C** 4 $L_\odot$
-> - **D** 11 $L_\odot$
+> - **A** 200 $M_\odot$
+> - **B** 0.2 $M_\odot$
+> - **C** 20 $M_\odot$
+> - **D** 2 $M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about the properties of stars.
 
-<span class="xp">(a)</span> Define the term *double-lined binary*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *supergiant*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -167,12 +167,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why giants must be much larger than main-sequence stars of the same temperature. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why the centre of mass of a binary does not accelerate. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the centre of mass of a binary does not accelerate. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how the mass function can reveal a black hole. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -182,14 +182,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> An eclipsing (edge-on) double-lined binary has period 11 days and orbital speeds 65 and 99 km s⁻¹. Find the total mass. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">12</span> This question is about the properties of stars.
 
-<span class="xp">(a)</span> Define the term *luminosity class*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *relative orbit*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -209,9 +204,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
+<span class="xp">(e)</span> Sirius A has $L = 25.0\,L_\odot$ and $T = 9940$ K. Find its radius in solar radii. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
 <span class="xq">13</span> This question is about the properties of stars.
 
-<span class="xp">(a)</span> Define the term *inclination*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *two-body problem*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -221,7 +221,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why eclipsing binaries are needed for precise stellar masses and radii. <span class="xm">[3]</span>
+<span class="xp">(c)</span> An edge-on double-lined binary has period 10.0 days and speed amplitudes of 50 km s⁻¹ for each star. Find the total mass. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -236,14 +236,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why white dwarfs must be very small. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">14</span> This question is about the properties of stars.
 
-<span class="xp">(a)</span> Define the term *colour index*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *main-sequence lifetime*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -253,9 +248,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why massive stars have much shorter lives than low-mass stars. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why giants must be much larger than main-sequence stars of the same temperature. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Use $L \propto M^{3.5}$ and $t \approx 10\text{ Gyr}(M/M_\odot)^{-2.5}$ to estimate the main-sequence lifetime of a 2.5 $M_\odot$ star. <span class="xm">[2]</span>
@@ -263,9 +258,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why stars cannot be less massive than about 0.08 $M_\odot$. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why the heavier star in a binary moves more slowly. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 > [!pagefoot]

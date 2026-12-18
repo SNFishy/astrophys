@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 14 · Flashcards
 
 > [!lede]
-> 189 flashcards for chapter 14. Rate each card and it comes back when it is due.
+> 220 flashcards for chapter 14. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -170,6 +170,12 @@ Explain why white dwarfs are hot but faint.::They are newly exposed stellar core
 Explain how white dwarfs can be used to estimate the ages of stellar populations.::White dwarfs cool steadily with no energy source, and their cooling rate can be calculated. The faintest, coolest white dwarfs in a population have been cooling longest, so their temperature gives a minimum age for the population.
 Explain the gravitational redshift seen in white dwarf spectra.::Light leaving the surface must climb out of a deep gravitational well and loses energy, so its wavelength increases by about $GM/Rc^2$. For a white dwarf this is equivalent to a Doppler shift of tens of km s⁻¹, which together with the mass gives the radius.
 Explain what Chandrasekhar concluded about massive stars.::Since no white dwarf can exceed about 1.4 $M_\odot$, stars whose cores grow beyond this cannot settle as white dwarfs. Their cores must collapse further, to neutron stars or black holes, so the lives of low- and high-mass stars must end differently.
+Explain the origin of electron degeneracy pressure.::Electrons are fermions, so no two can share the same quantum state. Squeezing them into a small volume forces them into higher momentum states (by the uncertainty principle), giving them large speeds and a pressure that exists even at zero temperature.
+Explain why more massive white dwarfs are smaller.::Stronger gravity from more mass must be balanced by higher degeneracy pressure. Degeneracy pressure only rises if the electrons are squeezed to higher density, so the star shrinks, with $R \propto M^{-1/3}$.
+Explain why white dwarfs cannot have masses above about 1.4 solar masses.::As mass increases the electrons are squeezed until they move close to the speed of light. Then pressure rises only as density to the 4/3 power, which no longer grows faster than gravity as the star shrinks. Above about $1.4\,M_\odot$ no equilibrium exists and the star collapses.
+Explain why white dwarfs cool very slowly.::They are small, with Earth-sized surfaces, so they radiate little power, but they store a huge amount of heat in their ions. It takes billions of years to radiate it, so the oldest white dwarfs act as clocks for the age of the Galaxy.
+Explain why a white dwarf's temperature does not affect its size.::Its pressure comes from degenerate electrons, whose energies are set by density rather than temperature. Cooling therefore does not reduce the pressure, so the star does not shrink as it cools, unlike a normal star.
+Explain how white dwarfs form.::When a star below about $8\,M_\odot$ finishes fusing helium, its carbon–oxygen core cannot get hot enough for further fusion. The outer layers are lost as a planetary nebula, leaving the hot, degenerate core exposed as a white dwarf.
 
 ## True or false
 #flashcards/oc/ch14/truefalse
@@ -193,6 +199,16 @@ True or false: Light from white dwarfs is gravitationally redshifted.::True. Mea
 True or false: White dwarfs crystallise as they cool.::True. Ions form a lattice.
 True or false: Black dwarfs are common in the Galaxy.::False. None yet exist.
 True or false: Chandrasekhar concluded that massive stars cannot end as white dwarfs.::True. They must collapse further.
+True or false: White dwarfs are about the size of Earth.::True. With about the Sun's mass.
+True or false: White dwarfs fuse hydrogen in their cores.::False. They have no fusion.
+True or false: Degeneracy pressure exists even at absolute zero.::True. It comes from the exclusion principle.
+True or false: Adding mass to a white dwarf makes it expand.::False. It shrinks.
+True or false: Sirius B is a white dwarf.::True. The companion of Sirius.
+True or false: The Chandrasekhar limit depends on the mass per electron.::True. About 1.4 $M_\odot$ for C/O.
+True or false: White dwarfs are always white in colour.::False. They cool through blue, white and red.
+True or false: Planetary nebulae are made by planets.::False. The name is historical; they are ejected stellar envelopes.
+True or false: Protons provide most of the degeneracy pressure in white dwarfs.::False. Electrons do, being much lighter.
+True or false: A white dwarf pushed over the limit can explode as a type Ia supernova.::True. Runaway carbon fusion.
 
 ## Quick questions
 #flashcards/oc/ch14/mcq
@@ -216,6 +232,14 @@ White dwarfs are faint because::They are tiny (Small area.)
 The escape speed from a white dwarf is about::2% of the speed of light (About 7000 km s⁻¹.)
 Why are there no black dwarfs yet?::The Universe is too young (Cooling takes longer.)
 Electron speeds in white dwarfs become relativistic at densities around::$7\times10^9$ kg m⁻³ ($v \approx c/2$.)
+A white dwarf is supported mainly by::Electron degeneracy pressure (From the exclusion principle.)
+The Chandrasekhar limit is about::$1.4\,M_\odot$ (Maximum white dwarf mass.)
+For a white dwarf, adding mass makes it::Smaller ($R \propto M^{-1/3}$ (non-relativistic).)
+A typical white dwarf has a density of about::$10^9$ kg m⁻³ (A teaspoon weighs tonnes.)
+Degeneracy pressure depends mainly on::Density, not temperature (Unlike an ideal gas.)
+White dwarfs shine because::They radiate stored heat as they cool (No fuel left.)
+The Sun will end as a::White dwarf (Too light for core collapse.)
+The Chandrasekhar limit arises because::Electrons become relativistic and their pressure stiffens less with density ($P \propto n^{4/3}$ instead of $n^{5/3}$.)
 
 ## Cause and effect
 #flashcards/oc/ch14/cause
@@ -229,6 +253,10 @@ What does this lead to: A hot exposed core ionising ejected gas?::A planetary ne
 What does this lead to: Strong gravity at a white dwarf's surface?::Gravitational redshift
 What does this lead to: No energy source?::Steady cooling of white dwarfs
 What does this lead to: Accretion onto a white dwarf near 1.4 $M_\odot$?::A Type Ia supernova
+What does this lead to: Exclusion principle for electrons?::Degeneracy pressure
+What does this lead to: Electrons becoming relativistic?::Chandrasekhar limit
+What does this lead to: Loss of the envelope as a planetary nebula?::Exposed white dwarf core
+What does this lead to: Small surface area and large heat store?::Slow white dwarf cooling
 
 ## Common mistakes
 #flashcards/oc/ch14/mistakes
@@ -240,6 +268,9 @@ What is wrong with: "Planetary nebulae form planets."::They are ejected envelope
 What is wrong with: "A white dwarf of any mass is possible."::Not above about 1.4 $M_\odot$.
 What is wrong with: "Losing energy cools a star's core."::Bound stars heat up as they lose energy.
 What is wrong with: "Relativistic degeneracy pressure is stronger."::It rises more slowly with density, which leads to collapse.
+What is wrong with: "White dwarfs are powered by fusion."::They simply cool.
+What is wrong with: "A heavier white dwarf is bigger."::It is smaller.
+What is wrong with: "Degeneracy pressure is a kind of thermal pressure."::It comes from quantum mechanics, not heat.
 
 ## Sequences
 #flashcards/oc/ch14/order

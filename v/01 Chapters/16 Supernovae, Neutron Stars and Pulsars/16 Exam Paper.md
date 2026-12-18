@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 16
 page: "paper"
 paper: "CH16"
-marks: 60
+marks: 66
 type: "paper"
 markscheme: "16 Mark Scheme"
 chapters: [16]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Supernovae, Neutron 
 
 > [!paper] CH16 · Introduction to Astrophysics practice paper
 > **Chapter 16: Supernovae, Neutron Stars and Pulsars**
-> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **66 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (56 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Supernovae, Neutron 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "code": "CH16", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 13], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "code": "CH16", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 13], [13, 14], [14, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "ms": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Mark Scheme.md", "code": "CH16", "marks": 60})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Exam Paper.md", "ms": "01 Chapters/16 Supernovae, Neutron Stars and Pulsars/16 Mark Scheme.md", "code": "CH16", "marks": 66})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Roughly what fraction of a core-collapse supernova's energy is in neutrinos?
+<span class="xq">1</span> The light curve of a supernova after the peak is powered by
 
-> [!mcq|c4]
-> - **A** 1%
-> - **B** 50%
-> - **C** 99%
-> - **D** 10%
+> [!mcq|c2]
+> - **A** Fusion in the core
+> - **B** Neutron star spin
+> - **C** Radioactive decay of nickel-56 and cobalt-56
+> - **D** Gravitational waves
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Neutronisation is the reaction
+<span class="xq">2</span> A typical neutron star has a radius of about
 
-> [!mcq|c2]
-> - **A** ${}^4\text{He} + {}^4\text{He} \to {}^8\text{Be}$
-> - **B** $p + e^- \to n + \nu_e$
-> - **C** $p + p \to d + e^+ + \nu_e$
-> - **D** $n \to p + e^- + \bar\nu_e$
+> [!mcq|c4]
+> - **A** 10 000 km
+> - **B** 10 km
+> - **C** 1 km
+> - **D** 1000 km
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A supernova spectrum showing hydrogen is
+<span class="xq">4</span> Neutron stars spin fast mainly because of
 
-> [!mcq|c4]
-> - **A** Type Ia
-> - **B** Type II
-> - **C** Type Ic
-> - **D** Type Ib
+> [!mcq|c2]
+> - **A** Tidal forces
+> - **B** Conservation of angular momentum during collapse
+> - **C** Accretion only
+> - **D** Their magnetic fields
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Lower-frequency radio pulses from a pulsar arrive
+<span class="xq">5</span> A type Ia supernova comes from
 
 > [!mcq|c2]
-> - **A** At the same time
-> - **B** Later, because of dispersion
-> - **C** Earlier, because of dispersion
-> - **D** Only during eclipses
+> - **A** A neutron star merger
+> - **B** A white dwarf exceeding the Chandrasekhar limit
+> - **C** Core collapse of a massive star
+> - **D** A red giant flash
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Above about 2–3 $M_\odot$ a collapsing core becomes
+<span class="xq">7</span> SN 1987A occurred in
 
 > [!mcq|c4]
-> - **A** A brown dwarf
-> - **B** A red giant
-> - **C** A white dwarf
-> - **D** A black hole
+> - **A** The Orion Nebula
+> - **B** The Milky Way's centre
+> - **C** The Andromeda Galaxy
+> - **D** The Large Magellanic Cloud
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The Crab Nebula is powered mainly by
+<span class="xq">8</span> Neutronisation is the reaction
 
 > [!mcq|c2]
-> - **A** Its pulsar's rotational energy
-> - **B** Ongoing fusion
-> - **C** Radioactive decay
-> - **D** A black hole
+> - **A** $p + e^- \to n + \nu_e$
+> - **B** $n \to p + e^- + \bar\nu_e$
+> - **C** $p + p \to d + e^+ + \nu_e$
+> - **D** ${}^4\text{He} + {}^4\text{He} \to {}^8\text{Be}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> A typical neutron star has a radius of about
+<span class="xq">10</span> Lower-frequency radio pulses from a pulsar arrive
 
-> [!mcq|c4]
-> - **A** 1000 km
-> - **B** 10 m
-> - **C** 6000 km
-> - **D** 10 km
+> [!mcq|c2]
+> - **A** Earlier, because of dispersion
+> - **B** At the same time
+> - **C** Only during eclipses
+> - **D** Later, because of dispersion
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about supernovae, neutron stars and pulsars.
 
-<span class="xp">(a)</span> Define the term *crab nebula*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *cassiopeia a*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -172,14 +172,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why there is a maximum mass for neutron stars. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how supernovae enrich the Galaxy with heavy elements. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> A pulsar has dispersion measure 110 pc cm⁻³. By how much is its pulse at 0.4 GHz delayed relative to 3.0 GHz? <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain how the neutron star radius can be estimated from the white dwarf result. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about supernovae, neutron stars and pulsars.
@@ -194,12 +199,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why pulsars have very strong magnetic fields. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why most of a core-collapse supernova's energy comes out as neutrinos. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why newborn pulsars spin rapidly. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why pulsar periods slowly increase. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -211,7 +216,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about supernovae, neutron stars and pulsars.
 
-<span class="xp">(a)</span> Define the term *dispersion measure*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *gravitational binding energy*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -221,24 +226,29 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how the neutron star radius can be estimated from the white dwarf result. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why newborn pulsars spin rapidly. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the Crab pulsar powers the Crab Nebula. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how supernovae spread heavy elements. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Explain why a massive star's iron core must collapse. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain how a pulsar's characteristic age is obtained and why it is only approximate. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Find the rotational kinetic energy of a 1.4 $M_\odot$, 10 km neutron star spinning with period 0.0019 s ($I = \tfrac25MR^2$). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about supernovae, neutron stars and pulsars.
 
-<span class="xp">(a)</span> Define the term *lighthouse model*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *bounce shock*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -248,17 +258,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why dispersion of pulsar pulses gives the pulsar's distance. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why there is a maximum mass for neutron stars. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a massive star's iron core must collapse. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain the lighthouse model of pulsars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why Type Ia supernovae make good standard candles. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why neutron stars are so dense. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

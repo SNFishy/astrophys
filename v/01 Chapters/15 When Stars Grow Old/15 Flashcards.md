@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 15 · Flashcards
 
 > [!lede]
-> 188 flashcards for chapter 15. Rate each card and it comes back when it is due.
+> 219 flashcards for chapter 15. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -169,6 +169,12 @@ Explain why the later burning stages of a massive star are so short.::Each heavi
 Explain how a cluster's HR diagram reveals its age.::All its stars formed together, so they share age and composition. More massive stars burn out faster and leave the main sequence first. The mass at the turn-off point has a main-sequence lifetime equal to the cluster's age.
 Explain why stars much more massive than 100 $M_\odot$ are rare.::In very massive stars radiation pressure, which rises as $T^4$, dominates over gas pressure. A star supported mainly by radiation is unstable and drives off its outer layers, limiting how massive stars can be.
 Explain why stars up to about 8 $M_\odot$ can end as white dwarfs below 1.4 $M_\odot$.::During the red giant and asymptotic giant phases, strong winds and pulsations remove a large fraction of the star's mass. Only the core remains, and for initial masses up to about 8 $M_\odot$ it is below the Chandrasekhar limit.
+Explain why a star swells into a red giant.::When core hydrogen runs out, the helium core contracts and heats, and hydrogen burns in a shell around it at a high rate. The extra energy pushes the envelope outwards, so the star expands enormously and its surface cools and reddens.
+Explain how cluster H–R diagrams give ages.::All stars in a cluster formed at the same time and distance but with different masses. Massive stars leave the main sequence first, so the mass at the turn-off point shows how long the cluster has existed; older clusters turn off at lower masses.
+Explain why massive stars build onion-skin structures.::After each fuel runs out in the core, the core contracts and heats until the next fuel ignites, while earlier fuels keep burning in shells around it. This repeats from hydrogen to helium, carbon, neon, oxygen and silicon, building layers up to an iron core.
+Explain why a cloud must exceed the Jeans mass to collapse.::Gravity pulls the cloud together while thermal motions of the gas resist. Only if the cloud's gravitational energy exceeds its thermal energy, which happens above the Jeans mass for given temperature and density, can it collapse.
+Explain why low-mass stars undergo a helium flash.::Their helium cores become electron-degenerate before reaching the ignition temperature. Degenerate pressure does not respond to temperature, so when helium ignites the core heats without expanding and fusion runs away until degeneracy is lifted.
+Explain why massive stars evolve faster than low-mass stars.::They have hotter, denser cores, so their fusion rates are much higher. Luminosity rises as about $M^{3.5}$ while fuel only rises as $M$, so they exhaust each fuel far sooner.
 
 ## True or false
 #flashcards/oc/ch15/truefalse
@@ -192,6 +198,16 @@ True or false: Massive stars build an onion-skin structure.::True. Shells of hea
 True or false: Cluster turn-offs move to lower mass with age.::True. Massive stars leave first.
 True or false: Globular clusters are young.::False. 10–13 Gyr.
 True or false: Radiation pressure limits the maximum mass of stars.::True. About 100 $M_\odot$.
+True or false: Protostars are powered by gravitational contraction.::True. Before fusion begins.
+True or false: Red giants have hot surfaces.::False. Large and cool.
+True or false: The helium flash happens in massive stars.::False. In low-mass stars with degenerate cores.
+True or false: Globular clusters are older than most open clusters.::True. About 12 Gyr.
+True or false: A main-sequence turn-off at higher mass means a younger cluster.::True. Massive stars are still present.
+True or false: Iron fusion powers the final stage of massive stars.::False. Fusing iron absorbs energy.
+True or false: Stars lose much of their mass in winds late in life.::True. Especially on the AGB.
+True or false: The Sun will become a red giant in about 5 billion years.::True. When core hydrogen runs out.
+True or false: Higher temperature makes clouds more likely to collapse.::False. It raises the Jeans mass.
+True or false: Massive stars form in clusters.::True. Most stars form in groups.
 
 ## Quick questions
 #flashcards/oc/ch15/mcq
@@ -215,6 +231,14 @@ A cluster whose turn-off is at 2 $M_\odot$ is about::1.8 Gyr old ($10\times2^{-2
 Globular clusters are::Old, 10–13 Gyr (Low turn-off.)
 The Jeans mass is smaller for::Colder, denser clouds ($T^{3/2}\rho^{-1/2}$.)
 The Hayashi track describes::A fully convective protostar contracting (Near-constant $T_\text{eff}$.)
+Stars form in::Cold, dense molecular clouds (10–20 K gas.)
+The Jeans mass is the minimum mass for::A gas cloud to collapse under its own gravity (Gravity must beat thermal pressure.)
+When the Sun leaves the main sequence it will become::A red giant (Shell hydrogen burning.)
+The helium flash happens in::Degenerate helium cores of low-mass stars (Runaway ignition.)
+The main-sequence turn-off of a cluster tells us its::Age (Older clusters turn off at lower mass.)
+A massive star's core ends up made of::Iron (Fusion stops at iron.)
+Asymptotic giant branch stars are::Low- and intermediate-mass stars burning helium and hydrogen in shells (Late red giants.)
+A star's evolution is decided mainly by its::Initial mass (Mass controls everything.)
 
 ## Cause and effect
 #flashcards/oc/ch15/cause
@@ -228,6 +252,10 @@ What does this lead to: Strong winds on the AGB?::Loss of about half the star's 
 What does this lead to: Iron core growing past 1.4 $M_\odot$?::Core collapse
 What does this lead to: Massive stars burning out first?::A main-sequence turn-off that moves with age
 What does this lead to: Radiation pressure dominance?::Instability of stars above about 100 $M_\odot$
+What does this lead to: Hydrogen shell burning around an inert core?::Red giant expansion
+What does this lead to: Degenerate helium core?::Helium flash
+What does this lead to: Massive stars leaving first?::Cluster turn-off ages
+What does this lead to: Successive core contraction and ignition?::Onion-skin structure
 
 ## Common mistakes
 #flashcards/oc/ch15/mistakes
@@ -239,6 +267,9 @@ What is wrong with: "The helium flash destroys the star."::It is a brief runaway
 What is wrong with: "Fusion can continue past iron to release energy."::Fusing iron absorbs energy.
 What is wrong with: "Each burning stage lasts as long as the main sequence."::Each is much shorter.
 What is wrong with: "Brown dwarfs are failed planets."::They are objects too low in mass to ignite hydrogen.
+What is wrong with: "Stars become red giants because their cores cool."::The core heats; the envelope expands and cools.
+What is wrong with: "Massive stars live longer because they have more fuel."::They burn far faster.
+What is wrong with: "All stars end as white dwarfs."::Massive stars end as neutron stars or black holes.
 
 ## Sequences
 #flashcards/oc/ch15/order

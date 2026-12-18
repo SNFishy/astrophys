@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 21 · Flashcards
 
 > [!lede]
-> 218 flashcards for chapter 21. Rate each card and it comes back when it is due.
+> 249 flashcards for chapter 21. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -199,6 +199,12 @@ Explain why dust makes stars appear both fainter and redder.::Grains comparable 
 Explain what determines the size of an H II region.::Each recombination in the ionised gas must be balanced by an ionising photon from the star. Recombinations per unit volume are $n^2\alpha_B$, so the star can keep ionised only a volume $\tfrac43\pi R_S^3$ with $Q = \tfrac43\pi R_S^3n^2\alpha_B$. Brighter stars or lower densities give larger regions.
 Explain why stars form in cold, dense molecular clouds.::Collapse requires gravity to beat thermal pressure: the Jeans mass $\propto T^{3/2}\rho^{-1/2}$ must be exceeded. In molecular clouds the temperature is only 10–20 K and densities are high, so the Jeans mass is just a few solar masses, and cores collapse in about a million years. Dust shields the molecules that cool the gas.
 Explain why the Galaxy forms stars much more slowly than the free-fall time suggests.::If all molecular gas collapsed on its free-fall time of about a million years, the Galaxy would form hundreds of solar masses of stars per year. Magnetic fields, turbulence and feedback from young stars (winds, radiation, supernovae) support clouds and disperse them, so only a few percent of the gas turns into stars per free-fall time.
+Explain why the 21 cm line is so useful for mapping the Galaxy.::Neutral hydrogen is abundant throughout the disc and the 21 cm radio line passes freely through dust. Doppler shifts of the line give velocities along each line of sight, so combined with a rotation model they map the gas, revealing spiral arms and the rotation curve.
+Explain why populations I and II differ in composition.::Each generation of stars enriches the interstellar gas with heavier elements made by fusion and supernovae. Old population II stars formed early from nearly pristine gas, while young population I stars formed later from gas already enriched.
+Explain why H II regions glow red.::Ultraviolet photons from hot O and B stars ionise the surrounding hydrogen. When electrons recombine with protons they cascade down energy levels, and the 3 → 2 transition emits Hα at 656 nm, giving the red colour.
+Explain how we know a supermassive black hole sits at the Galactic centre.::Infrared observations through the dust track stars orbiting an unseen point, Sgr A*. Their orbits follow Kepler's laws with an enclosed mass of about four million solar masses within a tiny volume, and the Event Horizon Telescope imaged the shadow around it.
+Explain the different phases of the interstellar medium.::Gas exists in roughly pressure balance at very different temperatures and densities: cold molecular clouds at about 10 K, cool neutral gas at about 100 K, warm gas at about 8000 K and hot gas at a million kelvin heated by supernovae. Heating and cooling processes set each phase.
+Explain why we cannot see the Galactic centre in visible light.::The centre lies about 8 kpc away through the dusty disc. Dust absorbs and scatters visible light so strongly that it is dimmed by about 30 magnitudes, but infrared, radio and X-rays pass through.
 
 ## True or false
 #flashcards/oc/ch21/truefalse
@@ -222,6 +228,16 @@ True or false: Dust makes stars look bluer.::False. It reddens them.
 True or false: Dust re-emits absorbed energy in the far infrared.::True. About 20 K.
 True or false: Hotter gas collapses to form stars more easily.::False. The Jeans mass rises with temperature.
 True or false: Most newly formed stars have low masses.::True. Salpeter IMF.
+True or false: The Milky Way is a barred spiral galaxy.::True. With a central bar.
+True or false: Globular clusters lie mostly in the thin disc.::False. They lie in the halo.
+True or false: The 21 cm line can be seen through dust.::True. Radio waves pass through.
+True or false: Population I stars are older than population II stars.::False. Population I are younger.
+True or false: H II regions surround hot young stars.::True. O and B stars.
+True or false: Interstellar dust makes up about 1% of the ISM's mass.::True. The rest is gas.
+True or false: Molecular clouds are the hottest phase of the ISM.::False. They are the coldest.
+True or false: The Sun lies in a spiral arm near the Galactic centre.::False. About 8 kpc out, near the Orion spur.
+True or false: Sgr A* is a supermassive black hole.::True. About $4\times10^6\,M_\odot$.
+True or false: Spiral arms are density waves rather than fixed lines of stars.::True. Stars pass through them.
 
 ## Quick questions
 #flashcards/oc/ch21/mcq
@@ -245,6 +261,14 @@ The Jeans mass is smaller in gas that is::Cold and dense ($T^{3/2}\rho^{-1/2}$.)
 The free-fall time depends on density as::$\rho^{-1/2}$ ($(3\pi/32G\rho)^{1/2}$.)
 The Salpeter initial mass function means::Low-mass stars greatly outnumber high-mass stars ($M^{-2.35}$.)
 Globular clusters are about::12–13 billion years old (Among the oldest objects.)
+The Sun is about how far from the Galactic centre?::8 kpc (About 8.2 kpc.)
+Population II stars are::Old and poor in heavy elements (Halo and globular clusters.)
+The 21 cm line comes from::A spin flip in neutral hydrogen atoms (Hyperfine transition.)
+H II regions are::Gas ionised by hot young stars (Around O and B stars.)
+The Sun orbits the Galactic centre in about::230 million years (At about 230 km s⁻¹.)
+Molecular hydrogen is usually traced using::Carbon monoxide emission (H₂ itself barely radiates when cold.)
+The Galaxy's stellar disc is about::30 kpc across (With a thin disc ~300 pc thick.)
+Interstellar dust grains are typically::About 0.1 μm across (Comparable to visible wavelengths.)
 
 ## Cause and effect
 #flashcards/oc/ch21/cause
@@ -258,6 +282,10 @@ What does this lead to: Supernova heating?::The hot ionised medium
 What does this lead to: Hydrogen spin flip?::The 21 cm line
 What does this lead to: Short-wavelength scattering by grains?::Reddening of starlight
 What does this lead to: Cold dense gas exceeding the Jeans mass?::Gravitational collapse and star formation
+What does this lead to: UV from O and B stars?::H II regions
+What does this lead to: Hydrogen spin flip?::21 cm emission
+What does this lead to: Enrichment by earlier generations?::Metal-rich population I stars
+What does this lead to: Dust in the disc?::Galactic centre hidden in visible light
 
 ## Common mistakes
 #flashcards/oc/ch21/mistakes
@@ -269,6 +297,9 @@ What is wrong with: "Sgr A* is a bright quasar."::It is a quiet, starved black h
 What is wrong with: "Dust makes stars bluer."::Dust reddens starlight.
 What is wrong with: "The 21 cm line is blocked by dust."::Radio waves pass through dust.
 What is wrong with: "Hot gas collapses most easily."::Cold, dense gas has the smallest Jeans mass.
+What is wrong with: "The Sun is at the centre of the Galaxy."::It is about 8 kpc out in the disc.
+What is wrong with: "Spiral arms are made of the same stars forever."::Stars move through density-wave arms.
+What is wrong with: "Population II stars are the young ones."::They are the old, metal-poor ones.
 
 ## Sequences
 #flashcards/oc/ch21/order

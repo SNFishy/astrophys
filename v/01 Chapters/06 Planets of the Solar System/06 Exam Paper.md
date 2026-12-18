@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 6
 page: "paper"
 paper: "CH06"
-marks: 64
+marks: 60
 type: "paper"
 markscheme: "06 Mark Scheme"
 chapters: [6]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Planets of the Solar
 
 > [!paper] CH06 · Introduction to Astrophysics practice paper
 > **Chapter 6: Planets of the Solar System**
-> Time allowed: **1 hour 15 minutes** · Total: **64 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (54 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Planets of the Solar
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "code": "CH06", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 14], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "code": "CH06", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 13], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "ms": "01 Chapters/06 Planets of the Solar System/06 Mark Scheme.md", "code": "CH06", "marks": 64})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Planets of the Solar System/06 Exam Paper.md", "ms": "01 Chapters/06 Planets of the Solar System/06 Mark Scheme.md", "code": "CH06", "marks": 60})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> What does the factor 4 in $T_\text{eq} = (F/4\sigma)^{1/4}$ represent?
+<span class="xq">1</span> Earth's mean density of 5.5 g cm⁻³ implies
 
-> [!mcq|c2]
-> - **A** Number of planets compared
-> - **B** Ratio of day to night
-> - **C** Ratio of surface area to cross-sectional area
-> - **D** Wien's constant
+> [!mcq|c4]
+> - **A** A hollow interior
+> - **B** A water mantle
+> - **C** An iron-rich core
+> - **D** A hydrogen envelope
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Earth's mean density of 5.5 g cm⁻³ implies
+<span class="xq">2</span> Differentiation in a young planet means
 
-> [!mcq|c4]
-> - **A** An iron-rich core
-> - **B** A hydrogen envelope
-> - **C** A water mantle
-> - **D** A hollow interior
+> [!mcq|c2]
+> - **A** Dense iron sinking to form a core
+> - **B** Formation of moons
+> - **C** Loss of the atmosphere
+> - **D** The planet splitting in two
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Greenhouse gases absorb infrared photons by
+<span class="xq">4</span> Which planet has a mean density less than water?
 
-> [!mcq|c2]
-> - **A** Nuclear reactions
-> - **B** Exciting electrons to higher levels
-> - **C** Exciting molecular vibrations and rotations
-> - **D** Ionising the molecules
+> [!mcq|c4]
+> - **A** Mars
+> - **B** Neptune
+> - **C** Saturn
+> - **D** Jupiter
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Saturn emits more energy than it receives because of
+<span class="xq">5</span> The rule of thumb for keeping a gas is
 
 > [!mcq|c2]
-> - **A** Reflected sunlight from its rings
-> - **B** Nuclear fusion in its core
-> - **C** Tidal heating by the Sun
-> - **D** Helium rain and leftover formation heat
+> - **A** $v_\text{th} > 10\,v_\text{esc}$
+> - **B** $v_\text{esc} > v_\text{th}$
+> - **C** $v_\text{esc} = v_\text{th}$
+> - **D** $v_\text{esc} > 10\,v_\text{th}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> What is the thermal speed $\sqrt{2kT/m}$ of H₂ at 300 K?
+<span class="xq">7</span> The hottest temperature on an airless body is higher than $T_\text{eq}$ by
 
 > [!mcq|c4]
-> - **A** 1.6 km s⁻¹
-> - **B** 300 km s⁻¹
-> - **C** 0.16 km s⁻¹
-> - **D** 11 km s⁻¹
+> - **A** $\sqrt2$
+> - **B** $2^{1/4}$
+> - **C** 2
+> - **D** 4
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Why does a planet's equilibrium temperature not depend on its radius?
+<span class="xq">8</span> Jupiter is mostly made of
 
-> [!mcq|c2]
-> - **A** Radius only matters for gas giants
-> - **B** Gravity balances radiation
-> - **C** Large planets reflect more light
-> - **D** Absorbed and emitted power both scale as $R^2$
+> [!mcq|c4]
+> - **A** Carbon dioxide
+> - **B** Water ice
+> - **C** Rock and iron
+> - **D** Hydrogen and helium
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The hottest temperature on an airless body is higher than $T_\text{eq}$ by
+<span class="xq">10</span> Why can Mercury keep almost no atmosphere?
 
-> [!mcq|c4]
-> - **A** $2^{1/4}$
-> - **B** $\sqrt2$
-> - **C** 4
-> - **D** 2
+> [!mcq|c2]
+> - **A** Its magnetic field removes gas
+> - **B** It is hot and has a low escape speed
+> - **C** It spins too fast
+> - **D** It is too far from the Sun
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about planets of the solar system.
 
-<span class="xp">(a)</span> Define the term *planetesimal*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *greenhouse gas*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -184,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about planets of the solar system.
 
-<span class="xp">(a)</span> Define the term *adiabatic lapse rate*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *troposphere*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -194,24 +194,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the inner planets of the Solar System are rocky while the outer planets are giants. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Use a single-layer model to show that a greenhouse atmosphere raises the surface temperature by a factor $2^{1/4}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the retention criterion uses $v_\text{esc} > 10\,v_\text{th}$ rather than $v_\text{esc} > v_\text{th}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Explain why Mercury's day side is much hotter than its equilibrium temperature. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain the greenhouse effect. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about planets of the solar system.
 
-<span class="xp">(a)</span> Define the term *escape speed*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *metallic hydrogen*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -221,29 +216,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why Jupiter is made mostly of hydrogen and helium while Earth is rocky. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why visible light passes through CO₂ but infrared does not. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain how mean density tells us about a planet's interior. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Explain why Mercury's night side is so cold. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Explain why terrestrial planets have layered interiors. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why giant planets have strong magnetic fields. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why Mercury's day side is much hotter than its equilibrium temperature. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about planets of the solar system.
 
-<span class="xp">(a)</span> Define the term *mean density*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *mantle*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -253,7 +243,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Use a single-layer model to show that a greenhouse atmosphere raises the surface temperature by a factor $2^{1/4}$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Calculate the radiative equilibrium temperature of a planet at 5.2 AU with albedo 0.34, given Earth's no-greenhouse value of 255 K at 1 AU with albedo 0.30. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -263,14 +253,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why visible light passes through CO₂ but infrared does not. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why some planets keep their atmospheres and others lose them. <span class="xm">[4]</span>
 
-> [!answerlines|2]
->
-
-<span class="xp">(f)</span> Find the thermal speed $\sqrt{2kT/m}$ of H₂O molecules (mass 18 u) at 100 K. <span class="xm">[2]</span>
-
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 > [!pagefoot]

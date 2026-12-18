@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Higher or Lower
 
 > [!lede]
-> Compare stars and galaxies · 309 in the pool · Understanding
+> Compare stars and galaxies · 356 in the pool · Understanding
 
 > [!about]- How this page works
 > Compare two stars, galaxies or main-sequence types from the Data Book.

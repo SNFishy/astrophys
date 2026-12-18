@@ -49,7 +49,7 @@ TRAINERS = [
     ("daily", "Daily 10", "🌟", "10 mixed questions a day", "Exam Practice", "daily"),
     ("mini", "Mini Papers", "⏱️", "50 papers, 30 marks in 30 min", "Exam Practice", "mini"),
     ("mock", "Mock Exams", "🕐", "Timed, auto-marked, grade estimate", "Exam Practice", "mock"),
-    ("paper", "Past Papers", "📄", "40 papers with mark schemes", "Exam Practice", "papers"),
+    ("paper", "Past Papers", "📄", "82 papers with mark schemes", "Exam Practice", "papers"),
     ("srs", "Spaced Review", "🔁", "Equations, definitions and misses, spaced", "Exam Practice", "srs"),
     ("redo", "Redo Mistakes", "♻️", "Everything you got wrong", "Exam Practice", "redo"),
     ("t-command", "Command Words", "🗝️", "What each exam word asks for", "Exam Practice", "trainer"),

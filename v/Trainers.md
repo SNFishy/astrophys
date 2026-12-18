@@ -63,7 +63,7 @@ await dv.view("_Scripts/cards", {"items": [["Numeric Drill", "🔢", "Every calc
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "Exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "Every chapter's practice questions"], ["Daily 10", "🌟", "10 mixed questions a day"], ["Mini Papers", "⏱️", "50 papers, 30 marks in 30 min"], ["Mock Exams", "🕐", "Timed, auto-marked, grade estimate"], ["Past Papers", "📄", "40 papers with mark schemes"], ["Spaced Review", "🔁", "Equations, definitions and misses, spaced"], ["Redo Mistakes", "♻️", "Everything you got wrong"], ["Command Words", "🗝️", "What each exam word asks for"], ["Mark It Yourself", "🖊️", "Be the examiner: mark an answer"]]})
+await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "Exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "Every chapter's practice questions"], ["Daily 10", "🌟", "10 mixed questions a day"], ["Mini Papers", "⏱️", "50 papers, 30 marks in 30 min"], ["Mock Exams", "🕐", "Timed, auto-marked, grade estimate"], ["Past Papers", "📄", "82 papers with mark schemes"], ["Spaced Review", "🔁", "Equations, definitions and misses, spaced"], ["Redo Mistakes", "♻️", "Everything you got wrong"], ["Command Words", "🗝️", "What each exam word asks for"], ["Mark It Yourself", "🖊️", "Be the examiner: mark an answer"]]})
 ```
 
 > [!pagefoot]

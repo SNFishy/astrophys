@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 14
 page: "paper"
 paper: "CH14"
-marks: 58
+marks: 61
 type: "paper"
 markscheme: "14 Mark Scheme"
 chapters: [14]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 White Dwarfs and Deg
 
 > [!paper] CH14 · Introduction to Astrophysics practice paper
 > **Chapter 14: White Dwarfs and Degeneracy**
-> Time allowed: **1 hour 15 minutes** · Total: **58 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (48 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 White Dwarfs and Deg
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "code": "CH14", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "code": "CH14", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 15], [13, 12], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "ms": "01 Chapters/14 White Dwarfs and Degeneracy/14 Mark Scheme.md", "code": "CH14", "marks": 58})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 White Dwarfs and Degeneracy/14 Exam Paper.md", "ms": "01 Chapters/14 White Dwarfs and Degeneracy/14 Mark Scheme.md", "code": "CH14", "marks": 61})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> When a star's core loses energy after fusion stops, it
+<span class="xq">1</span> The Chandrasekhar limit arises because
 
-> [!mcq|c4]
-> - **A** Explodes immediately
-> - **B** Stays the same
-> - **C** Contracts and heats up
-> - **D** Expands and cools
+> [!mcq|c2]
+> - **A** Neutrinos escape
+> - **B** The star gets too hot
+> - **C** Electrons become relativistic and their pressure stiffens less with density
+> - **D** Electrons stop being fermions
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Degeneracy pressure depends on
+<span class="xq">2</span> Electrons dominate degeneracy pressure because
 
-> [!mcq|c4]
-> - **A** Temperature, not density
-> - **B** Neither
-> - **C** Density, not temperature
-> - **D** Both equally
+> [!mcq|c2]
+> - **A** They are more numerous than nuclei by 1000
+> - **B** They are bosons
+> - **C** They are much lighter than nuclei
+> - **D** They are charged
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A white dwarf accreting past the Chandrasekhar limit becomes
+<span class="xq">4</span> A typical white dwarf is made mostly of
 
 > [!mcq|c4]
-> - **A** A Type Ia supernova
-> - **B** A red giant
-> - **C** A brown dwarf
-> - **D** A planetary nebula
+> - **A** Carbon and oxygen
+> - **B** Iron
+> - **C** Neutrons
+> - **D** Hydrogen
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> The Chandrasekhar limit is about
+<span class="xq">5</span> A $1\,M_\odot$ white dwarf has a radius of about
 
 > [!mcq|c4]
-> - **A** 3 $M_\odot$
-> - **B** 8 $M_\odot$
-> - **C** 0.08 $M_\odot$
-> - **D** 1.4 $M_\odot$
+> - **A** 60 000 km
+> - **B** 0.1 $R_\odot$
+> - **C** 600 km
+> - **D** 6000 km
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Relativistic degeneracy pressure scales as
+<span class="xq">7</span> A white dwarf twice as massive as another is
 
-> [!mcq|c4]
-> - **A** $n^2$
-> - **B** $n$
-> - **C** $n^{4/3}$
-> - **D** $n^{5/3}$
+> [!mcq|c2]
+> - **A** Eight times smaller
+> - **B** The same size
+> - **C** Smaller by a factor $2^{1/3}$
+> - **D** Twice as large
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> White dwarfs are faint because
+<span class="xq">8</span> In the relativistic limit, the white dwarf radius
 
-> [!mcq|c4]
-> - **A** They are distant
-> - **B** They are tiny
-> - **C** They are cold
-> - **D** They have no atmospheres
+> [!mcq|c2]
+> - **A** Equals the Schwarzschild radius
+> - **B** Cancels from the balance equation
+> - **C** Becomes very large
+> - **D** Is fixed at Earth's radius
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> A planetary nebula is
+<span class="xq">10</span> A typical white dwarf has a density of about
 
-> [!mcq|c2]
-> - **A** Ejected stellar layers lit by a hot core
-> - **B** A supernova remnant
-> - **C** A cloud of comets
-> - **D** A forming planetary system
+> [!mcq|c4]
+> - **A** $10^9$ kg m⁻³
+> - **B** $10^{17}$ kg m⁻³
+> - **C** $10^{6}$ kg m⁻³
+> - **D** $10^3$ kg m⁻³
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *degenerate matter*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *red giant*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -167,14 +167,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a star's core heats up when fusion stops. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain the gravitational redshift seen in white dwarf spectra. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how white dwarfs can be used to estimate the ages of stellar populations. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the non-relativistic degeneracy formula must fail at high densities. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> Find the gravitational redshift $\Delta\lambda/\lambda$ of light from a white dwarf of 0.94 $M_\odot$ and radius 9,300 km, and the equivalent Doppler velocity. Give the velocity. <span class="xm">[2]</span>
@@ -184,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *subrahmanyan chandrasekhar*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *planetary nebula*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -194,7 +194,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Use the uncertainty principle to show that the degeneracy pressure of a cold gas is of order $\hbar^2n^{5/3}/m$, and explain why it is dominated by electrons. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Describe how a Sun-like star becomes a white dwarf. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -204,14 +204,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the non-relativistic degeneracy formula must fail at high densities. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain the origin of electron degeneracy pressure. <span class="xm">[4]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *electron degeneracy pressure*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *degeneracy pressure*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -221,19 +221,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why more massive white dwarfs are smaller and state the mass–radius relation. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A white dwarf has mass $0.6\,M_\odot$ and radius 8700 km. Calculate its mean density. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Explain how the uncertainty principle leads to degeneracy pressure. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a white dwarf can stay up without any energy source. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Find the mean density of a white dwarf of 0.62 $M_\odot$ and radius 4,500 km. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">14</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *type ia supernova*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *degenerate matter*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -243,17 +248,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Sirius B has $L = 0.025\,L_\odot$ and $T = 25\,000$ K. Find its radius and compare it with Earth's (6400 km). ($L_\odot = 3.8\times10^{26}$ W.) <span class="xm">[3]</span>
+<span class="xp">(c)</span> Use the uncertainty principle to show that the degeneracy pressure of a cold gas is of order $\hbar^2n^{5/3}/m$, and explain why it is dominated by electrons. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how a planetary nebula forms. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> A white dwarf has $L = 0.007\,L_\odot$ and $T = 8900$ K. Find its radius in km. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why a white dwarf can stay up without any energy source. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

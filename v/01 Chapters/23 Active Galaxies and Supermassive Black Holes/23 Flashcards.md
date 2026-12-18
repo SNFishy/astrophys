@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 23 · Flashcards
 
 > [!lede]
-> 207 flashcards for chapter 23. Rate each card and it comes back when it is due.
+> 238 flashcards for chapter 23. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -188,6 +188,12 @@ Explain why blazars are so bright and variable.::Their jets point nearly at us. 
 Explain the evidence that supermassive black holes and their host galaxies grew together.::Black-hole mass correlates tightly with bulge mass ($M_\text{BH} \approx 0.002M_\text{bulge}$) and velocity dispersion ($M \propto \sigma^{4-5}$), although the bulge is far larger than the black hole's sphere of influence. The quasar era coincides with the peak of star formation at $z \sim 2$. Feedback from AGN can regulate both.
 Explain how AGN feedback can limit galaxy growth.::When gas falls into a galaxy's centre, it feeds the black hole, which produces radiation and jets. These heat and push out the surrounding gas, stopping it from cooling to form stars or reaching the black hole. Growth thus becomes self-regulating; in clusters, radio lobes stop cooling flows.
 Explain why tidal disruption events occur only for black holes below about $10^8M_\odot$.::A star is torn apart where the black hole's tidal force exceeds its self-gravity, at $r_t \approx R_*(M/M_*)^{1/3}$. The Schwarzschild radius grows as $M$, faster than $r_t \propto M^{1/3}$. Above about $10^8M_\odot$, $r_t$ lies inside the horizon, so the star is swallowed whole without a visible flare.
+Explain why quasars must be powered by supermassive black holes.::Quasars emit up to $10^{14}\,L_\odot$ from regions smaller than the Solar System, as shown by rapid variability. Fusion is far too inefficient for that much power in so little space, but accretion onto a black hole releases about 10% of $mc^2$ and fits.
+Explain how variability limits the size of an emitting region.::A source cannot change its brightness coherently faster than light can cross it, since different parts would not "know" to change together. If brightness changes in time $\Delta t$, the size is less than about $c\Delta t$.
+Explain the unified model of AGN.::Every AGN has a black hole, disc, broad-line region close in, a dusty torus and narrow-line gas further out, and sometimes jets. What we observe depends on the viewing angle: looking past the torus we see broad lines; through it we see only narrow lines; down a jet we see a blazar.
+Explain how reverberation mapping weighs a black hole.::Broad lines respond to changes in the continuum after a delay equal to the light travel time to the broad-line gas, giving its radius. The line widths give the gas speed, and $M \approx v^2R/G$ gives the black hole mass.
+Explain how jets appear to move faster than light.::A blob moving near light speed almost towards us chases its own light. Light emitted later has less distance to travel, so the time between observed positions is compressed and the apparent sideways speed can exceed $c$.
+Explain why supermassive black hole mass correlates with its host galaxy's bulge.::Black hole mass is about 0.1–0.2% of the bulge mass and correlates tightly with stellar velocity dispersion. This suggests the black hole and galaxy grew together, with energy from the AGN regulating star formation and gas supply.
 
 ## True or false
 #flashcards/oc/ch23/truefalse
@@ -211,6 +217,16 @@ True or false: Blazars are dim and steady.::False. Bright and highly variable.
 True or false: Quasars were more common in the past.::True. Peak at $z \sim 2$–3.
 True or false: The Milky Way's black hole is currently a bright quasar.::False. It is quiet.
 True or false: Very massive black holes tear stars apart outside their horizons.::False. Above $10^8M_\odot$ they swallow them whole.
+True or false: Quasars are the most luminous persistent objects in the Universe.::True. Up to $10^{14}\,L_\odot$.
+True or false: Quasars are nearby stars.::False. They are distant galaxy nuclei.
+True or false: Blazars are AGN seen looking down a jet.::True. Beamed emission.
+True or false: Superluminal motion violates relativity.::False. It is a projection effect.
+True or false: The dusty torus emits mainly in the infrared.::True. Heated dust.
+True or false: Most large galaxies contain a supermassive black hole.::True. Including the Milky Way.
+True or false: Narrow emission lines come from gas very close to the black hole.::False. From slower gas further out.
+True or false: AGN can heat cluster gas and stop it cooling.::True. Radio-mode feedback.
+True or false: Quasars were more common in the early Universe than today.::True. Peaking at $z \approx 2$.
+True or false: Seyfert galaxies have bright, compact nuclei.::True. Lower-luminosity AGN.
 
 ## Quick questions
 #flashcards/oc/ch23/mcq
@@ -234,6 +250,14 @@ Quasars were most common at redshifts of about::2–3 (Cosmic noon.)
 The Soltan argument compares::Past quasar light with local black-hole masses (Relic black holes.)
 The Blandford–Znajek process extracts energy from::A black hole's spin (Magnetic fields.)
 Tidal disruption flares are not seen from black holes above about::$10^8M_\odot$ (Star swallowed whole.)
+Active galactic nuclei are powered by::Accretion onto supermassive black holes (Efficient gravitational energy release.)
+Rapid variability of a quasar over days shows the emitting region is::Smaller than a few light-days across (Light-crossing argument.)
+In the unified model, the difference between type 1 and type 2 Seyferts is mainly::Viewing angle relative to a dusty torus (Torus hides the broad-line region.)
+Superluminal motion in jets is::An illusion caused by near-light-speed motion close to our line of sight (Light travel time effect.)
+Black hole masses in AGN are often measured by::Reverberation mapping of the broad-line region (Time delay gives radius.)
+Quasars were most common around redshift::2–3 (Cosmic noon.)
+Broad emission lines in AGN come from gas moving at::Thousands of km s⁻¹ close to the black hole (Deep in the potential well.)
+AGN feedback refers to::Energy from the AGN heating or expelling gas and limiting star formation (Links black hole and galaxy growth.)
 
 ## Cause and effect
 #flashcards/oc/ch23/cause
@@ -247,6 +271,10 @@ What does this lead to: Jet pointing at us?::A blazar
 What does this lead to: Relativistic blob near the line of sight?::Superluminal motion
 What does this lead to: Doppler boosting?::One-sided jets
 What does this lead to: AGN heating of surrounding gas?::Suppressed star formation
+What does this lead to: Accretion onto a supermassive black hole?::Quasar luminosity
+What does this lead to: Dusty torus blocking our view?::Type 2 Seyfert spectrum
+What does this lead to: Jet pointed close to our line of sight?::Superluminal motion and blazars
+What does this lead to: AGN heating surrounding gas?::Suppressed star formation
 
 ## Common mistakes
 #flashcards/oc/ch23/mistakes
@@ -258,6 +286,9 @@ What is wrong with: "A bigger black hole has a hotter accretion disc."::Disc tem
 What is wrong with: "The Milky Way is an active galaxy now."::Sgr A* is quiescent.
 What is wrong with: "Quasars are as common today as ever."::They peaked at $z \sim 2$–3.
 What is wrong with: "All black holes tear stars apart before swallowing them."::Holes above $10^8M_\odot$ swallow stars whole.
+What is wrong with: "Quasars are a separate kind of star."::They are galaxies with accreting black holes.
+What is wrong with: "Superluminal jets travel faster than light."::The effect is an illusion of geometry.
+What is wrong with: "Type 1 and type 2 AGN are completely different objects."::The same objects seen from different angles.
 
 ## Sequences
 #flashcards/oc/ch23/order

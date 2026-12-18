@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP10"
-marks: 82
+marks: 81
 type: "paper"
 markscheme: "PP10 Mark Scheme"
 chapters: [3, 4, 5, 8, 9, 11, 16, 18, 19, 20]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP10 Mark 
 
 > [!paper] PP10 · Introduction to Astrophysics practice paper
 > **Past Paper 10 · whole course**
-> Time allowed: **2 hours** · Total: **82 marks**
+> Time allowed: **2 hours** · Total: **81 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (71 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP10 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "code": "PP10", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 12], [14, 14], [15, 16]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "code": "PP10", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 15], [13, 11], [14, 14], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP10 Mark Scheme.md", "code": "PP10", "marks": 82})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP10 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP10 Mark Scheme.md", "code": "PP10", "marks": 81})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Why can small moons exist inside the Roche limit?
+<span class="xq">1</span> What is the Schwarzschild radius of a 10 solar-mass black hole?
 
-> [!mcq|c2]
-> - **A** They orbit backwards
-> - **B** They are denser than the planet
-> - **C** Material forces hold them together
-> - **D** Tidal forces are zero for them
+> [!mcq|c4]
+> - **A** 3 km
+> - **B** 3000 km
+> - **C** 30 km
+> - **D** 300 km
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Eclipsing binaries are valuable because
+<span class="xq">2</span> The lowest mass for hydrogen fusion is about
 
-> [!mcq|c2]
-> - **A** They are always nearby
-> - **B** They have circular orbits
-> - **C** $i \approx 90°$, giving true masses and radii
-> - **D** They are visual binaries
+> [!mcq|c4]
+> - **A** 0.8 $M_\odot$
+> - **B** 0.008 $M_\odot$
+> - **C** 0.08 $M_\odot$
+> - **D** 8 $M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Incoherent synchrotron sources have brightness temperatures below about
+<span class="xq">4</span> Synchrotron self-Compton emission comes from
 
-> [!mcq|c4]
-> - **A** $10^{20}$ K
-> - **B** 3 K
-> - **C** $10^4$ K
-> - **D** $10^{12}$ K
+> [!mcq|c2]
+> - **A** Ions in hot gas
+> - **B** Neutral hydrogen
+> - **C** Protons scattering CMB photons
+> - **D** Electrons scattering their own synchrotron photons
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Diffusive shock acceleration at a strong shock gives
+<span class="xq">5</span> The energy density of cosmic rays is comparable to that of
 
-> [!mcq|c4]
-> - **A** A Maxwellian
-> - **B** $N(E) \propto E^{-2}$
-> - **C** A line spectrum
-> - **D** $N(E) \propto E^{-2.7}$
+> [!mcq|c2]
+> - **A** Nuclear matter
+> - **B** Starlight and the interstellar magnetic field
+> - **C** Nothing else in the Galaxy
+> - **D** The Sun's core
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> High-mass X-ray binaries are fed mainly by
+<span class="xq">7</span> The Eddington luminosity is reached when
 
 > [!mcq|c2]
-> - **A** The companion's stellar wind
-> - **B** Comets
-> - **C** Interstellar gas
-> - **D** Roche-lobe overflow from a low-mass star
+> - **A** Radiation pressure on electrons balances gravity on protons
+> - **B** The disc becomes cold
+> - **C** The star becomes a black hole
+> - **D** Fusion stops
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The spin-down power of a pulsar is
+<span class="xq">8</span> The characteristic age of a pulsar is
 
 > [!mcq|c4]
-> - **A** $4\pi^2I\dot P/P^3$
-> - **B** $P/2\dot P$
-> - **C** $GM^2/R$
-> - **D** $I\omega^2$
+> - **A** $P/2\dot P$
+> - **B** $P\dot P$
+> - **C** $\dot P/P$
+> - **D** $2P/\dot P$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Why do large telescopes use mirrors?
+<span class="xq">10</span> A 10 m telescope versus a 7 mm pupil gains about
 
-> [!mcq|c2]
-> - **A** Mirrors are cheaper per area than any lens
-> - **B** Lenses cannot focus visible light
-> - **C** Mirrors increase magnification
-> - **D** No chromatic aberration and support from behind
+> [!mcq|c4]
+> - **A** 3 magnitudes
+> - **B** 30 magnitudes
+> - **C** 100 magnitudes
+> - **D** 16 magnitudes
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about light, photons and thermal radiation.
 
-<span class="xp">(a)</span> Define the term *ionisation*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *blackbody*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain what is meant by an optical depth of 1. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how a gas exerts pressure. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -178,19 +178,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why the flux from a blackbody rises as $T^4$. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why light is described as both a wave and a particle. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(g)</span> Explain why hotter bodies look bluer. <span class="xm">[2]</span>
+<span class="xp">(g)</span> Explain why the flux from a blackbody rises as $T^4$. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about telescopes across the spectrum.
 
-<span class="xp">(a)</span> Define the term *thermal radiation*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *multi-messenger astronomy*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -205,24 +205,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why there is an optimum size for a pinhole. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Explain why radio telescopes can be much larger than optical telescopes. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Explain how very-high-energy gamma rays can be detected by ground telescopes. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why interferometers need many baselines. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the infrared is used to study star formation and the Galactic Centre. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(f)</span> Explain why infrared observations can see into dusty star-forming regions. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about synchrotron radiation and compton scattering.
 
-<span class="xp">(a)</span> Define the term *synchrotron self-compton*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *cherenkov radiation*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -232,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Show that a power-law electron spectrum $N(E) \propto E^{-p}$ gives a synchrotron spectrum $J_\nu \propto \nu^{-(p-1)/2}$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain the Sunyaev–Zeldovich effect and why it is useful for finding distant clusters. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -254,7 +254,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about accretion power and x-ray binaries.
 
-<span class="xp">(a)</span> Define the term *roche-lobe overflow*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *microquasar*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -264,9 +264,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> The companion in a binary has $P = 6.47$ days and $K = 209$ km s⁻¹. Find the mass function and comment. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Calculate the Eddington luminosity of a 10 $M_\odot$ black hole, using $L_E = 1.3\times10^{31}(M/M_\odot)$ W, and compare it with the Sun's luminosity. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> An accreting compact object radiates 8.00 × 10²⁹ W from a region of radius 10.0 km. Estimate the blackbody temperature. <span class="xm">[2]</span>
@@ -284,9 +284,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
+<span class="xp">(g)</span> Explain why accreting neutron stars and stellar-mass black holes emit X-rays. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
 <span class="xq">15</span> This question is about cosmic rays, plasmas and particle acceleration.
 
-<span class="xp">(a)</span> Define the term *grammage*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *cosmic rays*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -301,17 +306,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how supernovae could power the Galactic cosmic rays. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why we cannot easily tell where cosmic rays come from. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain the origin of the GZK cut-off. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why first-order Fermi acceleration at shocks is efficient. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why first-order Fermi acceleration at shocks is efficient. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why cosmic rays at Earth arrive almost isotropically. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

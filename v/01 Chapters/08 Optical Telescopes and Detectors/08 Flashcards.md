@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 8 · Flashcards
 
 > [!lede]
-> 209 flashcards for chapter 8. Rate each card and it comes back when it is due.
+> 240 flashcards for chapter 8. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -190,6 +190,12 @@ Explain why a spectrograph needs a slit.::Without a slit each star in the field 
 Explain how a diffraction grating disperses light.::Light reflected from many equally spaced grooves interferes constructively only where the path difference between neighbouring grooves is a whole number of wavelengths, $d\sin\theta = n\lambda$. So each wavelength emerges at its own angle.
 Explain why high spectral resolving power is needed to detect exoplanets by the Doppler method.::A planet makes its star's lines shift by only metres per second, a fractional shift of about $10^{-8}$. Measuring this needs very sharp spectral lines ($R$ of order $10^5$), stable instruments and averaging over thousands of lines.
 Explain the trade-off between magnification and field of view.::Both depend on the objective focal length. A longer $f_o$ gives larger magnification $f_o/f_e$ but the field of view $D_\text{stop}/f_o$ shrinks, so you see a smaller patch of sky in more detail.
+Explain why astronomers build ever larger telescopes.::A larger aperture collects more photons, with collecting area rising as $D^2$, so fainter objects can be detected with useful signal-to-noise. Its diffraction limit $1.22\lambda/D$ is also smaller, so it can resolve finer detail if seeing is corrected.
+Explain why photon noise limits faint observations.::Photons arrive randomly, so counts follow Poisson statistics with uncertainty $\sqrt{N}$. For few photons the relative uncertainty $1/\sqrt{N}$ is large, so faint sources need long exposures or large telescopes.
+Explain why telescopes are placed on mountains or in space.::The atmosphere blurs images through turbulence, absorbs many wavelengths and glows. High dry sites reduce water vapour and turbulence; space removes the atmosphere entirely, giving diffraction-limited images and access to all wavelengths.
+Explain why reflecting telescopes replaced refractors for large instruments.::A mirror reflects all colours equally, avoiding chromatic aberration, and can be supported across its whole back. Large lenses sag under their own weight, absorb light and must be flawless throughout, so the largest telescopes all use mirrors.
+Explain why a spectrograph needs more light than an imager for the same object.::A spectrograph spreads the light from each point over many pixels according to wavelength. Each pixel receives only a small fraction of the light, so longer exposures or larger telescopes are needed to reach the same signal-to-noise.
+Explain how time resolution helps astrophysics.::Measuring how brightness changes quickly reveals sizes and processes: a source cannot vary much faster than light crosses it, so rapid variation implies a small source, and periodic signals reveal rotation and orbits, as for pulsars and binaries.
 
 ## True or false
 #flashcards/oc/ch08/truefalse
@@ -213,6 +219,16 @@ True or false: The Poisson standard deviation equals the mean.::False. It equals
 True or false: Five magnitudes corresponds to a factor of 100 in flux.::True. By definition.
 True or false: Vega defines magnitude zero.::True. The reference flux.
 True or false: Sharper images help faint sources by reducing sky noise.::True. Less sky in the aperture.
+True or false: A 10 m telescope collects 4 times as much light as a 5 m telescope.::True. Area ∝ $D^2$.
+True or false: Magnification is the main purpose of a research telescope.::False. Collecting light and resolving detail matter most.
+True or false: Seeing is worse at sea level than on high mountains.::True. More turbulent air above.
+True or false: Signal-to-noise for a photon-limited source grows linearly with exposure time.::False. It grows as $\sqrt{t}$.
+True or false: CCDs have quantum efficiencies above 80%.::True. Far better than film.
+True or false: Chromatic aberration affects mirrors.::False. Only lenses.
+True or false: The Hubble Space Telescope avoids atmospheric seeing.::True. It orbits above the air.
+True or false: A higher-order grating spectrum has higher resolving power.::True. $R = nN$.
+True or false: Diffraction makes a point star look like a small disc with rings.::True. The Airy pattern.
+True or false: Faster detectors allow better temporal resolution.::True. Needed for pulsars.
 
 ## Quick questions
 #flashcards/oc/ch08/mcq
@@ -236,6 +252,14 @@ The eye's diffraction limit is about::25″ (5 mm pupil.)
 What fraction of Poisson measurements lie within one standard deviation of the mean?::About 68% (Approximately Gaussian for large $N$.)
 Increasing a telescope's focal length at fixed eyepiece::Increases magnification and reduces field of view (Both depend on $f_o$.)
 A 10 m telescope versus a 7 mm pupil gains about::16 magnitudes ($5\log(1430)$.)
+The light-collecting power of a telescope scales with diameter as::$D^2$ (Area $\pi D^2/4$.)
+If a detector collects $N$ photons, the Poisson noise is::$\sqrt{N}$ (Signal-to-noise ∝ $\sqrt{N}$.)
+To double the signal-to-noise ratio of a photon-limited observation you must::Expose four times longer (S/N ∝ $\sqrt{t}$.)
+Atmospheric seeing typically limits ground-based resolution to about::1 arcsecond (Turbulent air cells.)
+A diffraction grating's resolving power is::$\lambda/\Delta\lambda = nN$ (Order times number of lines.)
+CCDs replaced photographic plates mainly because they::Detect most incoming photons and respond linearly (Quantum efficiency above 80%.)
+A telescope's focal ratio is::Focal length divided by diameter (f-number.)
+Adaptive optics improves images by::Bending a deformable mirror to cancel turbulence (Corrects the wavefront in real time.)
 
 ## Cause and effect
 #flashcards/oc/ch08/cause
@@ -249,6 +273,10 @@ What does this lead to: A lens focusing colours differently?::Chromatic aberrati
 What does this lead to: A finer grating groove spacing?::Larger diffraction angles
 What does this lead to: Higher spectral resolving power?::Smaller detectable velocity shifts
 What does this lead to: Longer exposure?::S/N rising as $\sqrt t$
+What does this lead to: Turbulent air cells?::Seeing blur
+What does this lead to: Larger mirror?::More photons and finer resolution
+What does this lead to: Random photon arrival?::Poisson noise
+What does this lead to: Deformable mirror?::Sharper ground-based images
 
 ## Common mistakes
 #flashcards/oc/ch08/mistakes
@@ -260,6 +288,9 @@ What is wrong with: "Doubling the diameter doubles the light collected."::It qua
 What is wrong with: "Doubling the exposure doubles the S/N."::It raises S/N by $\sqrt2$.
 What is wrong with: "A longer focal length gives a wider field."::It narrows the field.
 What is wrong with: "The Poisson standard deviation is $N$."::It is $\sqrt N$.
+What is wrong with: "Bigger magnification is the point of a big telescope."::The point is light collection and resolution.
+What is wrong with: "Doubling exposure time doubles signal-to-noise."::It improves it by √2.
+What is wrong with: "Space telescopes are used because they are closer to the stars."::They avoid the atmosphere.
 
 ## Sequences
 #flashcards/oc/ch08/order

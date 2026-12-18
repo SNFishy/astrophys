@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 24
 page: "paper"
 paper: "CH24"
-marks: 65
+marks: 62
 type: "paper"
 markscheme: "24 Mark Scheme"
 chapters: [24]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/24 Cosmology and the Hi
 
 > [!paper] CH24 · Introduction to Astrophysics practice paper
 > **Chapter 24: Cosmology and the History of the Universe**
-> Time allowed: **1 hour 15 minutes** · Total: **65 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (55 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/24 Cosmology and the Hi
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/24 Cosmology and the History of the Universe/24 Exam Paper.md", "code": "CH24", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 14], [14, 15]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/24 Cosmology and the History of the Universe/24 Exam Paper.md", "code": "CH24", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 13], [13, 12], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/24 Cosmology and the History of the Universe/24 Exam Paper.md", "ms": "01 Chapters/24 Cosmology and the History of the Universe/24 Mark Scheme.md", "code": "CH24", "marks": 65})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/24 Cosmology and the History of the Universe/24 Exam Paper.md", "ms": "01 Chapters/24 Cosmology and the History of the Universe/24 Mark Scheme.md", "code": "CH24", "marks": 62})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The CMB was released at a redshift of about
+<span class="xq">1</span> The fraction of the Universe in ordinary matter is about
 
 > [!mcq|c4]
-> - **A** $10^9$
-> - **B** 1100
-> - **C** 3400
-> - **D** 6
+> - **A** 50%
+> - **B** 5%
+> - **C** 69%
+> - **D** 26%
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> A component accelerates the expansion if its pressure is less than
+<span class="xq">2</span> The expansion of the Universe began accelerating about
 
 > [!mcq|c4]
-> - **A** $-\rho c^2$ only exactly
-> - **B** $-\rho c^2/3$
-> - **C** 0
-> - **D** $\rho c^2$
+> - **A** It is not accelerating
+> - **B** 6 billion years ago
+> - **C** 13.7 billion years ago
+> - **D** 100 million years ago
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The deuterium bottleneck occurred because
+<span class="xq">4</span> The primordial helium mass fraction is about
 
-> [!mcq|c2]
-> - **A** Photons destroyed deuterium until the Universe cooled
-> - **B** Deuterium is unstable
-> - **C** Neutrons had all decayed
-> - **D** There were no protons
+> [!mcq|c4]
+> - **A** 25%
+> - **B** 2%
+> - **C** 75%
+> - **D** 50%
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> The critical density for $H_0 = 70$ km s⁻¹ Mpc⁻¹ is about
+<span class="xq">5</span> Radiation energy density scales with scale factor as
 
 > [!mcq|c4]
-> - **A** $9\times10^{-27}$ kg m⁻³
-> - **B** $9\times10^{-17}$ kg m⁻³
-> - **C** $9\times10^{-37}$ kg m⁻³
-> - **D** 1 kg m⁻³
+> - **A** $a^{-4}$
+> - **B** $a^{-3}$
+> - **C** $a^{-2}$
+> - **D** constant
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> The first acoustic peak in the CMB indicates the Universe is
+<span class="xq">7</span> For a flat universe, the luminosity distance is
 
 > [!mcq|c4]
-> - **A** Open
-> - **B** Closed
-> - **C** Flat
-> - **D** Rotating
+> - **A** $D_C$
+> - **B** $D_C/(1 + z)$
+> - **C** $(1 + z)D_C$
+> - **D** $(1 + z)^2D_C$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The expansion of the Universe began accelerating about
+<span class="xq">8</span> The CMB's temperature fluctuations are about
 
 > [!mcq|c4]
-> - **A** 100 million years ago
-> - **B** 13.7 billion years ago
-> - **C** It is not accelerating
-> - **D** 6 billion years ago
+> - **A** 1 part in $10^{20}$
+> - **B** 1 part in 10
+> - **C** 50%
+> - **D** 1 part in $10^5$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Inflation was proposed to solve
+<span class="xq">10</span> A component accelerates the expansion if its pressure is less than
 
-> [!mcq|c2]
-> - **A** The horizon and flatness problems
-> - **B** The missing satellites problem
-> - **C** The solar neutrino problem
-> - **D** Olbers' paradox
+> [!mcq|c4]
+> - **A** $-\rho c^2/3$
+> - **B** $\rho c^2$
+> - **C** 0
+> - **D** $-\rho c^2$ only exactly
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about cosmology and the history of the universe.
 
-<span class="xp">(a)</span> Define the term *cmb dipole*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *lookback time*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,14 +167,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why dark energy causes acceleration while matter causes deceleration. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how the CMB anisotropies show that the Universe is flat. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how inflation solves the horizon and flatness problems. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how inflation solves the horizon problem. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> What was the temperature of the cosmic background radiation at redshift 3400? <span class="xm">[1]</span>
@@ -182,14 +182,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain how the CMB anisotropies show that the Universe is flat. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why galaxies could form from a smooth early Universe. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Find the critical density for $H_0 = 67$ km s⁻¹ Mpc⁻¹. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about cosmology and the history of the universe.
 
-<span class="xp">(a)</span> Define the term *hierarchical structure formation*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *lyman-α forest*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -199,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Show that the CMB temperature at decoupling ($z = 1100$) is about 3000 K, and explain why recombination occurs at this temperature rather than at $kT = 13.6$ eV. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Derive the Friedmann equation using Newtonian mechanics. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -214,14 +219,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why dark matter was needed for galaxies to form by today. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why about 25% of ordinary matter is helium. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about cosmology and the history of the universe.
 
-<span class="xp">(a)</span> Define the term *neutron freeze-out*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *reionisation*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -231,7 +236,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why about 25% of ordinary matter is helium. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how inflation solves the horizon and flatness problems. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -241,19 +246,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the CMB has a blackbody spectrum. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(f)</span> Explain why recombination occurred at about 3000 K rather than at the temperature corresponding to 13.6 eV. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the CMB is evidence for a hot Big Bang. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about cosmology and the history of the universe.
 
-<span class="xp">(a)</span> Define the term *last-scattering surface*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *comoving coordinates*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -263,7 +263,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why matter and radiation densities fall at different rates as the Universe expands. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain the evidence that the expansion of the Universe is accelerating. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -278,12 +278,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain how Olbers' paradox shows the Universe is not infinite, eternal and static. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(g)</span> Explain the evidence that the expansion of the Universe is accelerating. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why the Universe's helium fraction is about 25%. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

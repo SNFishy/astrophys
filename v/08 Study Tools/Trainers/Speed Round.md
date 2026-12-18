@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Speed Round
 
 > [!lede]
-> As many as you can in 60 s · 480 in the pool · Recall
+> As many as you can in 60 s · 672 in the pool · Recall
 
 > [!about]- How this page works
 > 60 seconds. Answer as many multiple-choice questions as you can.

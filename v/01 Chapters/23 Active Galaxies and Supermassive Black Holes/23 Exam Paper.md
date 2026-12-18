@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 23
 page: "paper"
 paper: "CH23"
-marks: 65
+marks: 62
 type: "paper"
 markscheme: "23 Mark Scheme"
 chapters: [23]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 Active Galaxies and 
 
 > [!paper] CH23 · Introduction to Astrophysics practice paper
 > **Chapter 23: Active Galaxies and Supermassive Black Holes**
-> Time allowed: **1 hour 15 minutes** · Total: **65 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (55 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 Active Galaxies and 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "code": "CH23", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 13], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "code": "CH23", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 12], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "ms": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Mark Scheme.md", "code": "CH23", "marks": 65})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Exam Paper.md", "ms": "01 Chapters/23 Active Galaxies and Supermassive Black Holes/23 Mark Scheme.md", "code": "CH23", "marks": 62})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Quasars were most common at redshifts of about
+<span class="xq">1</span> Superluminal motion in jets is
 
-> [!mcq|c4]
-> - **A** 1000
-> - **B** 10–20
-> - **C** 0
-> - **D** 2–3
+> [!mcq|c2]
+> - **A** A measurement error
+> - **B** Caused by lensing
+> - **C** Real faster-than-light motion
+> - **D** An illusion caused by near-light-speed motion close to our line of sight
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The black-hole mass is typically what fraction of the bulge mass?
+<span class="xq">2</span> AGN feedback refers to
 
-> [!mcq|c4]
-> - **A** 20%
-> - **B** 0.0002%
-> - **C** 0.2%
-> - **D** 2%
+> [!mcq|c2]
+> - **A** Gas falling into the black hole
+> - **B** Stars feeding the AGN
+> - **C** Energy from the AGN heating or expelling gas and limiting star formation
+> - **D** Radio interference
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The broad emission lines in AGN come from
+<span class="xq">4</span> A blazar is an AGN viewed
 
-> [!mcq|c2]
-> - **A** Radio lobes
-> - **B** The dusty torus
-> - **C** Fast gas close to the black hole
-> - **D** The host galaxy's stars
+> [!mcq|c4]
+> - **A** At 90° to the jet
+> - **B** From inside the black hole
+> - **C** Along its jet
+> - **D** Edge-on through the torus
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A quasar of $10^{40}$ W must contain at least about
+<span class="xq">5</span> The Event Horizon Telescope imaged the shadow of the black hole in
 
 > [!mcq|c4]
-> - **A** $10^{13}M_\odot$
-> - **B** $10^9M_\odot$
-> - **C** $10M_\odot$
-> - **D** $10^5M_\odot$
+> - **A** The Crab Nebula
+> - **B** M87
+> - **C** Cygnus X-1
+> - **D** Andromeda
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A blazar is an AGN viewed
+<span class="xq">7</span> The broad emission lines in AGN come from
 
-> [!mcq|c4]
-> - **A** At 90° to the jet
-> - **B** Along its jet
-> - **C** Edge-on through the torus
-> - **D** From inside the black hole
+> [!mcq|c2]
+> - **A** Radio lobes
+> - **B** Fast gas close to the black hole
+> - **C** The host galaxy's stars
+> - **D** The dusty torus
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> FR II radio galaxies have
+<span class="xq">8</span> Tidal disruption flares are not seen from black holes above about
 
-> [!mcq|c2]
-> - **A** Centre-brightened jets fading outward
-> - **B** Only optical jets
-> - **C** No radio emission
-> - **D** Edge-brightened lobes with hotspots
+> [!mcq|c4]
+> - **A** $10M_\odot$
+> - **B** $10^{12}M_\odot$
+> - **C** $10^4M_\odot$
+> - **D** $10^8M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Quasars are powered mainly by
+<span class="xq">10</span> In reverberation mapping, the BLR radius is found from
 
 > [!mcq|c2]
-> - **A** Nuclear fusion in stars
-> - **B** Dark-matter annihilation
-> - **C** Supernovae
-> - **D** Accretion onto supermassive black holes
+> - **A** The line width alone
+> - **B** The redshift
+> - **C** The Eddington limit
+> - **D** The time lag of line variations times $c$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about active galaxies and supermassive black holes.
 
-<span class="xp">(a)</span> Define the term *blazar*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *superluminal motion*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> A Seyfert galaxy's Hβ line lags the continuum by 15 days and has width 4000 km s⁻¹. Estimate the black-hole mass ($f = 1$). <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain the unified model of AGN and give one piece of evidence for it. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -182,14 +182,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how the Event Horizon Telescope could see a black-hole shadow. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">12</span> This question is about active galaxies and supermassive black holes.
 
-<span class="xp">(a)</span> Define the term *tidal disruption event*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *fr i source*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -204,7 +199,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how superluminal motion arises without anything moving faster than light. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why broad and narrow lines come from different regions. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -214,14 +209,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain the evidence that supermassive black holes and their host galaxies grew together. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain how reverberation mapping measures a black hole's mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about active galaxies and supermassive black holes.
 
-<span class="xp">(a)</span> Define the term *dusty torus*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *event horizon telescope*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -231,7 +226,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why broad and narrow lines come from different regions. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why blazars are so bright and variable. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -241,14 +236,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why blazars are so bright and variable. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why tidal disruption events occur only for black holes below about $10^8M_\odot$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about active galaxies and supermassive black holes.
 
-<span class="xp">(a)</span> Define the term *event horizon telescope*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *tidal disruption event*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -258,7 +253,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain the unified model of AGN and give one piece of evidence for it. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Broad-line gas responds to continuum changes after 20 days and moves at 4000 km s⁻¹. Estimate the black hole mass in solar masses. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -268,7 +263,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how reverberation mapping measures a black hole's mass. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain how the Event Horizon Telescope could see a black-hole shadow. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

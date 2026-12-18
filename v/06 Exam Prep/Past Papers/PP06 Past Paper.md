@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP06"
-marks: 82
+marks: 81
 type: "paper"
 markscheme: "PP06 Mark Scheme"
 chapters: [1, 3, 4, 5, 10, 11, 13, 15, 17, 20, 23]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP06 Mark 
 
 > [!paper] PP06 · Introduction to Astrophysics practice paper
 > **Past Paper 6 · whole course**
-> Time allowed: **2 hours** · Total: **82 marks**
+> Time allowed: **2 hours** · Total: **81 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (71 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP06 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "code": "PP06", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 14], [14, 15], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "code": "PP06", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 11], [14, 15], [15, 16]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP06 Mark Scheme.md", "code": "PP06", "marks": 82})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP06 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP06 Mark Scheme.md", "code": "PP06", "marks": 81})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> For a circular orbit, the kinetic energy equals:
+<span class="xq">1</span> What sits at the minimum of the effective potential?
 
-> [!mcq|c2]
-> - **A** The potential energy
-> - **B** Minus half the potential energy
-> - **C** Zero
-> - **D** Twice the potential energy
+> [!mcq|c4]
+> - **A** A parabolic orbit
+> - **B** A circular orbit
+> - **C** A hyperbolic orbit
+> - **D** A radial plunge
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> What does a hot, dense body emit?
+<span class="xq">2</span> What is the average kinetic energy of particles in a gas at temperature $T$?
 
 > [!mcq|c4]
-> - **A** Only emission lines
-> - **B** No radiation
-> - **C** A continuous spectrum
-> - **D** Only absorption lines
+> - **A** $kT$
+> - **B** $\tfrac12kT$
+> - **C** $\tfrac32kT$
+> - **D** $3kT$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> What extra advance of Mercury's perihelion does general relativity predict?
+<span class="xq">4</span> The black hole at the centre of the Milky Way has a mass of about
 
 > [!mcq|c4]
-> - **A** 0.43″ per century
-> - **B** 4.3″ per year
-> - **C** 43″ per century
-> - **D** 43° per century
+> - **A** $4\times10^{12}\,M_\odot$
+> - **B** $4\times10^9\,M_\odot$
+> - **C** $4\times10^6\,M_\odot$
+> - **D** $4\,M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Hydrostatic equilibrium balances
+<span class="xq">5</span> The time for light to cross the Sun with no opacity is about
 
-> [!mcq|c2]
-> - **A** Gravity and the pressure gradient
-> - **B** Fusion and fission
-> - **C** Radiation and convection
-> - **D** Rotation and magnetism
+> [!mcq|c4]
+> - **A** 2.3 s
+> - **B** 1 hour
+> - **C** 8 min
+> - **D** 50 000 yr
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> The receding jet of a radio source often appears faint because of
+<span class="xq">7</span> Broad emission lines in AGN come from gas moving at
 
-> [!mcq|c4]
-> - **A** Synchrotron self-absorption
-> - **B** Gravitational redshift only
-> - **C** Dust absorption
-> - **D** Doppler dimming
+> [!mcq|c2]
+> - **A** Rest
+> - **B** The speed of light
+> - **C** A few km s⁻¹
+> - **D** Thousands of km s⁻¹ close to the black hole
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The radiation field of an accelerated charge falls with distance as
+<span class="xq">8</span> The Bragg peak occurs
 
-> [!mcq|c4]
-> - **A** $1/r$
-> - **B** $1/r^3$
-> - **C** $1/r^2$
-> - **D** $e^{-r}$
+> [!mcq|c2]
+> - **A** Near the end of a particle's track
+> - **B** Only for photons
+> - **C** At the start of the track
+> - **D** Only in vacuum
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Evidence for proton acceleration in supernova remnants comes from
+<span class="xq">10</span> The knee of the cosmic-ray spectrum is at about
 
 > [!mcq|c4]
-> - **A** Radio recombination lines
-> - **B** Optical starlight
-> - **C** Pion-decay gamma rays
-> - **D** 21 cm emission
+> - **A** $3\times10^9$ eV
+> - **B** $3\times10^{12}$ eV
+> - **C** $3\times10^{15}$ eV
+> - **D** $3\times10^{20}$ eV
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *fundamental force*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *power law*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how the uncertainty principle makes atoms stable. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the strong and weak forces do not shape galaxies. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -185,7 +185,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about the message in a spectrum.
 
-<span class="xp">(a)</span> Define the term *spectral subclass*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *zeeman effect*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -222,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about radiation from accelerated charges.
 
-<span class="xp">(a)</span> Define the term *detailed balance*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *free–free emission*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -242,9 +242,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why a thermal bremsstrahlung spectrum is flat at low frequencies and cuts off at $h\nu \approx kT$. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why an accelerated charge radiates but a uniformly moving one does not. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> By what factor is the ionisation loss rate of an iron nucleus greater than that of a proton at the same speed? <span class="xm">[1]</span>
@@ -259,7 +259,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about cosmic rays, plasmas and particle acceleration.
 
-<span class="xp">(a)</span> Define the term *adiabatic invariant*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *compression ratio*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -269,12 +269,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Calculate the gyroradius of a $10^{18}$ eV proton in a 0.3 nT field and compare it with the thickness of the Galactic disc (about 300 pc). <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how diffusive shock acceleration produces a power-law spectrum and give the index for a strong shock. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain the physical meaning of flux freezing. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how diffusive shock acceleration produces a power-law spectrum. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -296,7 +296,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">15</span> This question is about active galaxies and supermassive black holes.
 
-<span class="xp">(a)</span> Define the term *megamaser*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *radio-loud*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -306,19 +306,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain the unified model of AGN. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how the Eddington limit gives a minimum mass for a quasar's black hole. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why AGN must be powered by accretion onto black holes rather than by stars. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain the unified model of AGN. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain how variability limits the size of an AGN's emitting region. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain the unified model of AGN. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(f)</span> How much mass per year must a quasar of 1.30 × 10⁴⁰ W accrete, if η = 0.1? <span class="xm">[3]</span>

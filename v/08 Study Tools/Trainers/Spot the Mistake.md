@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Spot the Mistake
 
 > [!lede]
-> Fix the wrong statement · 192 in the pool · Understanding
+> Fix the wrong statement · 264 in the pool · Understanding
 
 > [!about]- How this page works
 > Each statement is wrong. Write what is wrong and the correct version.

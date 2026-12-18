@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 1 · Flashcards
 
 > [!lede]
-> 217 flashcards for chapter 1. Rate each card and it comes back when it is due.
+> 248 flashcards for chapter 1. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -198,6 +198,12 @@ Explain why an order-of-magnitude estimate is often enough in astrophysics.::Qua
 Explain why collecting more photons improves a measurement only slowly.::Photon arrivals are random, so a count $N$ has uncertainty $\sqrt N$ and fractional uncertainty $1/\sqrt N$. Halving the fractional uncertainty needs four times as many photons, for example four times the exposure time.
 Explain the difference between random and systematic uncertainties.::Random uncertainties scatter repeated measurements both ways about the true value and shrink when many readings are averaged. Systematic uncertainties, such as a miscalibrated instrument, shift every reading the same way and are not reduced by averaging.
 Explain why dimensional analysis can predict the form of a formula.::A physical result can only depend on the quantities involved in a way that gives the right units. For example, the only combination of $G$ and density with units of time is $1/\sqrt{G\rho}$, so any free-fall time must be proportional to it.
+Explain why astronomers use logarithmic scales and charts.::Astronomical quantities span many orders of magnitude, from atoms to the Universe and from faint dwarfs to quasars. A logarithmic axis gives equal space to each factor of ten, so very different objects fit on one chart, and power laws become straight lines whose gradient is the exponent.
+Explain how dimensional analysis can check an equation.::Every term in a valid physical equation must have the same dimensions (combinations of mass, length, time and so on). Writing the dimensions of each side and comparing them shows whether the equation can be right; a mismatch proves it is wrong, though a match does not prove it is right because dimensionless factors are not checked.
+Explain why atoms are stable even though electrons are attracted to the nucleus.::Confining an electron to a small region gives it a large momentum spread by the uncertainty principle, and so a large kinetic energy. Squeezing the electron closer lowers its potential energy but raises its kinetic energy, so there is a minimum total energy at a finite size, about $10^{-10}$ m.
+Explain why the strong and weak forces do not shape galaxies.::Both forces have extremely short ranges: about $10^{-15}$ m for the strong force and $10^{-18}$ m for the weak force. They act only inside nuclei, so on scales of stars and galaxies only the long-range forces, gravity and electromagnetism, matter, and electromagnetism cancels because matter is neutral.
+Explain why a measurement should be quoted with an uncertainty.::Every measurement has random and systematic errors, so the true value lies within a range. Quoting the uncertainty shows how far the result can be trusted, lets it be compared fairly with theory or other measurements, and tells you how many significant figures are meaningful.
+Explain why the electromagnetic force between two protons is so much larger than their gravitational attraction.::Both forces fall as $1/r^2$, so their ratio does not depend on distance. The ratio is $e^2/(4\pi\varepsilon_0 G m_p^2) \approx 10^{36}$, because the proton's charge is large in natural units while its mass is tiny compared with the Planck mass.
 
 ## True or false
 #flashcards/oc/ch01/truefalse
@@ -221,6 +227,16 @@ True or false: Averaging many readings reduces systematic errors.::False. Only r
 True or false: The counting uncertainty in $N$ events is $\sqrt N$.::True. Poisson statistics.
 True or false: 1 eV is $1.6\times10^{-19}$ J.::True. Energy of an electron through 1 V.
 True or false: A typical spiral galaxy is about 10–20 kpc across.::True. The Milky Way's disc is about 30 kpc.
+True or false: A light-year is a unit of time.::False. It is a distance, about $9.5\times10^{15}$ m.
+True or false: The astronomical unit is the mean Earth–Sun distance.::True. About $1.50\times10^{11}$ m.
+True or false: A parsec is about 3.26 light-years.::True. $3.09\times10^{16}$ m.
+True or false: The weak force can change one type of quark into another.::True. It drives beta decay.
+True or false: Electrons are made of quarks.::False. Electrons are fundamental leptons.
+True or false: A straight line on a log–log plot means the quantities follow a power law.::True. The gradient is the power.
+True or false: Gravity can be repulsive between two ordinary masses.::False. It always attracts.
+True or false: The ratio of electric to gravitational force between two protons depends on their separation.::False. Both fall as $1/r^2$.
+True or false: Systematic errors are reduced by repeating measurements.::False. Repeats only reduce random errors.
+True or false: Neutrons are fermions.::True. Spin ½, so they obey the exclusion principle.
 
 ## Quick questions
 #flashcards/oc/ch01/mcq
@@ -244,6 +260,14 @@ Which pair of units differ by a factor of about 109?::Solar radius and Earth rad
 What makes the electric force between atoms in everyday contact?::Residual forces from spread-out electron clouds (Neutral atoms still interact slightly.)
 Which statement about neutrinos is correct?::They are neutral and far lighter than electrons (They interact mainly via the weak force.)
 The typical distance between neighbouring galaxies is about:::A few Mpc (Galaxies are 10–20 kpc across.)
+Roughly how many metres is one parsec?::$3.1\times10^{16}$ m (1 pc ≈ 3.26 ly ≈ $3.09\times10^{16}$ m.)
+Which force holds quarks together inside a proton?::The strong force (Gluon exchange; range about 1 fm.)
+How many orders of magnitude separate the size of an atom ($10^{-10}$ m) from a nucleus ($10^{-15}$ m)?::5 ($10^{-10}/10^{-15} = 10^5$.)
+On a log–log plot, a power law $y \propto x^3$ appears as::A straight line of gradient 3 ($\log y = 3\log x + $ const.)
+Which combination has the dimensions of a speed?::$\sqrt{GM/r}$ ($GM/r$ has units m² s⁻².)
+Why does gravity dominate on astronomical scales even though it is the weakest force?::Matter is electrically neutral overall and gravity always attracts (Charges cancel; masses only add.)
+Which quantity is written correctly to 3 significant figures?::$2.99\times10^8$ m s⁻¹ (Three figures: 2, 9, 9.)
+The Pauli exclusion principle explains why::Electrons fill successive shells in atoms (No two fermions share one quantum state.)
 
 ## Cause and effect
 #flashcards/oc/ch01/cause
@@ -257,6 +281,10 @@ What does this lead to: Accelerating a charge?::Electromagnetic radiation is emi
 What does this lead to: The weak force acting on a free neutron?::Beta decay into a proton, electron and antineutrino
 What does this lead to: Averaging $N$ readings?::The random uncertainty falls as $1/\sqrt N$
 What does this lead to: Counting four times as many photons?::The fractional uncertainty halves
+What does this lead to: Matter being electrically neutral overall?::Gravity dominating large scales
+What does this lead to: Short range of the strong force?::Nuclear forces irrelevant beyond nuclei
+What does this lead to: The exclusion principle?::Electron shells and the periodic table
+What does this lead to: Quantities spanning many orders of magnitude?::Use of logarithmic charts
 
 ## Common mistakes
 #flashcards/oc/ch01/mistakes
@@ -268,6 +296,9 @@ What is wrong with: "$\log(a + b) = \log a + \log b$."::$\log(ab) = \log a + \lo
 What is wrong with: "Averaging more readings removes all errors."::It reduces random errors only; systematic errors remain.
 What is wrong with: "The strong force acts across the whole atom."::It acts only over about $10^{-15}$ m, inside the nucleus.
 What is wrong with: "More massive planets are always larger."::Giant planets and brown dwarfs stay about one Jupiter radius.
+What is wrong with: "A light-year measures time."::It is the distance light travels in a year.
+What is wrong with: "Gravity is strong because it shapes galaxies."::It is the weakest force; it wins because masses never cancel.
+What is wrong with: "More significant figures always means a better answer."::Only as many figures as the data justify.
 
 ## Sequences
 #flashcards/oc/ch01/order

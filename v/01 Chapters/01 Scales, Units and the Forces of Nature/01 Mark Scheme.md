@@ -24,50 +24,49 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Scales, Units and th
 ```
 
 > [!ms] CH01 Mark Scheme · Chapter 1: Scales, Units and the Forces of Nature
-> Maximum mark **63**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis, interpretation and evaluation.
+> Maximum mark **62**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis, interpretation and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **ORA** = or reverse argument · **/** = alternative wording · **()** = words not needed for the mark.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | A | 1 | AO1.1 | Compression plus degeneracy pressure. |
-| 2 | D | 1 | AO1.1 | The log is the power of ten. |
+| 1 | A | 1 | AO1.1 | $G\rho$ has units of s⁻². |
+| 2 | D | 1 | AO1.1 | Beta decay. |
 | 3 | C | 1 | AO1.1 | F = GMm/r²; F = 6.67×10⁻¹¹×1.99×10³⁰×1.90×10²⁷/(7.78×10¹¹)²; F = 4.16×10²³ N |
-| 4 | A | 1 | AO1.1 | 1 AU = $1.5\times10^{11}$ m and $R_\odot = 7\times10^8$ m. |
-| 5 | A | 1 | AO1.1 | By definition, 1 AU subtends 1″ at 1 pc. |
+| 4 | A | 1 | AO1.1 | Independent of separation. |
+| 5 | A | 1 | AO1.1 | The log is the power of ten. |
 | 6 | C | 1 | AO1.1 | F = GMm/r²; F = 6.67×10⁻¹¹×1.99×10³⁰×1.90×10²⁷/(7.78×10¹¹)²; F = 4.16×10²³ N |
-| 7 | D | 1 | AO1.1 | $10^6\times1.6\times10^{-19}$ J. |
-| 8 | A | 1 | AO1.1 | $M \propto R^3$ for fixed density. |
+| 7 | D | 1 | AO1.1 | $GM/r$ has units m² s⁻². |
+| 8 | A | 1 | AO1.1 | Compression plus degeneracy pressure. |
 | 9 | C | 1 | AO1.1 | Both forces fall as 1/r², so r cancels; F_e/F_g = e²/(4πvarepsilon_0Gm_1m_2); = (1.60×10⁻¹⁹)²/(4π×8.85×10⁻¹²×6.67×10⁻¹¹×2.80×10⁻⁵⁴); F_e/F_g = 1.23×10³⁶ |
-| 10 | C | 1 | AO1.1 | Hence its smaller wave function. |
+| 10 | C | 1 | AO1.1 | They interact mainly via the weak force. |
 
 ### Question 11
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 11 (a) | $10^{-15}$ m, the scale of atomic nuclei. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
+| 11 (a) | The digits in a number that carry meaningful information about its precision. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 11 (b) | Both forces fall as 1/r², so r cancels ✓ <br> F_e/F_g = e²/(4πvarepsilon_0Gm_1m_2); = (1.60×10⁻¹⁹)²/(4π×8.85×10⁻¹²×6.67×10⁻¹¹×2.80×10⁻⁵⁴) ✓ <br> answer = 1.23 × 10³⁶ ✓ | 3 | AO2.1 | Accept 1.23 × 10³⁶ ± 3 %. ecf from earlier parts. |
-| 11 (c) | The negative electron clouds are more spread out than the positive nuclei. ✓ <br> So neutral atoms still exert small residual electrical forces on each other. ✓ <br> Combined with quantum rules that stop electron clouds overlapping, these give everyday pushes, friction and tension. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
+| 11 (c) | Astronomical quantities span many orders of magnitude, from atoms to the Universe and from faint dwarfs to quasars. ✓ <br> A logarithmic axis gives equal space to each factor of ten. ✓ <br> So very different objects fit on one chart, and power laws become straight lines whose gradient is the exponent. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
 | 11 (d) | Scale factor = D_model/D_☉; scale = 0.37/(2×6.96×10⁸) = 2.66×10⁻¹⁰ ✓ <br> answer = 39.8 m ✓ | 2 | AO2.1 | Accept 39.8 m ± 3 %. |
-| 11 (e) | The Universe spans dozens of orders of magnitude so any single unit gives unwieldy numbers. ✓ <br> Choosing $R_\oplus$ for planets, $R_\odot$ for stars, AU for planetary systems and parsecs for stars and galaxies keeps typical values near 1 making comparison and mental arithmetic easier. ✓ | 2 | AO3.1 | Credit equivalent physics. |
-| 11 (f) | Uncertainty in a mean: σ_mean = σ/sqrt n; σ_mean = 2.3/√(100) ✓ <br> answer = 0.230 mas ✓ | 2 | AO2.1 | Accept 0.230 mas ± 3 %. |
+| 11 (e) | When a neutron decays into a proton and an electron, the two do not fly apart exactly back to back and do not share a fixed energy. ✓ <br> Which seemed to break conservation of momentum and energy. ✓ <br> An unseen neutral particle carrying the missing momentum and energy restores the conservation laws: the neutrino. ✓ | 3 | AO3.1 | Credit equivalent physics. |
 
 ### Question 12
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 12 (a) | The power to which a base (usually 10) must be raised to give a number. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
+| 12 (a) | The mean Earth–Sun distance, $1.496\times10^{11}$ m, used for planetary systems. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 12 (b) | Counting (Poisson) uncertainty: σ = sqrt N; σ = √(40000) = 200 ✓ <br> answer = 0.500 % ✓ | 2 | AO2.1 | Accept 0.500 % ± 3 %. ecf from earlier parts. |
-| 12 (c) | A physical result can only depend on the quantities involved in a way that gives the right units. ✓ <br> For example, the only combination of $G$ and density with units of time is $1/\sqrt{G\rho}$. ✓ <br> So any free-fall time must be proportional to it. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
+| 12 (c) | The Universe spans dozens of orders of magnitude so any single unit gives unwieldy numbers. ✓ <br> Choosing $R_\oplus$ for planets, $R_\odot$ for stars, AU for planetary systems and parsecs for stars and galaxies keeps typical values near 1 making comparison and mental arithmetic easier. ✓ | 2 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
 | 12 (d) | Uncertainty in a mean: σ_mean = σ/sqrt n; σ_mean = 0.97/√(4) ✓ <br> answer = 0.485 mas ✓ | 2 | AO2.1 | Accept 0.485 mas ± 3 %. |
-| 12 (e) | Between two protons the electric force is about $10^{36}$ times stronger than gravity, but charges come in both signs and pull together into neutral atoms so large bodies carry almost no net charge. ✓ <br> Mass is always positive so gravity from every particle adds up and is never cancelled. ✓ <br> On large scales it is the only force left. ✓ | 3 | AO3.1 | Credit equivalent physics. |
-| 12 (f) | Photon arrivals are random. ✓ <br> So a count $N$ has uncertainty $\sqrt N$ and fractional uncertainty $1/\sqrt N$. ✓ <br> Halving the fractional uncertainty needs four times as many photons, for example four times the exposure time. ✓ | 3 | AO3.1 | Credit equivalent physics. |
+| 12 (e) | Quantities range over many powers of ten, and input data are often uncertain by tens of per cent. ✓ <br> So the main question is usually which power of ten is right. ✓ <br> A quick estimate shows which effects dominate and checks detailed calculations. ✓ | 3 | AO3.1 | Credit equivalent physics. |
+| 12 (f) | Confining an electron to a small region gives it a large momentum spread by the uncertainty principle. ✓ <br> And so a large kinetic energy. ✓ <br> Squeezing the electron closer lowers its potential energy but raises its kinetic energy. ✓ <br> So there is a minimum total energy at a finite size, about $10^{-10}$ m. ✓ | 4 | AO3.1 | Credit equivalent physics. |
 
 ### Question 13
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 13 (a) | The distance light travels in one year, $9.46\times10^{15}$ m. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
+| 13 (a) | Writing a number as $a\times10^n$ with $1 \le a < 10$. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 13 (b) | F = GMm/r²; F = 6.67×10⁻¹¹×1.99×10³⁰×5.97×10²⁴/(1.50×10¹¹)² ✓ <br> answer = 3.54 × 10²² N ✓ | 2 | AO2.1 | Accept 3.54 × 10²² N ± 3 %. ecf from earlier parts. |
-| 13 (c) | uncertainty $\sqrt{900} = 30$ counts ✓ <br> fractional uncertainty $30/900 = 3.3$ % ✓ <br> 1 % needs $1/\sqrt N = 0.01$, so $N = 10\,000$ ✓ | 3 | AO1.2 | Credit equivalent wording. |
+| 13 (c) | ratio $= e^2/(4\pi\varepsilon_0 G m_p^2)$, distance cancels ✓ <br> $= 2.3\times10^{-28}/(1.86\times10^{-64})$ ✓ <br> $\approx 1.2\times10^{36}$ ✓ | 3 | AO1.2 | Credit equivalent wording. |
 | 13 (d) | answer = 2.28 × 10¹¹ m ✓ | 1 | AO2.1 | Accept 2.28 × 10¹¹ m ± 3 %. |
 | 13 (e) | Scale factor = D_model/D_☉; scale = 0.3/(2×6.96×10⁸) = 2.16×10⁻¹⁰ ✓ <br> answer = 32.3 m ✓ | 2 | AO2.1 | Accept 32.3 m ± 3 %. |
 | 13 (f) | Both forces fall as 1/r², so r cancels ✓ <br> F_e/F_g = e²/(4πvarepsilon_0Gm_1m_2); = (1.60×10⁻¹⁹)²/(4π×8.85×10⁻¹²×6.67×10⁻¹¹×2.80×10⁻⁵⁴) ✓ <br> answer = 1.23 × 10³⁶ ✓ | 3 | AO2.1 | Accept 1.23 × 10³⁶ ± 3 %. |
@@ -75,11 +74,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Scales, Units and th
 ### Question 14
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 14 (a) | Scatter of repeated measurements about the true value, reduced by averaging. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
+| 14 (a) | The distance light travels in one year, $9.46\times10^{15}$ m. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 14 (b) | Counting (Poisson) uncertainty: σ = sqrt N; σ = √(2500) = 50.0 ✓ <br> answer = 2.00 % ✓ | 2 | AO2.1 | Accept 2.00 % ± 3 %. ecf from earlier parts. |
-| 14 (c) | Quantities range over many powers of ten, and input data are often uncertain by tens of per cent. ✓ <br> So the main question is usually which power of ten is right. ✓ <br> A quick estimate shows which effects dominate and checks detailed calculations. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
-| 14 (d) | If $\log y = a\log x + b$, taking 10 to the power of both sides gives $y = 10^b x^a$. ✓ <br> So $y$ is proportional to $x^a$, and the slope of the straight line is the power $a$. ✓ | 2 | AO3.1 | Credit equivalent physics. |
-| 14 (e) | Adding mass increases the gravitational squeeze, compressing the interior to higher density. ✓ <br> Degeneracy pressure resists, but the extra compression roughly cancels the extra material. ✓ <br> So the radius stays near a Jupiter radius over a factor of 100 in mass. ✓ | 3 | AO3.1 | Credit equivalent physics. |
+| 14 (c) | If density is roughly constant, $M = \tfrac43\pi R^3\rho$ so $R^3 \propto M$ and $R \propto M^{1/3}$. ✓ <br> Small rocky bodies are not compressed much by their own gravity so their density stays roughly fixed. ✓ | 2 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
+| 14 (d) | Every term in a valid physical equation must have the same dimensions (combinations of mass, length, time and so on). ✓ <br> Writing the dimensions of each side and comparing them shows whether the equation can be right. ✓ <br> A mismatch proves it is wrong, though a match does not prove it is right because dimensionless factors are not checked. ✓ | 3 | AO3.1 | Credit equivalent physics. |
+| 14 (e) | Confining an electron to a smaller region makes its momentum spread larger so its kinetic energy rises. ✓ <br> Falling onto the nucleus would need both position and momentum uncertainty to be zero which is forbidden. ✓ <br> The atom's size is set where the drop in electrical energy balances the rise in confinement energy. ✓ | 3 | AO3.1 | Credit equivalent physics. |
 | 14 (f) | Both forces fall as 1/r², so r cancels ✓ <br> F_e/F_g = e²/(4πvarepsilon_0Gm_1m_2); = (1.60×10⁻¹⁹)²/(4π×8.85×10⁻¹²×6.67×10⁻¹¹×8.30×10⁻⁶¹) ✓ <br> answer = 4.17 × 10⁴² ✓ | 3 | AO2.1 | Accept 4.17 × 10⁴² ± 3 %. |
 
 > [!pagefoot]

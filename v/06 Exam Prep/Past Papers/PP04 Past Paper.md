@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP04"
-marks: 83
+marks: 82
 type: "paper"
 markscheme: "PP04 Mark Scheme"
 chapters: [2, 3, 4, 8, 9, 10, 13, 14, 16, 17, 18, 19, 23, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP04 Mark 
 
 > [!paper] PP04 · Introduction to Astrophysics practice paper
 > **Past Paper 4 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **82 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP04 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "code": "PP04", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 15], [13, 15], [14, 14], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "code": "PP04", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 17], [12, 13], [13, 15], [14, 13], [15, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP04 Mark Scheme.md", "code": "PP04", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP04 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP04 Mark Scheme.md", "code": "PP04", "marks": 82})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Infrared penetrates dust better than visible light because
+<span class="xq">1</span> Infrared telescopes are cooled because
 
 > [!mcq|c2]
-> - **A** Dust is hotter than stars
-> - **B** Dust reflects infrared
-> - **C** Infrared photons have more energy
-> - **D** Extinction falls roughly as $1/\lambda$
+> - **A** Infrared light heats the mirror
+> - **B** It improves seeing
+> - **C** Cold mirrors are larger
+> - **D** Warm equipment glows in the infrared
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The distance modulus of a star is 15 (no extinction). What is its distance?
+<span class="xq">2</span> The distance modulus $m - M$ of a star at 10 pc is
 
 > [!mcq|c4]
-> - **A** 100 kpc
-> - **B** 1 kpc
-> - **C** 100 pc
-> - **D** 10 kpc
+> - **A** 5
+> - **B** 10
+> - **C** 1
+> - **D** 0
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Discs around supermassive black holes peak in the
+<span class="xq">4</span> Accretion onto a neutron star releases about
 
-> [!mcq|c4]
-> - **A** Gamma-ray
-> - **B** Radio
-> - **C** X-ray
-> - **D** Ultraviolet
+> [!mcq|c2]
+> - **A** 0.001% of the rest-mass energy
+> - **B** 100% of the rest-mass energy
+> - **C** 0.7% of the rest-mass energy
+> - **D** 10% of the rest-mass energy
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Relativistic particles beam their radiation into a cone of angle about
+<span class="xq">5</span> The thermal bremsstrahlung spectrum cuts off at
 
 > [!mcq|c4]
-> - **A** $\pi/2$
-> - **B** $\gamma$
-> - **C** $1/\gamma$
-> - **D** $1/\gamma^2$
+> - **A** $\nu \approx c/R$
+> - **B** $h\nu \approx 13.6$ eV
+> - **C** $h\nu \approx kT$
+> - **D** It never cuts off
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Titanium oxide bands are prominent in
+<span class="xq">7</span> Which class shows the strongest hydrogen Balmer lines?
 
 > [!mcq|c4]
-> - **A** O stars
-> - **B** A stars
-> - **C** White dwarfs
-> - **D** M stars
+> - **A** O
+> - **B** G
+> - **C** M
+> - **D** A
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The slit in a spectrograph
+<span class="xq">8</span> A telescope with $f_o = 1500$ mm used with a 10 mm eyepiece has magnification
 
 > [!mcq|c4]
-> - **A** Increases the magnification
-> - **B** Isolates the target's light
-> - **C** Removes cosmic rays
-> - **D** Focuses the light
+> - **A** 15
+> - **B** 150
+> - **C** 0.007
+> - **D** 1500
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The CMB dipole is caused by
+<span class="xq">10</span> Dark energy causes the expansion to
 
-> [!mcq|c2]
-> - **A** Our motion relative to the CMB
-> - **B** Dust in the Milky Way
-> - **C** Inflation
-> - **D** The Sunyaev–Zeldovich effect
+> [!mcq|c4]
+> - **A** Accelerate
+> - **B** Decelerate
+> - **C** Reverse
+> - **D** Stop
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -163,9 +163,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Describe how visual, spectroscopic and eclipsing binaries are used to find stellar masses. <span class="xm">[5]</span>
+<span class="xp">(c)</span> Show that the escape speed from Earth is about 11 km s⁻¹. ($M = 6.0\times10^{24}$ kg, $R = 6.4\times10^6$ m.) <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> A 770 kg satellite is in a circular orbit 530 km above the Earth's surface. Find its total orbital energy. <span class="xm">[3]</span>
@@ -178,14 +178,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why outer planets have longer periods. <span class="xm">[2]</span>
+<span class="xp">(f)</span> Explain why orbits tend to become circular when energy is dissipated. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
+>
+
+<span class="xp">(g)</span> Explain why planets move fastest when closest to the Sun. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about telescopes across the spectrum.
 
-<span class="xp">(a)</span> Define the term *grazing incidence*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *dust extinction*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -195,9 +200,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why different wavebands reveal different kinds of object. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why interferometers do not replace big single dishes entirely. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Roughly how accurate must a mirror surface be to work well at 500 nm? <span class="xm">[1]</span>
@@ -210,19 +215,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why the infrared is used to study star formation and the Galactic Centre. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why infrared astronomy is best done from space. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(g)</span> Explain why a single radio dish has poor angular resolution. <span class="xm">[3]</span>
+<span class="xp">(g)</span> Explain why neutrino astronomy needs huge detectors. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *carbon–oxygen white dwarf*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *electron degeneracy pressure*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -232,29 +237,29 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why more massive white dwarfs are smaller. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how a planetary nebula forms. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain the gravitational redshift seen in white dwarf spectra. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why a white dwarf's temperature does not affect its size. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain how the uncertainty principle leads to degeneracy pressure. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why there is a maximum mass for white dwarfs. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why electrons, not nuclei, provide the degeneracy pressure in white dwarfs. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why more massive white dwarfs are smaller. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about supernovae, neutron stars and pulsars.
 
-<span class="xp">(a)</span> Define the term *magnetar*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *spin-down*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -264,7 +269,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> For the Crab pulsar ($P = 0.033$ s, $\dot P = 4.2\times10^{-13}$, $I = 1.2\times10^{38}$ kg m²) calculate the spin-down power and characteristic age. <span class="xm">[4]</span>
+<span class="xp">(c)</span> A stellar core of radius 5000 km rotating once every 2 days collapses to a 10 km neutron star. Find the new period. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -286,7 +291,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">15</span> This question is about synchrotron radiation and compton scattering.
 
-<span class="xp">(a)</span> Define the term *break frequency*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *critical frequency*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -296,9 +301,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the Lorentz factor of electrons radiating at 1.4 GHz in a 1 nT field, and their synchrotron lifetime. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Calculate the gyrofrequency of an electron in a 1 nT (interstellar) magnetic field. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> A radio source has spectral index α = 0.6 ($S_\nu \propto \nu^{-\alpha}$). What is the power-law index $p$ of its electron energy spectrum? <span class="xm">[1]</span>
@@ -306,14 +311,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how Faraday rotation measures magnetic fields. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why synchrotron spectra are power laws. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> An X-ray photon is Compton-scattered by a free electron through 60°. Find the increase in its wavelength. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Explain how ground-based telescopes detect TeV gamma rays. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

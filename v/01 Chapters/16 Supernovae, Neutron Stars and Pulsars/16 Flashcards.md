@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 16 · Flashcards
 
 > [!lede]
-> 206 flashcards for chapter 16. Rate each card and it comes back when it is due.
+> 237 flashcards for chapter 16. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -187,6 +187,12 @@ Explain how a pulsar's characteristic age is obtained and why it is only approxi
 Explain why Type Ia supernovae make good standard candles.::They come from white dwarfs that explode when they approach the Chandrasekhar mass, so each explosion burns a similar amount of fuel and makes a similar mass of radioactive nickel. Their peak luminosities are therefore similar (and calibrated by light-curve shape), so their apparent brightness gives distance.
 Explain why dispersion of pulsar pulses gives the pulsar's distance.::Radio waves travel more slowly through ionised gas at lower frequency, so low-frequency pulses arrive later by $\Delta t \propto \text{DM}/\nu^2$. Measuring the delay gives the electron column density, and with a model of the Galaxy's electron density this gives the distance.
 Explain how supernovae enrich the Galaxy with heavy elements.::Massive stars build up elements to iron in their cores and shells, and the supernova shock triggers further explosive nucleosynthesis. The explosion then hurls these elements into interstellar space, where they are incorporated into new stars and planets.
+Explain why the core of a massive star collapses.::Once the core is iron, fusion can no longer release energy. When its mass exceeds the Chandrasekhar limit, electron degeneracy can no longer support it, and electron captures and photodisintegration remove pressure, so it collapses in less than a second.
+Explain why pulsars have very strong magnetic fields.::Magnetic flux through the star is roughly conserved as it collapses. Shrinking from about $10^6$ km to 10 km increases the field by the ratio of areas, about $10^{10}$, turning a stellar field into $10^8$ T or more.
+Explain why pulsar periods slowly increase.::The rotating magnetised neutron star radiates electromagnetic energy and accelerates particles, drawing on its rotational energy. As it loses rotational energy it spins down, so the period lengthens gradually.
+Explain why type Ia supernovae are used as standard candles.::They come from white dwarfs reaching about the same critical mass, so they release similar energy and reach similar peak luminosities. After a correction using how quickly the light curve fades, they become precise distance indicators out to billions of light-years.
+Explain how supernovae spread heavy elements.::Massive stars build elements up to iron by fusion, and the explosion itself makes more through rapid neutron captures and explosive burning. The blast throws these elements into interstellar space, where they are mixed into new stars and planets.
+Explain why neutron stars are so dense.::In collapse, electrons are forced into protons to make neutrons. Neutron degeneracy pressure only halts collapse when the neutrons are packed as closely as in a nucleus, so over a solar mass fits in about 10 km, giving densities about $10^{17}$ kg m⁻³.
 
 ## True or false
 #flashcards/oc/ch16/truefalse
@@ -210,6 +216,16 @@ True or false: The Crab pulsar's spin-down power matches the nebula's luminosity
 True or false: Type Ia supernovae leave neutron stars.::False. They leave no remnant.
 True or false: Type Ia supernovae are used to measure cosmic distances.::True. Standard candles.
 True or false: A nova destroys its white dwarf.::False. The white dwarf survives.
+True or false: Neutron stars are supported by neutron degeneracy pressure.::True. Plus nuclear forces.
+True or false: Every massive star leaves a pulsar we can see.::False. Beams may miss Earth, or a black hole forms.
+True or false: Neutrinos from SN 1987A arrived before its light.::True. Light escaped later from the envelope.
+True or false: Pulsar periods range from milliseconds to seconds.::True. Millisecond pulsars are spun up by accretion.
+True or false: The Crab supernova was recorded in 1054.::True. By Chinese astronomers.
+True or false: Type Ia supernovae contain lots of hydrogen.::False. White dwarfs have none.
+True or false: Neutron star densities are similar to atomic nuclei.::True. About $10^{17}$ kg m⁻³.
+True or false: A supernova can briefly outshine its whole galaxy.::True. About $10^{9}$–$10^{10}\,L_\odot$.
+True or false: Pulsars pulse because they expand and contract.::False. Rotating beams sweep past us.
+True or false: Supernova remnants glow in X-rays.::True. Shock-heated gas.
 
 ## Quick questions
 #flashcards/oc/ch16/mcq
@@ -233,6 +249,14 @@ Type Ia supernovae arise from::Exploding white dwarfs (Thermonuclear runaway.)
 A supernova spectrum showing hydrogen is::Type II (Envelope retained.)
 The light curve of a supernova after the peak is powered by::Radioactive decay of nickel-56 and cobalt-56 (Radioactive heating.)
 Lower-frequency radio pulses from a pulsar arrive::Later, because of dispersion ($\Delta t \propto \nu^{-2}$.)
+Most of the energy of a core-collapse supernova is carried away by::Neutrinos (About 99%.)
+A typical neutron star has a radius of about::10 km (About the size of a city.)
+Pulsars are::Rotating neutron stars with beams of radiation (Lighthouse model.)
+Neutron stars spin fast mainly because of::Conservation of angular momentum during collapse (Shrinking radius.)
+A type Ia supernova comes from::A white dwarf exceeding the Chandrasekhar limit (Thermonuclear explosion.)
+The Crab Nebula is powered by::The spin-down of its central pulsar (Rotational energy loss.)
+Supernova 1987A occurred in::The Large Magellanic Cloud (At about 50 kpc.)
+Type II supernovae show::Hydrogen lines (Massive star with envelope.)
 
 ## Cause and effect
 #flashcards/oc/ch16/cause
@@ -246,6 +270,10 @@ What does this lead to: Frozen-in magnetic flux?::Very strong pulsar fields
 What does this lead to: Pulsar spin-down?::Energy to light up the Crab Nebula
 What does this lead to: Accretion from a companion?::Millisecond pulsars
 What does this lead to: A white dwarf reaching the Chandrasekhar mass?::A Type Ia supernova
+What does this lead to: Iron core above the Chandrasekhar limit?::Core collapse
+What does this lead to: Magnetic flux conservation?::Pulsar magnetic fields
+What does this lead to: Rotational energy loss?::Pulsar spin-down
+What does this lead to: White dwarf reaching the critical mass?::Type Ia supernova
 
 ## Common mistakes
 #flashcards/oc/ch16/mistakes
@@ -257,6 +285,9 @@ What is wrong with: "Type Ia supernovae come from massive stars."::They come fro
 What is wrong with: "Pulsars speed up as they age."::They slow down (except when recycled by accretion).
 What is wrong with: "All supernovae leave neutron stars."::Type Ia leave nothing; some leave black holes.
 What is wrong with: "A nova is a small supernova of a massive star."::It is a surface explosion on a white dwarf.
+What is wrong with: "Pulsars are stars that pulsate in size."::They are rotating neutron stars with beams.
+What is wrong with: "Most supernova energy is in visible light."::About 99% goes into neutrinos.
+What is wrong with: "Type Ia supernovae come from massive stars collapsing."::They come from exploding white dwarfs.
 
 ## Sequences
 #flashcards/oc/ch16/order

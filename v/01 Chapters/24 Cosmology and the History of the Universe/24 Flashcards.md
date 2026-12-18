@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 24 · Flashcards
 
 > [!lede]
-> 240 flashcards for chapter 24. Rate each card and it comes back when it is due.
+> 271 flashcards for chapter 24. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -221,6 +221,12 @@ Explain how the CMB anisotropies show that the Universe is flat.::Sound waves in
 Explain why about 25% of ordinary matter is helium.::At about 1 s, weak interactions froze out with one neutron per six protons. Nucleosynthesis was delayed by the deuterium bottleneck until about 3 minutes, by which time decays reduced this to 1 in 7. Almost all neutrons ended up in helium-4, with two neutrons per nucleus, giving $Y = 2(1/7)/(1 + 1/7) = 0.25$.
 Explain how inflation solves the horizon and flatness problems.::Inflation expanded the Universe exponentially by at least $e^{60}$ in a tiny fraction of a second. A region small enough to be in thermal contact was stretched to larger than today's observable Universe, so the whole CMB sky shares one temperature. Any curvature was stretched out so much that space appears flat, just as a balloon's surface looks flat when hugely inflated.
 Explain why dark matter was needed for galaxies to form by today.::Density fluctuations grow roughly in proportion to $a$ in the matter era. Ordinary matter could only start growing after decoupling at $z \approx 1100$, from $10^{-5}$, reaching only about $10^{-2}$ today, too little for galaxies. Dark matter does not feel radiation pressure, so its fluctuations grew from matter–radiation equality, giving deeper wells for baryons to fall into after decoupling.
+Explain why the CMB is evidence for a hot Big Bang.::The CMB is a near-perfect blackbody at 2.7 K filling all space. This is the cooled radiation from a time when the Universe was hot, dense and opaque, released when it became transparent and redshifted by expansion, which a steady-state Universe cannot explain.
+Explain why the CMB was released at about 3000 K.::Before this, the Universe was hot enough to keep hydrogen ionised, and free electrons scattered photons constantly. At about 3000 K electrons combined with protons to form neutral atoms, and photons could then travel freely.
+Explain why the Universe's helium fraction is about 25%.::In the first minutes, the neutron-to-proton ratio was frozen at about 1:7 when weak reactions became too slow. Almost all neutrons ended up in helium-4, so helium makes up about $2\times(1/8) = 25\%$ of the mass.
+Explain how type Ia supernovae revealed dark energy.::Distant type Ia supernovae appeared fainter than expected for their redshifts in a decelerating Universe. They are further away than predicted, which means the expansion has been accelerating, requiring a component such as dark energy.
+Explain how inflation solves the horizon problem.::Without inflation, opposite sides of the sky would never have been in contact, yet the CMB has the same temperature everywhere. A brief, extremely rapid expansion in the first fraction of a second stretched a small region already in equilibrium to cover the whole observable Universe.
+Explain why galaxies could form from a smooth early Universe.::Tiny density fluctuations, about 1 part in $10^5$ seen in the CMB, were amplified by gravity. Dark matter clumps began growing before recombination, and ordinary matter fell into them afterwards, forming the first stars and galaxies.
 
 ## True or false
 #flashcards/oc/ch24/truefalse
@@ -244,6 +250,16 @@ True or false: Big Bang nucleosynthesis made most carbon and oxygen.::False. Tho
 True or false: Deuterium abundance measures the baryon density.::True. Falls steeply with $\Omega_b$.
 True or false: Inflation stretches tiny regions to beyond the observable Universe.::True. Solves the horizon problem.
 True or false: Reionisation was complete by about $z = 6$.::True. Gunn–Peterson trough.
+True or false: The CMB is the afterglow of the hot early Universe.::True. Redshifted to microwaves.
+True or false: The Big Bang happened at a point in space.::False. It happened everywhere.
+True or false: Big Bang nucleosynthesis made most of the carbon in our bodies.::False. Stars made carbon.
+True or false: The expansion of the Universe is accelerating.::True. Since about 5 Gyr ago.
+True or false: The CMB temperature was higher in the past.::True. $T \propto 1 + z$.
+True or false: Dark energy is the same as dark matter.::False. They are different components.
+True or false: The observable Universe is about 13.8 billion years old.::True. From the CMB and expansion.
+True or false: A flat Universe has exactly the critical density.::True. $\Omega = 1$.
+True or false: Distant galaxies are seen as they were in the past.::True. Light travel time.
+True or false: The dark ages ended when the first stars formed.::True. Reionisation followed.
 
 ## Quick questions
 #flashcards/oc/ch24/mcq
@@ -267,6 +283,14 @@ The first acoustic peak in the CMB indicates the Universe is::Flat (Peak at abou
 The primordial helium mass fraction is about::25% ($n/p = 1/7$.)
 The deuterium bottleneck occurred because::Photons destroyed deuterium until the Universe cooled (Many photons per baryon.)
 Inflation was proposed to solve::The horizon and flatness problems (Exponential expansion.)
+The cosmic microwave background has a temperature of about::2.7 K (A near-perfect blackbody.)
+The CMB was released when the Universe was about::380 000 years old (Recombination at $z \approx 1100$.)
+The Friedmann equation relates the expansion rate to::The density and curvature of the Universe ($H^2 = 8\pi G\rho/3 - kc^2/a^2$.)
+Big Bang nucleosynthesis produced mainly::Hydrogen and about 25% helium by mass (In the first few minutes.)
+Dark energy causes the expansion to::Accelerate (Discovered with type Ia supernovae.)
+Inflation was proposed to explain::Why the Universe is so flat and uniform (Horizon and flatness problems.)
+Wavelengths stretch with expansion so that::$1 + z = a_0/a$ (Scale factor ratio.)
+The CMB's temperature fluctuations are about::1 part in $10^5$ (Seeds of structure.)
 
 ## Cause and effect
 #flashcards/oc/ch24/cause
@@ -280,6 +304,10 @@ What does this lead to: Our motion through space?::The CMB dipole
 What does this lead to: Neutron freeze-out and decay?::25% primordial helium
 What does this lead to: Exponential inflation?::A flat, uniform observable Universe
 What does this lead to: First stars and galaxies?::Reionisation of intergalactic hydrogen
+What does this lead to: Recombination of hydrogen?::Release of the CMB
+What does this lead to: Neutron–proton freeze-out?::25% helium by mass
+What does this lead to: Dark energy?::Accelerating expansion
+What does this lead to: Inflation?::Flat and uniform Universe
 
 ## Common mistakes
 #flashcards/oc/ch24/mistakes
@@ -291,6 +319,9 @@ What is wrong with: "Recombination occurred at $kT = 13.6$ eV."::At about 3000 K
 What is wrong with: "The CMB is radiation from the first stars."::It is from the hot plasma at $z \approx 1100$.
 What is wrong with: "Big Bang nucleosynthesis made all the elements."::Only light elements; heavier ones come from stars.
 What is wrong with: "Inflation is the Big Bang itself."::It is a brief early phase of exponential expansion.
+What is wrong with: "The Big Bang was an explosion into empty space."::It was the expansion of space itself, everywhere.
+What is wrong with: "The CMB comes from the first stars."::It comes from recombination at z ≈ 1100.
+What is wrong with: "Dark energy slows the expansion."::It accelerates it.
 
 ## Sequences
 #flashcards/oc/ch24/order

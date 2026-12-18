@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 11 · Flashcards
 
 > [!lede]
-> 202 flashcards for chapter 11. Rate each card and it comes back when it is due.
+> 233 flashcards for chapter 11. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -183,6 +183,12 @@ Explain how the mass function can reveal a black hole.::If only one star's spect
 Explain why massive stars have much shorter lives than low-mass stars.::A star's fuel supply is proportional to its mass, but its luminosity rises steeply, as about $M^{3.5}$. The lifetime is fuel over burning rate, $t \propto M/L \propto M^{-2.5}$, so a 10 $M_\odot$ star lives about 300 times shorter than the Sun.
 Explain why stars cannot be less massive than about 0.08 $M_\odot$.::Below this mass, the core never gets hot and dense enough for sustained hydrogen fusion before electron degeneracy pressure halts the contraction. Such objects become brown dwarfs.
 Explain why HR diagrams can use colour instead of temperature.::Stars radiate approximately as blackbodies, and the peak of the spectrum shifts with temperature (Wien's law). The ratio of blue to visual flux, expressed as $B - V$, therefore rises smoothly with temperature and is easy to measure with two filters.
+Explain how the H–R diagram shows stellar radii.::Since $L = 4\pi R^2\sigma T^4$, stars of the same radius lie along lines of slope 4 in log $L$ against log $T$. Stars above the main sequence at the same temperature are more luminous, so they must be larger (giants); those below are smaller (white dwarfs).
+Explain why most stars lie on the main sequence.::The main sequence is the stage when stars fuse hydrogen in their cores, which is by far the longest stage of a star's life. A snapshot of many stars therefore catches most of them in this stage.
+Explain why the brightest stars in the sky are not the nearest ones.::Nearby space is dominated by faint red dwarfs. Luminous stars are rare but so bright that they can be seen from hundreds of parsecs, so a list of the brightest-looking stars is dominated by these rare, distant giants and hot stars.
+Explain how binary stars give stellar masses.::Two stars orbit their common centre of mass. Kepler's third law with the period and separation gives the total mass, and the ratio of their orbital speeds or distances from the centre of mass gives the mass ratio, so both masses follow.
+Explain why the luminosity class of a star can be read from its spectral lines.::Giants have much larger radii and lower surface gravity than dwarfs of the same temperature, so their atmospheres are less dense. Lower pressure gives narrower lines, so line widths reveal whether a star is a dwarf, giant or supergiant.
+Explain why stellar mass controls a main-sequence star's properties.::A more massive star needs higher central pressure and temperature to support itself, so fusion runs much faster. This gives higher luminosity, larger radius and hotter surface, so mass sets where a star sits on the main sequence.
 
 ## True or false
 #flashcards/oc/ch11/truefalse
@@ -206,6 +212,16 @@ True or false: $L \propto M^{3.5}$ applies to main-sequence stars.::True. Approx
 True or false: Massive stars live longer because they have more fuel.::False. They burn it far faster.
 True or false: The Sun will spend about 10 Gyr on the main sequence.::True. Roughly.
 True or false: Objects below 0.08 $M_\odot$ fuse hydrogen steadily.::False. They are brown dwarfs.
+True or false: The H–R diagram plots luminosity against temperature.::True. Temperature increases to the left.
+True or false: Red giants have small radii.::False. They are tens to hundreds of solar radii.
+True or false: Main-sequence stars are fusing hydrogen in their cores.::True. The defining property.
+True or false: Stellar masses are mostly measured from binaries.::True. The only direct method.
+True or false: Supergiants are luminosity class I.::True. Class V are dwarfs.
+True or false: Most stars are more massive than the Sun.::False. Most are red dwarfs.
+True or false: Doubling temperature at fixed radius doubles luminosity.::False. It multiplies it by 16.
+True or false: Visual binaries can be seen as two stars in a telescope.::True. They are resolved.
+True or false: The Sun is a main-sequence star.::True. Type G2 V.
+True or false: White dwarfs are about the size of Earth.::True. About 0.01 $R_\odot$.
 
 ## Quick questions
 #flashcards/oc/ch11/mcq
@@ -229,6 +245,14 @@ A main-sequence star of 2 $M_\odot$ has luminosity about::11 $L_\odot$ ($2^{3.5}
 The main-sequence lifetime of a 4 $M_\odot$ star is about::0.3 Gyr ($10\times4^{-2.5}$.)
 The lowest mass for hydrogen fusion is about::0.08 $M_\odot$ (About 80 Jupiter masses.)
 Algol dims periodically because it is::An eclipsing binary (Stars pass in front of each other.)
+A star twice the Sun's radius with the same temperature has luminosity::$4\,L_\odot$ ($L \propto R^2T^4$.)
+On the H–R diagram, white dwarfs lie::Bottom left: hot but faint (Small radius.)
+Most stars near the Sun are::Red dwarfs (Faint, low-mass M stars.)
+Main-sequence luminosity scales with mass roughly as::$M^{3.5}$ (Massive stars are far more luminous.)
+A spectroscopic binary is detected by::Periodic Doppler shifts of its lines (Lines shift back and forth.)
+An eclipsing binary can give the stars'::Radii, when combined with velocities (From eclipse timings.)
+Luminosity class V means::A main-sequence dwarf (Class I is supergiant.)
+The brightest stars in our sky are mostly::Intrinsically luminous stars, not the nearest ones (Luminous stars are seen from far away.)
 
 ## Cause and effect
 #flashcards/oc/ch11/cause
@@ -242,6 +266,10 @@ What does this lead to: A heavier star in a binary?::A smaller, slower orbit
 What does this lead to: An edge-on orbit?::Eclipses and true masses
 What does this lead to: An unseen companion with a large mass function?::Evidence for a black hole
 What does this lead to: A higher stellar mass?::Much higher luminosity and shorter life
+What does this lead to: Larger radius at the same temperature?::Higher luminosity
+What does this lead to: Low surface gravity of giants?::Narrow spectral lines
+What does this lead to: Long hydrogen-burning stage?::Most stars on the main sequence
+What does this lead to: Higher stellar mass?::Much higher luminosity
 
 ## Common mistakes
 #flashcards/oc/ch11/mistakes
@@ -253,6 +281,9 @@ What is wrong with: "Spectroscopic binaries always give exact masses."::They giv
 What is wrong with: "The mass function is the companion's mass."::It is a lower limit.
 What is wrong with: "The brightest stars are typical stars."::They are rare luminous ones; red dwarfs are typical.
 What is wrong with: "Massive stars live longer."::They burn fuel much faster and die young.
+What is wrong with: "Brighter-looking stars are always closer."::Many are distant but very luminous.
+What is wrong with: "Red giants are cool, so they are faint."::Their huge size makes them very luminous.
+What is wrong with: "All stars on the main sequence are the same mass."::Mass changes along it.
 
 ## Sequences
 #flashcards/oc/ch11/order

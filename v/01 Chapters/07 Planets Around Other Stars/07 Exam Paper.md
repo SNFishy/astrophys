@@ -41,7 +41,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Planets Around Other
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/07 Planets Around Other Stars/07 Exam Paper.md", "code": "CH07", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 13], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/07 Planets Around Other Stars/07 Exam Paper.md", "code": "CH07", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 12], [14, 12]]})
 ```
 
 ```dataviewjs
@@ -53,23 +53,23 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/07 Planets Around Other S
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The probability that an Earth-like orbit around a Sun-like star shows transits is about
+<span class="xq">1</span> What extra information does a transit give to Doppler measurements?
 
-> [!mcq|c4]
-> - **A** 5%
-> - **B** 0.005%
-> - **C** 50%
-> - **D** 0.5%
+> [!mcq|c2]
+> - **A** The planet's age
+> - **B** The planet's moons
+> - **C** The star's distance
+> - **D** $\sin I \approx 1$ so the true mass, plus the radius
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Hot Jupiters orbit around roughly what fraction of Sun-like stars?
+<span class="xq">2</span> A planet with twice the radius of another transits the same star. Its transit depth is
 
 > [!mcq|c4]
-> - **A** 90%
-> - **B** 30%
-> - **C** 0.5%
-> - **D** 50%
+> - **A** The same
+> - **B** 2 times larger
+> - **C** 4 times larger
+> - **D** 8 times larger
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Why do the closest exoplanets have circular orbits?
+<span class="xq">4</span> The radial velocity amplitude of a star scales with orbital period as
 
-> [!mcq|c2]
-> - **A** Tidal friction circularises them
-> - **B** The star's magnetic field
-> - **C** Radiation pressure
-> - **D** They formed in a disc
+> [!mcq|c4]
+> - **A** $P^{-1/3}$
+> - **B** $P^{-2}$
+> - **C** $P^{2/3}$
+> - **D** $P$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> If a star's luminosity is 4 times the Sun's, its habitable zone is at about
+<span class="xq">5</span> Hot Jupiters orbit around roughly what fraction of Sun-like stars?
 
 > [!mcq|c4]
-> - **A** 4 AU
-> - **B** 0.5 AU
-> - **C** 2 AU
-> - **D** 16 AU
+> - **A** 30%
+> - **B** 90%
+> - **C** 0.5%
+> - **D** 50%
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A skewed, non-sinusoidal radial velocity curve indicates
+<span class="xq">7</span> Hot Jupiters are
 
-> [!mcq|c4]
-> - **A** A face-on orbit
-> - **B** An eccentric orbit
-> - **C** A circular orbit
-> - **D** No planet
+> [!mcq|c2]
+> - **A** Small rocky planets
+> - **B** Giant planets orbiting very close to their stars
+> - **C** Jupiter-sized planets far from their stars
+> - **D** Brown dwarfs
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The radial velocity amplitude of a star scales with orbital period as
+<span class="xq">8</span> A transit depth of 1% means the planet's radius is about
 
 > [!mcq|c4]
-> - **A** $P$
-> - **B** $P^{-1/3}$
-> - **C** $P^{2/3}$
-> - **D** $P^{-2}$
+> - **A** 1/100 of the star's radius
+> - **B** 1/10 of the star's radius
+> - **C** Equal to the star's radius
+> - **D** 1/1000 of the star's radius
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> What velocity amplitude does Earth induce on the Sun?
+<span class="xq">10</span> Jupiter makes the Sun wobble at about
 
 > [!mcq|c4]
-> - **A** 9 cm s⁻¹
-> - **B** 90 m s⁻¹
-> - **C** 9 m s⁻¹
-> - **D** 9 km s⁻¹
+> - **A** 13 m s⁻¹
+> - **B** 0.09 m s⁻¹
+> - **C** 13 km s⁻¹
+> - **D** 1 m s⁻¹
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *radial velocity method*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *exoplanet*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -167,9 +167,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the known exoplanet sample is biased towards hot Jupiters. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why the transit method favours planets with short orbits. <span class="xm">[4]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(d)</span> Explain why close-in exoplanets have nearly circular orbits. <span class="xm">[2]</span>
@@ -184,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *super-earth*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *radial velocity*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -194,7 +194,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> A star of mass $1.0\,M_\odot$ shows a radial velocity amplitude of 56 m s⁻¹ with period 4.23 days. Find $m_p\sin I$. ($M_\odot = 1.99\times10^{30}$ kg, $G = 6.67\times10^{-11}$.) <span class="xm">[4]</span>
+<span class="xp">(c)</span> Describe three ways in which known exoplanet systems differ from the Solar System, and give one explanation. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -211,7 +211,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *radial velocity*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *tidal circularisation*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -221,9 +221,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the Doppler signal of an Earth twin is so hard to detect. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why hot Jupiters surprised astronomers. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(d)</span> What fractional dip in brightness does a Neptune-sized planet (radius 24,622 km) cause when it transits a star of 0.2 $R_\odot$? <span class="xm">[2]</span>
@@ -236,14 +236,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why combining transits with radial velocities is so powerful. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">14</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *tidal circularisation*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *TESS*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -253,22 +248,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why transit surveys must watch many stars at once. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why direct imaging of exoplanets is so difficult. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why the Doppler method gives only a lower limit on the planet's mass. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Explain why combining transits with radial velocities is so powerful. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the Solar System's circular, coplanar orbits point to formation in a disc. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(f)</span> Explain why hot Jupiters challenged core accretion theory. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the radial velocity method gives only a minimum mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

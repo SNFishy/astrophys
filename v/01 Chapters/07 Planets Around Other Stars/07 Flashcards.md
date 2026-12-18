@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 7 · Flashcards
 
 > [!lede]
-> 204 flashcards for chapter 7. Rate each card and it comes back when it is due.
+> 235 flashcards for chapter 7. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -185,6 +185,12 @@ Explain why close-in exoplanets have nearly circular orbits.::On an eccentric or
 Explain why the Solar System's circular, coplanar orbits point to formation in a disc.::Planets that formed from a flat, rotating disc of gas and dust would inherit its common plane and its nearly circular motion, so their orbits would be aligned and round.
 Explain why habitable-zone planets around red dwarfs are easier to find than those around Sun-like stars.::A dim star's habitable zone is very close in, so planets there have short periods, larger transit probability $R_\star/a$, and bigger Doppler signals because $K \propto P^{-1/3}m_\star^{-2/3}$. They also give deeper transits since the star is small.
 Explain how microlensing can reveal a planet.::A foreground star's gravity bends light from a background star that passes behind it, magnifying it over weeks. If the lens star has a planet near the line of sight, the planet's own gravity adds a short extra brightening whose size and timing give the planet's mass and separation.
+Explain why exoplanets are hard to observe directly.::A planet is extremely faint compared with its star, about $10^{-9}$ as bright for Earth in visible light, and lies very close to it on the sky. The star's glare and the telescope's limited resolution swamp the planet's light.
+Explain how the transit method finds planets.::If a planet's orbit is edge-on to us it passes in front of its star once per orbit, blocking a fraction $(R_p/R_*)^2$ of the light. Regular dips of equal depth reveal the planet, its period and its radius.
+Explain why the transit method favours planets with short orbits.::The chance of an orbit being aligned for a transit is about $R_*/a$, which is larger for close planets. Short-period planets also transit many times during a survey, so they are easier to confirm.
+Explain why hot Jupiters surprised astronomers.::Theory based on the Solar System said giant planets form beyond the snow line, so nobody expected Jupiter-sized planets orbiting in a few days. Their existence shows planets can migrate inwards through interactions with the disc or other planets.
+Explain why the radial velocity method gives only a minimum mass.::Only the component of the star's motion along our line of sight shows up as a Doppler shift. If the orbit is tilted by inclination $i$, the measured amplitude is reduced by $\sin i$, so we find $M_p\sin i$, a lower limit.
+Explain why the habitable zone is further out around more luminous stars.::A planet's equilibrium temperature depends on the flux it receives, $L/4\pi d^2$. To get the same flux, and so temperatures allowing liquid water, the distance must scale as $\sqrt{L}$.
 
 ## True or false
 #flashcards/oc/ch07/truefalse
@@ -208,6 +214,16 @@ True or false: Microlensing events can be repeated at will.::False. Each alignme
 True or false: TESS targets bright, nearby stars.::True. Easier follow-up.
 True or false: The habitable zone is closer to dimmer stars.::True. $a \propto \sqrt L$.
 True or false: A secondary eclipse occurs when the planet passes behind the star.::True. Reveals the planet's glow.
+True or false: The first exoplanet around a Sun-like star was found in 1995.::True. 51 Pegasi b.
+True or false: Most known exoplanets were found by direct imaging.::False. Most come from transits and radial velocities.
+True or false: A transit can only be seen if the orbit is nearly edge-on.::True. Otherwise the planet misses the star.
+True or false: Bigger planets make deeper transits.::True. Depth ∝ $R_p^2$.
+True or false: Earth would produce a radial velocity signal of about 10 m s⁻¹.::False. Only about 0.09 m s⁻¹.
+True or false: Microlensing events repeat regularly.::False. They are one-off alignments.
+True or false: Super-Earths and mini-Neptunes are common in our Galaxy.::True. Though absent from the Solar System.
+True or false: Being in the habitable zone guarantees life.::False. It only allows liquid water.
+True or false: The star and planet orbit their common centre of mass.::True. That causes the wobble.
+True or false: Kepler's third law gives a transiting planet's orbital distance from its period.::True. If the star's mass is known.
 
 ## Quick questions
 #flashcards/oc/ch07/mcq
@@ -231,6 +247,14 @@ The astrometric wobble angle of a star caused by a planet is::$(m_p/m_\star)(a/d
 Core accretion theory predicted giant planets would::Orbit beyond the snow line (Ices help build cores far out.)
 If a star's luminosity is 4 times the Sun's, its habitable zone is at about::2 AU ($a \propto \sqrt L$.)
 What does transmission spectroscopy detect?::Molecules in a planet's atmosphere (Depth varies with wavelength.)
+The radial velocity method measures::The star's wobble along the line of sight (Doppler shift of the star's lines.)
+A transit depth of 1% means the planet's radius is about::1/10 of the star's radius (Depth $= (R_p/R_*)^2$.)
+Jupiter makes the Sun wobble at about::13 m s⁻¹ (Earth gives only 0.09 m s⁻¹.)
+Hot Jupiters are::Giant planets orbiting very close to their stars (Periods of a few days.)
+The radial velocity method alone gives::$M_p \sin i$ (The inclination is unknown.)
+Microlensing detects planets by::Their gravity briefly brightening a background star (A short extra brightening.)
+The habitable zone is defined as the region where::Liquid water could exist on a planet's surface (Depends on stellar luminosity.)
+Combining transit and radial velocity data gives a planet's::Mean density (Radius plus mass.)
 
 ## Cause and effect
 #flashcards/oc/ch07/cause
@@ -244,6 +268,10 @@ What does this lead to: Interactions with the gas disc?::Inward migration of a g
 What does this lead to: Easier detection of big, close planets?::Hot Jupiters over-represented in catalogues
 What does this lead to: A foreground star with a planet aligning with a background star?::A microlensing spike
 What does this lead to: A dimmer host star?::A closer habitable zone
+What does this lead to: Edge-on orbit?::Transits can be seen
+What does this lead to: Planet's gravity on its star?::Doppler wobble
+What does this lead to: Migration through the disc?::Hot Jupiters
+What does this lead to: More luminous star?::Habitable zone further out
 
 ## Common mistakes
 #flashcards/oc/ch07/mistakes
@@ -255,6 +283,9 @@ What is wrong with: "Few planets beyond 1 AU means such planets are rare."::It m
 What is wrong with: "A longer period gives a bigger wobble."::$K \propto P^{-1/3}$, so it gets smaller.
 What is wrong with: "Most stars are lined up to show transits."::The probability is only about $R_\star/a$.
 What is wrong with: "Tides make orbits more eccentric."::Tides circularise close-in orbits.
+What is wrong with: "Radial velocity gives a planet's exact mass."::It gives $M\sin i$, a minimum.
+What is wrong with: "Every planet transits its star as seen from Earth."::Only nearly edge-on orbits do.
+What is wrong with: "Our Solar System is typical of planetary systems."::Many systems have hot Jupiters or super-Earths, unlike ours.
 
 ## Sequences
 #flashcards/oc/ch07/order

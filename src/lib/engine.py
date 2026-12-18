@@ -85,7 +85,7 @@ def build(dst, counts):
     # alltime Questions tab: drop the chemistry banks, add every trainer from the registry
     P.rep("alltime/view.js", r"    // Mechanism why\n.*?    // Exam papers \(A-level\)", "    // Exam papers (A-level)", regex=True)
     P.rep("alltime/view.js", '["papers.json", "📝", "Exam papers (A-level)", "Exam Prep", "100-mark papers, Redo 1–5"], ["unipapers.json", "🎓", "University papers", "University Papers", "university-style papers + model answers"]',
-          '["papers.json", "📝", "Past papers", "Past Papers", "40 papers with mark schemes"]')
+          '["papers.json", "📝", "Past papers", "Past Papers", "82 papers with mark schemes"]')
     P.rep("alltime/view.js", r"    // Mechanism drills\n.*?(    const tq = )", r"""    // every trainer (activity + per-question results)
     for (const tr of (V["trainers.json"] || [])) {
       if (["qbank", "chq", "mini", "paper", "mock"].includes(tr.k)) continue;
@@ -189,4 +189,14 @@ const GM_QUESTS = [
         f.write("\n.mp-grid { margin-top: 14px; } .mp-gb { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 10px; }\n"
                 ".mp-gb button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; border-radius: 10px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); cursor: pointer; }\n"
                 ".mp-gb button b { font-size: 1.05em; } .mp-gb button small { font-size: .72em; color: var(--text-muted); } .mp-gb button.is-sat { border-color: var(--interactive-accent); background: color-mix(in srgb, var(--interactive-accent) 14%, transparent); }\n")
+    # ---------- subtopics: Question Bank and Glossary Quiz can practise one section (12.3) as well as whole chapters
+    P.rep("qbank/view.js", '  const sC = sel("ch", [["all", "All chapters"], ...chs.map(c => [String(c), `Ch ${c} · ${(Q.find(q => q.chapter === c) || {}).title || ""}`])], fC);',
+          '  const SECS = await rj("_Data/sections.json", {});\n  const sC = sel("ch", [["all", "All chapters"], ...chs.flatMap(c => [[String(c), `Ch ${c} · ${(Q.find(q => q.chapter === c) || {}).title || ""}`], ...(SECS[c] || []).filter(([s]) => Q.some(q => q.sec === s)).map(([s, t]) => ["s" + s, `\u2003${s} ${t}`])])], fC);')
+    P.rep("qbank/view.js", '(fC === "all" || String(q.chapter) === fC)', '(fC === "all" || String(q.chapter) === fC || (fC[0] === "s" && q.sec === fC.slice(1)))')
+    P.rep("glossary/view.js", '  const card = root.createDiv({ cls: "ot-panel gl-card" });',
+          '  const SECS = await rj("_Data/sections.json", {}); let gS = st.s || "";\n  const sSub = bar.createEl("select", { cls: "dropdown" }); sSub.setAttribute("aria-label", "Subtopic"); sSub.createEl("option", { text: "Any subtopic", value: "" });\n  for (const c of chs) { const og = sSub.createEl("optgroup"); og.label = `Chapter ${c}`; for (const [s, t] of (SECS[c] || [])) if (G.some(g => g.sec === s)) og.createEl("option", { text: `${s} ${t}`, value: s }); }\n  sSub.value = gS; if (sSub.value !== gS) gS = "";\n  sSub.onchange = () => { gS = sSub.value; if (gS) { c1 = c2 = Number(gS.split(".")[0]); sA.value = sB.value = String(c1); } keep(); next(); };\n  const card = root.createDiv({ cls: "ot-panel gl-card" });')
+    P.rep("glossary/view.js", 'JSON.stringify({ m: mode, a: c1, b: c2 })', 'JSON.stringify({ m: mode, a: c1, b: c2, s: gS })')
+    P.rep("glossary/view.js", 'const pool = () => G.filter(g => g.chapter >= Math.min(c1, c2) && g.chapter <= Math.max(c1, c2));', 'const pool = () => G.filter(g => gS ? g.sec === gS : g.chapter >= Math.min(c1, c2) && g.chapter <= Math.max(c1, c2));')
+    P.rep("glossary/view.js", 'sA.onchange = () => { c1 = Number(sA.value); keep(); next(); }; sB.onchange = () => { c2 = Number(sB.value); keep(); next(); };',
+          'sA.onchange = () => { c1 = Number(sA.value); gS = ""; sSub.value = ""; keep(); next(); }; sB.onchange = () => { c2 = Number(sB.value); gS = ""; sSub.value = ""; keep(); next(); };')
     return P

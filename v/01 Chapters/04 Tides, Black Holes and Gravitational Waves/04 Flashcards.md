@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 4 · Flashcards
 
 > [!lede]
-> 204 flashcards for chapter 4. Rate each card and it comes back when it is due.
+> 235 flashcards for chapter 4. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -185,6 +185,12 @@ Explain why there is an innermost stable circular orbit around a black hole.::Ge
 Explain how LIGO detects gravitational waves.::A laser beam is split down two perpendicular 4 km arms, reflected and recombined so that the beams cancel. A passing gravitational wave stretches one arm and squeezes the other by about $10^{-21}$ of their length, changing the path difference so light leaks to the detector at the wave's frequency. Two distant sites must see the same signal.
 Explain why gravitational-wave strain falls as $1/d$ rather than $1/d^2$.::The energy flux of the waves falls as $1/d^2$, like light. But interferometers respond to the wave amplitude, the strain itself, and amplitude scales as the square root of flux, so the strain falls only as $1/d$. This lets detectors see very distant mergers.
 Explain why the neutron-star merger GW170817 was so important.::Unlike black-hole mergers it was also seen in light: a gamma-ray burst and a kilonova in a known galaxy. This proved that neutron-star mergers cause short gamma-ray bursts, showed that gravitational waves travel at the speed of light, and revealed r-process heavy elements like gold being made.
+Explain why tides are caused by differences in gravity rather than gravity itself.::The whole Earth falls towards the Moon with the acceleration at its centre. The near side is pulled slightly more and the far side slightly less, so relative to the centre the near side is pulled towards the Moon and the far side is left behind, producing two bulges.
+Explain why the Moon dominates Earth's tides despite the Sun's stronger pull.::Tidal acceleration scales as $M/r^3$, not $M/r^2$. The Sun is $2.7\times10^7$ times more massive but 390 times further away, and $390^3 \approx 6\times10^7$, so the Moon's tidal effect is about twice the Sun's.
+Explain why nothing can escape from inside the event horizon of a black hole.::At the Schwarzschild radius $R_S = 2GM/c^2$ the escape speed equals the speed of light. Inside it even light cannot get out, and since nothing travels faster than light, nothing can escape.
+Explain how stellar orbits prove there is a supermassive black hole at the Galactic centre.::Stars such as S2 orbit an invisible point in a few decades. Kepler's third law gives an enclosed mass of about $4\times10^6\,M_\odot$, and S2's closest approach shows it lies within about 120 AU, too dense for anything except a black hole.
+Explain why merging neutron stars produced both gravitational waves and light, unlike merging black holes.::Neutron stars are made of matter: when they collide, tidally ejected neutron-rich debris undergoes r-process nucleosynthesis and glows as a kilonova, and a jet produces gamma rays. Black holes have no matter outside the horizon to emit light.
+Explain why a black hole's tidal forces are gentler at the horizon of a very massive black hole.::Tidal acceleration at the horizon is about $GM\Delta r/R_S^3$, and $R_S \propto M$, so it scales as $1/M^2$. A supermassive black hole has a horizon so large that a person could cross it without being torn apart.
 
 ## True or false
 #flashcards/oc/ch04/truefalse
@@ -208,6 +214,16 @@ True or false: Mercury's orbit precesses partly because of general relativity.::
 True or false: Small asteroids are spherical because of gravity.::False. Small bodies keep irregular shapes.
 True or false: A gravitational wave stretches space equally in all directions.::False. It stretches one way and squeezes the perpendicular way.
 True or false: The Event Horizon Telescope is an optical telescope.::False. It is a global radio interferometer.
+True or false: The Moon's tidal effect on Earth is larger than the Sun's.::True. About twice as large.
+True or false: Spring tides happen when the Sun and Moon are lined up.::True. At new and full moon.
+True or false: Saturn's rings lie inside its Roche limit.::True. So they cannot form a moon.
+True or false: A black hole sucks in everything nearby like a vacuum cleaner.::False. Far away its gravity is the same as any equal mass.
+True or false: The event horizon radius is proportional to the black hole's mass.::True. $R_S = 2GM/c^2$.
+True or false: Gravitational waves travel at the speed of light.::True. Confirmed by GW170817.
+True or false: LIGO measures length changes smaller than a proton.::True. About $10^{-18}$ m.
+True or false: Small asteroids are always spherical.::False. Their strength resists gravity.
+True or false: Earth's tides slow its rotation.::True. Tidal friction lengthens the day.
+True or false: The Moon is moving away from Earth.::True. About 4 cm per year.
 
 ## Quick questions
 #flashcards/oc/ch04/mcq
@@ -231,6 +247,14 @@ What is the Schwarzschild radius of Earth's mass?::About 9 mm ($2GM/c^2$.)
 Why can the Event Horizon Telescope resolve a black hole shadow?::It links radio telescopes across Earth to make an Earth-sized aperture ($\theta \sim \lambda/D$.)
 Above roughly what size are rocky bodies spherical?::A few hundred kilometres (Gravity beats material strength.)
 What heavy elements were seen in the kilonova after GW170817?::r-process elements such as gold and platinum (Rapid neutron capture.)
+The tidal acceleration across a body of size $\Delta r$ at distance $r$ from mass $M$ scales as::$2GM\Delta r/r^3$ (Difference of $1/r^2$ across the body.)
+The Schwarzschild radius of a 10 solar-mass black hole is about::30 km ($R_S \approx 3$ km per solar mass.)
+The black hole at the centre of the Milky Way has a mass of about::$4\times10^6\,M_\odot$ (From the orbits of S stars.)
+Earth has two high tides a day mainly because::The Moon stretches Earth along the Earth–Moon line (Tidal bulges on near and far sides.)
+Inside the Roche limit, a moon held together by its own gravity is::Torn apart by tides (Rings form there.)
+Gravitational waves were first detected directly in::2015 (GW150914, merging black holes.)
+Gravitational waves stretch and squeeze space::Perpendicular to their direction of travel (They are transverse.)
+Bodies larger than a few hundred kilometres are round because::Gravity exceeds the material strength (Self-gravity crushes rock into an equilibrium shape.)
 
 ## Cause and effect
 #flashcards/oc/ch04/cause
@@ -244,6 +268,10 @@ What does this lead to: Escape speed exceeding $c$?::An event horizon forms
 What does this lead to: The relativistic $-1/r^3$ term?::An innermost stable circular orbit
 What does this lead to: Two compact objects spiralling together?::A gravitational-wave chirp
 What does this lead to: A neutron-star merger?::A kilonova and r-process elements
+What does this lead to: Gravity weaker on Earth's far side?::Second tidal bulge
+What does this lead to: Tidal friction?::Lengthening day and receding Moon
+What does this lead to: Crossing inside the Roche limit?::Moon broken into rings
+What does this lead to: Merging neutron stars?::Kilonova and heavy elements
 
 ## Common mistakes
 #flashcards/oc/ch04/mistakes
@@ -255,6 +283,9 @@ What is wrong with: "The Schwarzschild radius is the size of the singularity."::
 What is wrong with: "LIGO measures gravitational-wave energy flux."::It measures strain, which falls as $1/d$.
 What is wrong with: "Gravitational-wave frequency equals the orbital frequency."::It is twice the orbital frequency.
 What is wrong with: "Every moon inside the Roche limit is destroyed."::Only gravity-bound bodies; small strong moons survive.
+What is wrong with: "Black holes suck in everything around them."::Outside a few R_S they act like any equal mass.
+What is wrong with: "Only one tidal bulge forms, on the side facing the Moon."::There are two: near and far sides.
+What is wrong with: "Gravitational waves are sound waves in space."::They are ripples in spacetime that travel at c.
 
 ## Sequences
 #flashcards/oc/ch04/order

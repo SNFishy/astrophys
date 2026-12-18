@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 10 · Flashcards
 
 > [!lede]
-> 209 flashcards for chapter 10. Rate each card and it comes back when it is due.
+> 240 flashcards for chapter 10. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -190,6 +190,12 @@ Explain limb darkening.::Our line of sight to the edge of the disc enters the at
 Explain how spectral lines reveal the temperature of a gas from their widths.::Atoms move randomly with speeds of order $\sqrt{2kT/m}$. Each atom's line is Doppler-shifted by its velocity, so the observed line is broadened by $\Delta\lambda/\lambda \sim v_\text{th}/c$. Measuring the width gives the thermal speed and hence the temperature.
 Explain why giant stars have narrower spectral lines than dwarfs of the same temperature.::Giants have extended, low-density atmospheres. Fewer collisions mean less pressure broadening, so their lines are narrower. This allows the luminosity class to be read from the spectrum.
 Explain why forbidden lines are seen in nebulae but not in laboratory gas.::Some excited levels can decay only by very slow radiative transitions. In dense gas, collisions de-excite them first, so the line never appears. In a nebula, with densities billions of times lower, collisions are so rare that the slow transition has time to happen.
+Explain why Balmer lines are weak in both very hot and very cool stars.::Balmer absorption needs hydrogen atoms with electrons in the n = 2 level. In cool stars almost all hydrogen is in the ground state, while in very hot stars most hydrogen is ionised. The n = 2 population peaks near 10 000 K, in A stars.
+Explain why spectral type is mainly a temperature sequence rather than a composition sequence.::Most stars have similar compositions, dominated by hydrogen and helium. Temperature controls which atoms are ionised and excited (by the Boltzmann and Saha equations), so it determines which lines appear strongly.
+Explain how the Doppler shift of lines measures a star's radial velocity.::Motion along the line of sight shifts every line by $\Delta\lambda/\lambda = v/c$. Comparing observed wavelengths with laboratory values gives the speed: redshift means receding, blueshift means approaching.
+Explain why emission nebulae show strong forbidden lines.::Some transitions are so slow that in dense gas collisions de-excite the atoms first. In very thin nebular gas collisions are rare, so atoms can wait and emit these "forbidden" lines, such as [O III] at 500.7 nm.
+Explain why the Sun's disc looks darker near its edge.::We see down to optical depth about 1 along our line of sight. Near the limb we look obliquely, so $\tau = 1$ is reached higher up in cooler layers, which emit less, making the edge darker.
+Explain why quantum theory was needed to explain spectral lines.::Classical physics predicts electrons orbiting a nucleus should radiate continuously and spiral in. The observed sharp lines show electrons occupy only discrete energy levels and emit photons when they jump between them, which needs quantum theory.
 
 ## True or false
 #flashcards/oc/ch10/truefalse
@@ -213,6 +219,16 @@ True or false: The photosphere is a solid surface.::False. It is the τ ≈ 1 la
 True or false: Limb darkening is an optical illusion.::False. It is real.
 True or false: Forbidden lines are impossible transitions.::False. They are slow, seen at low density.
 True or false: Zeeman splitting reveals magnetic fields.::True. Used in sunspots.
+True or false: O stars are the coolest stars.::False. They are the hottest.
+True or false: Lines in a star's spectrum depend mainly on temperature.::True. Composition is similar for most stars.
+True or false: Hα is in the red part of the spectrum.::True. 656.3 nm.
+True or false: Wider lines can mean higher pressure in the atmosphere.::True. Pressure broadening.
+True or false: Ionised helium lines are seen in M stars.::False. Only in the hottest (O) stars.
+True or false: A redshifted spectrum means the source is approaching.::False. Receding.
+True or false: The photosphere is where most of the star's light escapes.::True. $\tau \approx 1$.
+True or false: Forbidden lines are impossible transitions.::False. They are very slow, not impossible.
+True or false: Spectral types have numerical subdivisions from 0 to 9.::True. e.g. G2.
+True or false: Brown dwarfs have spectral types L, T and Y.::True. Cooler than M.
 
 ## Quick questions
 #flashcards/oc/ch10/mcq
@@ -236,6 +252,14 @@ Limb darkening shows that a star's temperature::Increases with depth (Edge shows
 A forbidden line is seen only when::Density is very low (Collisions would otherwise de-excite.)
 Zeeman splitting is used to measure::Magnetic fields (Line components separate.)
 A gas with optical depth 0.01 is::Optically thin ($\tau \ll 1$.)
+The spectral sequence O B A F G K M is ordered by::Decreasing surface temperature (O hottest, M coolest.)
+Hydrogen Balmer lines are strongest in stars of type::A (About 10 000 K.)
+The Balmer series involves transitions to or from level::n = 2 (Hα is 3 → 2.)
+Molecular bands such as TiO appear in::M stars (Cool enough for molecules.)
+A spectral line broadened because the atoms move randomly is showing::Thermal Doppler broadening (Width ∝ $\sqrt{T/m}$.)
+The Sun is spectral type::G2 (About 5800 K.)
+The Saha equation describes::The balance between ionisation and recombination (Ionisation fraction against T.)
+The photosphere is the layer where::Optical depth to the outside is about 1 (Where light escapes.)
 
 ## Cause and effect
 #flashcards/oc/ch10/cause
@@ -249,6 +273,10 @@ What does this lead to: Low atmospheric density in giants?::Narrow lines
 What does this lead to: A magnetic field?::Zeeman splitting
 What does this lead to: Extremely low density in nebulae?::Forbidden lines
 What does this lead to: Seeing higher, cooler layers at the limb?::Limb darkening
+What does this lead to: Electrons in level n = 2?::Balmer absorption lines
+What does this lead to: Very high temperature?::Hydrogen ionised and lines weak
+What does this lead to: Low gas density in nebulae?::Forbidden lines
+What does this lead to: Looking obliquely at the limb?::Limb darkening
 
 ## Common mistakes
 #flashcards/oc/ch10/mistakes
@@ -260,6 +288,9 @@ What is wrong with: "The photosphere is the Sun's solid surface."::It is the τ 
 What is wrong with: "Energy levels get further apart for higher $n$."::They crowd together near zero.
 What is wrong with: "Forbidden lines break physical laws."::They are slow transitions seen at low density.
 What is wrong with: "Limb darkening is caused by the Sun being further away at the edge."::It comes from seeing higher, cooler layers.
+What is wrong with: "The spectral sequence is a sequence of compositions."::It is mainly a temperature sequence.
+What is wrong with: "Hotter stars always have stronger hydrogen lines."::The strongest are in A stars; O stars ionise hydrogen.
+What is wrong with: "A star's lines come from its core."::They form in the photosphere.
 
 ## Sequences
 #flashcards/oc/ch10/order

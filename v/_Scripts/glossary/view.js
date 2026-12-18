@@ -28,9 +28,14 @@ if (typeof dv !== "undefined") {
   const chs = [...new Set(G.map(g => g.chapter))].sort((a, b) => a - b);
   const mk = v => { const s = bar.createEl("select", { cls: "dropdown" }); for (const c of chs) s.createEl("option", { text: String(c), value: String(c) }); s.value = String(v); return s; };
   const sA = mk(c1); bar.createSpan({ text: "to" }); const sB = mk(c2);
+  const SECS = await rj("_Data/sections.json", {}); let gS = st.s || "";
+  const sSub = bar.createEl("select", { cls: "dropdown" }); sSub.setAttribute("aria-label", "Subtopic"); sSub.createEl("option", { text: "Any subtopic", value: "" });
+  for (const c of chs) { const og = sSub.createEl("optgroup"); og.label = `Chapter ${c}`; for (const [s, t] of (SECS[c] || [])) if (G.some(g => g.sec === s)) og.createEl("option", { text: `${s} ${t}`, value: s }); }
+  sSub.value = gS; if (sSub.value !== gS) gS = "";
+  sSub.onchange = () => { gS = sSub.value; if (gS) { c1 = c2 = Number(gS.split(".")[0]); sA.value = sB.value = String(c1); } keep(); next(); };
   const card = root.createDiv({ cls: "ot-panel gl-card" });
-  const keep = () => localStorage.setItem("oc-gl", JSON.stringify({ m: mode, a: c1, b: c2 }));
-  const pool = () => G.filter(g => g.chapter >= Math.min(c1, c2) && g.chapter <= Math.max(c1, c2));
+  const keep = () => localStorage.setItem("oc-gl", JSON.stringify({ m: mode, a: c1, b: c2, s: gS }));
+  const pool = () => G.filter(g => gS ? g.sec === gS : g.chapter >= Math.min(c1, c2) && g.chapter <= Math.max(c1, c2));
   const drawStats = () => { const P = pool(), seen = P.filter(g => res[g.id]); for (const k in mB) mB[k].toggleClass("is-on", k === mode);
     stats.innerHTML = `<div class="ot-stat"><b>${seen.length}<small>/${P.length}</small></b><span>terms tried</span></div><div class="ot-stat"><b>${seen.filter(g => res[g.id].last_s === 1).length}</b><span>known (latest go)</span></div><div class="ot-stat"><b>${round.n ? Math.round(100 * round.s / round.n) + "%" : "–"}</b><span>this session (${round.n})</span></div>`; };
   const draw = () => {
@@ -67,6 +72,6 @@ if (typeof dv !== "undefined") {
     opts = [cur, ...pick3].map(o => [Math.random(), o]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
     score = null; given = ""; drawStats(); draw();
   };
-  sA.onchange = () => { c1 = Number(sA.value); keep(); next(); }; sB.onchange = () => { c2 = Number(sB.value); keep(); next(); };
+  sA.onchange = () => { c1 = Number(sA.value); gS = ""; sSub.value = ""; keep(); next(); }; sB.onchange = () => { c2 = Number(sB.value); gS = ""; sSub.value = ""; keep(); next(); };
   next();
 }

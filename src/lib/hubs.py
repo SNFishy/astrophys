@@ -89,7 +89,8 @@ def pages(S):
         "## Your space\n" + cards([["Study Ambience", "🌙", "Calm full-screen focus mode"], ["Look and Feel", "🎨", "Accent colour, text size, width"]])],
         css=("oc-hub", "oc-explore"))
     out["Progress.md"] = hub_page("Progress", "Your level, quests, badges and the numbers behind them.", [
-        dv("syncnote"), dv("decks", raw="{silent: true}"), dv("game", raw='{panel: "overview"}'),
+        dv("syncnote"), dv("decks", raw="{silent: true}"), dv("game", raw="{silent: true}"), dv("zenprog", S["zenprog"]),
+        "## Level and quests\n" + dv("game", raw='{panel: "overview"}'),
         "## Revision tools\n" + dv("revstats"), dv("xmark", raw="{summary: true}"),
         cards([["All-Time Stats", "📈", "Everything, all time"], ["Quests and Records", "🗺️", "Quests and bests"], ["Badges", "🏅", "Bronze to diamond"], ["Weak Spots", "🔥", "Where marks are lost"],
                ["Progress Report", "📊", "This week vs last"], ["Focus Timer", "⏱️", "Timed sessions"]])])

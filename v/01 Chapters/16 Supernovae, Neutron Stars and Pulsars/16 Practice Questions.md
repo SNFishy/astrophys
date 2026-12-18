@@ -19,17 +19,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 16 · Practice Questions
 
 > [!lede]
-> 51 questions for chapter 16
+> 69 questions for chapter 16
 
 > [!about]- How this page works
-> 37 written questions (short answers, explain-why, true or false) and 14 calculations with full worked answers. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 55 written questions (short answers, explain-why, true or false) and 14 calculations with full worked answers. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 16})
 ```
 
-> [!list]- Show all 51 questions as one long list (for searching or printing)
+> [!list]- Show all 69 questions as one long list (for searching or printing)
 > ### Question 16-1
 > Estimate the energy released when a $1.4\,M_\odot$ core collapses to a neutron star of radius 10 km, and compare it with the energy seen in light from SN 1987A ($10^{44}$ J). [3]
 >
@@ -79,230 +79,360 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 >
 >
 > ### Question 16-6
+> A star of radius $7\times10^8$ m and rotation period 25 days collapses to a radius of 10 km. Estimate the new period, conserving angular momentum. [3]
+>
+> > [!mine]- Mark scheme
+> > - $P \propto R^2$ for fixed mass and shape ✓
+> > - $P_2 = 25\text{ d}\times(10^4/7\times10^8)^2$ ✓
+> > - $= 4.4\times10^{-4}$ s (about 0.4 ms) ✓
+>
+>
+> ### Question 16-7
+> Explain why most of a core-collapse supernova's energy is carried by neutrinos. [3]
+>
+> > [!mine]- Mark scheme
+> > - collapse releases ~$GM^2/R \approx 3\times10^{46}$ J ✓
+> > - the hot dense core makes vast numbers of neutrinos ✓
+> > - they escape easily while photons are trapped; only ~1% goes into the explosion ✓
+>
+>
+> ### Question 16-8
 > Explain why a massive star's iron core must collapse. [4]
 >
 > > [!mine]- Model answer
 > > Iron has the highest binding energy per nucleon, so fusing it absorbs energy and cannot replace the energy radiated away. The core is also above the Chandrasekhar limit, so electron degeneracy cannot support it. With no pressure support it falls inward in about half a second.
 >
 >
-> ### Question 16-7
+> ### Question 16-9
 > Explain why most of a core-collapse supernova's energy comes out as neutrinos. [4]
 >
 > > [!mine]- Model answer
 > > Collapse to a neutron star releases binding energy of order $10^{46}$ J. Neutronisation produces neutrinos, and the hot proto-neutron star is so dense that photons are trapped, but neutrinos can diffuse out in seconds. So about 99% of the energy escapes as neutrinos, with only about 1% in motion and light.
 >
 >
-> ### Question 16-8
+> ### Question 16-10
 > Explain how the neutron star radius can be estimated from the white dwarf result. [4]
 >
 > > [!mine]- Model answer
 > > For white dwarfs, electron degeneracy pressure gives $R \propto 1/m_e$. In a neutron star, neutrons supply the degeneracy pressure, so $m_e$ is replaced by $m_n$, about 1800 times larger. The radius shrinks from Earth-size to a few km; the strong force raises this to about 10 km.
 >
 >
-> ### Question 16-9
+> ### Question 16-11
 > Explain why there is a maximum mass for neutron stars. [4]
 >
 > > [!mine]- Model answer
 > > Like white dwarfs, neutron stars are supported by degeneracy and nuclear forces that cannot grow without limit as gravity increases. Above roughly 2–3 $M_\odot$ no known pressure can resist gravity, and general relativity makes gravity even stronger, so the star collapses to a black hole.
 >
 >
-> ### Question 16-10
+> ### Question 16-12
 > Explain why newborn pulsars spin rapidly. [3]
 >
 > > [!mine]- Model answer
 > > The collapsing core conserves angular momentum $I\omega \propto MR^2\omega$. Shrinking from thousands of km to 10 km increases $\omega$ by about $(R_i/R_f)^2 \sim 10^6$, so a rotation period of a day becomes a fraction of a second.
 >
 >
-> ### Question 16-11
+> ### Question 16-13
 > Explain why pulsars have very strong magnetic fields. [3]
 >
 > > [!mine]- Model answer
 > > Stellar plasma is an excellent conductor, so magnetic field lines are frozen in and the flux $BR^2$ is conserved during collapse. Shrinking the radius by about $10^5$ amplifies the field by about $10^{10}$, giving fields of around $10^8$ T.
 >
 >
-> ### Question 16-12
+> ### Question 16-14
 > Explain the lighthouse model of pulsars. [4]
 >
 > > [!mine]- Model answer
 > > Charged particles accelerated along the strong magnetic field near the magnetic poles emit narrow beams of radiation. The magnetic axis is tilted from the rotation axis, so as the star spins the beams sweep around the sky. We see a pulse each time a beam crosses Earth.
 >
 >
-> ### Question 16-13
+> ### Question 16-15
 > Explain how the Crab pulsar powers the Crab Nebula. [4]
 >
 > > [!mine]- Model answer
 > > The pulsar stores huge rotational energy and is slowing down. The rate of loss, $4\pi^2I\dot P/P^3 \approx 5\times10^{31}$ W, matches the nebula's luminosity. The energy is carried off by a wind of relativistic particles and magnetic fields that make the nebula shine by synchrotron radiation.
 >
 >
-> ### Question 16-14
+> ### Question 16-16
 > Explain how a pulsar's characteristic age is obtained and why it is only approximate. [4]
 >
 > > [!mine]- Model answer
 > > If magnetic dipole braking makes $\dot P \propto 1/P$, integrating from a much shorter birth period gives an age $P/2\dot P$. It assumes the birth period was much shorter than now and that the braking law and field stay constant, so it is only an estimate.
 >
 >
-> ### Question 16-15
+> ### Question 16-17
 > Explain why Type Ia supernovae make good standard candles. [4]
 >
 > > [!mine]- Model answer
 > > They come from white dwarfs that explode when they approach the Chandrasekhar mass, so each explosion burns a similar amount of fuel and makes a similar mass of radioactive nickel. Their peak luminosities are therefore similar (and calibrated by light-curve shape), so their apparent brightness gives distance.
 >
 >
-> ### Question 16-16
+> ### Question 16-18
 > Explain why dispersion of pulsar pulses gives the pulsar's distance. [4]
 >
 > > [!mine]- Model answer
 > > Radio waves travel more slowly through ionised gas at lower frequency, so low-frequency pulses arrive later by $\Delta t \propto \text{DM}/\nu^2$. Measuring the delay gives the electron column density, and with a model of the Galaxy's electron density this gives the distance.
 >
 >
-> ### Question 16-17
+> ### Question 16-19
 > Explain how supernovae enrich the Galaxy with heavy elements. [4]
 >
 > > [!mine]- Model answer
 > > Massive stars build up elements to iron in their cores and shells, and the supernova shock triggers further explosive nucleosynthesis. The explosion then hurls these elements into interstellar space, where they are incorporated into new stars and planets.
 >
 >
-> ### Question 16-18
+> ### Question 16-20
+> Explain why the core of a massive star collapses. [5]
+>
+> > [!mine]- Model answer
+> > Once the core is iron, fusion can no longer release energy. When its mass exceeds the Chandrasekhar limit, electron degeneracy can no longer support it, and electron captures and photodisintegration remove pressure, so it collapses in less than a second.
+>
+>
+> ### Question 16-21
+> Explain why pulsars have very strong magnetic fields. [4]
+>
+> > [!mine]- Model answer
+> > Magnetic flux through the star is roughly conserved as it collapses. Shrinking from about $10^6$ km to 10 km increases the field by the ratio of areas, about $10^{10}$, turning a stellar field into $10^8$ T or more.
+>
+>
+> ### Question 16-22
+> Explain why pulsar periods slowly increase. [4]
+>
+> > [!mine]- Model answer
+> > The rotating magnetised neutron star radiates electromagnetic energy and accelerates particles, drawing on its rotational energy. As it loses rotational energy it spins down, so the period lengthens gradually.
+>
+>
+> ### Question 16-23
+> Explain why type Ia supernovae are used as standard candles. [4]
+>
+> > [!mine]- Model answer
+> > They come from white dwarfs reaching about the same critical mass, so they release similar energy and reach similar peak luminosities. After a correction using how quickly the light curve fades, they become precise distance indicators out to billions of light-years.
+>
+>
+> ### Question 16-24
+> Explain how supernovae spread heavy elements. [4]
+>
+> > [!mine]- Model answer
+> > Massive stars build elements up to iron by fusion, and the explosion itself makes more through rapid neutron captures and explosive burning. The blast throws these elements into interstellar space, where they are mixed into new stars and planets.
+>
+>
+> ### Question 16-25
+> Explain why neutron stars are so dense. [4]
+>
+> > [!mine]- Model answer
+> > In collapse, electrons are forced into protons to make neutrons. Neutron degeneracy pressure only halts collapse when the neutrons are packed as closely as in a nucleus, so over a solar mass fits in about 10 km, giving densities about $10^{17}$ kg m⁻³.
+>
+>
+> ### Question 16-26
 > True or false? SN 1987A was detected in neutrinos. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** About 25 events.
 >
 >
-> ### Question 16-19
+> ### Question 16-27
 > True or false? Most of a core-collapse supernova's energy is visible light. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** About 99% is neutrinos.
 >
 >
-> ### Question 16-20
+> ### Question 16-28
 > True or false? Fusing iron supplies energy to a dying star. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** It absorbs energy.
 >
 >
-> ### Question 16-21
+> ### Question 16-29
 > True or false? An iron core collapses in about half a second. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** Free-fall time.
 >
 >
-> ### Question 16-22
+> ### Question 16-30
 > True or false? Neutron stars are mostly neutrons. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** After neutronisation.
 >
 >
-> ### Question 16-23
+> ### Question 16-31
 > True or false? Neutron stars are about the size of Earth. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** About 10 km.
 >
 >
-> ### Question 16-24
+> ### Question 16-32
 > True or false? A neutron star is about $10^9$ times denser than a white dwarf. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** 1000 times smaller radius.
 >
 >
-> ### Question 16-25
+> ### Question 16-33
 > True or false? Neutron stars can have any mass. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** Maximum roughly 2–3 $M_\odot$.
 >
 >
-> ### Question 16-26
+> ### Question 16-34
 > True or false? The supernova shock is launched by rebound from the neutron star. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** Helped by neutrinos.
 >
 >
-> ### Question 16-27
+> ### Question 16-35
 > True or false? Supernovae make and spread heavy elements. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** Explosive nucleosynthesis.
 >
 >
-> ### Question 16-28
+> ### Question 16-36
 > True or false? The Crab supernova was seen in 1054. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** Recorded by astronomers in China.
 >
 >
-> ### Question 16-29
+> ### Question 16-37
 > True or false? Pulsars were predicted and then found exactly as expected. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** Their pulsing was unexpected.
 >
 >
-> ### Question 16-30
+> ### Question 16-38
 > True or false? Pulsar pulses come from the star expanding and contracting. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** From rotating beams.
 >
 >
-> ### Question 16-31
+> ### Question 16-39
 > True or false? Conservation of angular momentum makes collapsing cores spin faster. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** $\omega \propto R^{-2}$.
 >
 >
-> ### Question 16-32
+> ### Question 16-40
 > True or false? Pulsar magnetic fields are weaker than the Sun's. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** About $10^8$ T.
 >
 >
-> ### Question 16-33
+> ### Question 16-41
 > True or false? Pulsars gradually slow down. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** Spin-down.
 >
 >
-> ### Question 16-34
+> ### Question 16-42
 > True or false? The Crab pulsar's spin-down power matches the nebula's luminosity. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** About $5\times10^{31}$ W.
 >
 >
-> ### Question 16-35
+> ### Question 16-43
 > True or false? Type Ia supernovae leave neutron stars. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** They leave no remnant.
 >
 >
-> ### Question 16-36
+> ### Question 16-44
 > True or false? Type Ia supernovae are used to measure cosmic distances. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **True.** Standard candles.
 >
 >
-> ### Question 16-37
+> ### Question 16-45
 > True or false? A nova destroys its white dwarf. Give a reason. [2]
 >
 > > [!mine]- Answer
 > > **False.** The white dwarf survives.
 >
 >
-> ### Question 16-38
+> ### Question 16-46
+> True or false? Neutron stars are supported by neutron degeneracy pressure. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Plus nuclear forces.
+>
+>
+> ### Question 16-47
+> True or false? Every massive star leaves a pulsar we can see. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Beams may miss Earth, or a black hole forms.
+>
+>
+> ### Question 16-48
+> True or false? Neutrinos from SN 1987A arrived before its light. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Light escaped later from the envelope.
+>
+>
+> ### Question 16-49
+> True or false? Pulsar periods range from milliseconds to seconds. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Millisecond pulsars are spun up by accretion.
+>
+>
+> ### Question 16-50
+> True or false? The Crab supernova was recorded in 1054. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** By Chinese astronomers.
+>
+>
+> ### Question 16-51
+> True or false? Type Ia supernovae contain lots of hydrogen. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** White dwarfs have none.
+>
+>
+> ### Question 16-52
+> True or false? Neutron star densities are similar to atomic nuclei. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** About $10^{17}$ kg m⁻³.
+>
+>
+> ### Question 16-53
+> True or false? A supernova can briefly outshine its whole galaxy. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** About $10^{9}$–$10^{10}\,L_\odot$.
+>
+>
+> ### Question 16-54
+> True or false? Pulsars pulse because they expand and contract. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Rotating beams sweep past us.
+>
+>
+> ### Question 16-55
+> True or false? Supernova remnants glow in X-rays. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Shock-heated gas.
+>
+>
+> ### Question 16-56
 > A stellar core of radius 10,000 km rotating once every 30 days collapses to a 10 km neutron star. Find the new spin period, conserving angular momentum. [2]
 >
 > > [!mine]- Worked answer
@@ -312,7 +442,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 2590 ms**
 >
 >
-> ### Question 16-39
+> ### Question 16-57
 > A star with a 1.00 × 10⁻³ T field and radius 1,000,000.0 km collapses to a 10 km neutron star, conserving magnetic flux. Find the new field. [2]
 >
 > > [!mine]- Worked answer
@@ -322,7 +452,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 1.00 × 10⁷ T**
 >
 >
-> ### Question 16-40
+> ### Question 16-58
 > Estimate the gravitational binding energy $GM^2/R$ released when a 1.4 $M_\odot$ neutron star of radius 11 km forms. [2]
 >
 > > [!mine]- Worked answer
@@ -332,7 +462,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 4.70 × 10⁴⁶ J**
 >
 >
-> ### Question 16-41
+> ### Question 16-59
 > Find the rotational kinetic energy of a 1.4 $M_\odot$, 10 km neutron star spinning with period 0.021 s ($I = \tfrac25MR^2$). [3]
 >
 > > [!mine]- Worked answer
@@ -342,7 +472,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 4.99 × 10⁴² J**
 >
 >
-> ### Question 16-42
+> ### Question 16-60
 > A pulsar has $P = 0.26$ s and $\dot P = 4.60\times10^{-13}$. Find its spin-down power, taking $I = 10^{38}$ kg m². [2]
 >
 > > [!mine]- Worked answer
@@ -352,7 +482,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 1.03 × 10²⁹ W**
 >
 >
-> ### Question 16-43
+> ### Question 16-61
 > Find the characteristic age of a pulsar with $P = 0.13$ s and $\dot P = 1.50\times10^{-14}$. [2]
 >
 > > [!mine]- Worked answer
@@ -362,7 +492,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 1.37 × 10⁵ yr**
 >
 >
-> ### Question 16-44
+> ### Question 16-62
 > Estimate the surface magnetic field of a pulsar with $P = 2.2$ s and $\dot P = 1.60\times10^{-13}$. [2]
 >
 > > [!mine]- Worked answer
@@ -372,7 +502,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 1.90 × 10⁹ T**
 >
 >
-> ### Question 16-45
+> ### Question 16-63
 > A pulsar has dispersion measure 11 pc cm⁻³. By how much is its pulse at 0.4 GHz delayed relative to 1.4 GHz? [2]
 >
 > > [!mine]- Worked answer
@@ -382,7 +512,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 0.262 s**
 >
 >
-> ### Question 16-46
+> ### Question 16-64
 > A stellar core of radius 5,000 km rotating once every 1 days collapses to a 10 km neutron star. Find the new spin period, conserving angular momentum. [2]
 >
 > > [!mine]- Worked answer
@@ -392,7 +522,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 346 ms**
 >
 >
-> ### Question 16-47
+> ### Question 16-65
 > A star with a 1.00 × 10⁻³ T field and radius 1,000,000.0 km collapses to a 10 km neutron star, conserving magnetic flux. Find the new field. [2]
 >
 > > [!mine]- Worked answer
@@ -402,7 +532,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 1.00 × 10⁷ T**
 >
 >
-> ### Question 16-48
+> ### Question 16-66
 > Estimate the gravitational binding energy $GM^2/R$ released when a 1.6 $M_\odot$ neutron star of radius 11 km forms. [2]
 >
 > > [!mine]- Worked answer
@@ -412,7 +542,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 6.14 × 10⁴⁶ J**
 >
 >
-> ### Question 16-49
+> ### Question 16-67
 > Find the rotational kinetic energy of a 1.4 $M_\odot$, 10 km neutron star spinning with period 0.99 s ($I = \tfrac25MR^2$). [3]
 >
 > > [!mine]- Worked answer
@@ -422,7 +552,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 2.24 × 10³⁹ J**
 >
 >
-> ### Question 16-50
+> ### Question 16-68
 > A pulsar has $P = 0.83$ s and $\dot P = 1.90\times10^{-16}$. Find its spin-down power, taking $I = 10^{38}$ kg m². [2]
 >
 > > [!mine]- Worked answer
@@ -432,7 +562,7 @@ await dv.view("_Scripts/qflip", {chapter: 16})
 > > **Answer: 1.31 × 10²⁴ W**
 >
 >
-> ### Question 16-51
+> ### Question 16-69
 > Find the characteristic age of a pulsar with $P = 2.2$ s and $\dot P = 2.70\times10^{-13}$. [2]
 >
 > > [!mine]- Worked answer

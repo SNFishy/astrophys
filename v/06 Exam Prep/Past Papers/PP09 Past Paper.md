@@ -37,7 +37,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP09 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP09 Past Paper.md", "code": "PP09", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 15], [14, 16], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP09 Past Paper.md", "code": "PP09", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 15], [14, 16], [15, 13]]})
 ```
 
 ```dataviewjs
@@ -59,13 +59,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> What extra information does a transit give to Doppler measurements?
+<span class="xq">2</span> The habitable zone is defined as the region where
 
 > [!mcq|c2]
-> - **A** The planet's moons
-> - **B** The star's distance
-> - **C** $\sin I \approx 1$ so the true mass, plus the radius
-> - **D** The planet's age
+> - **A** Planets are Earth-sized
+> - **B** Life has been found
+> - **C** Liquid water could exist on a planet's surface
+> - **D** Planets have oxygen
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The virial theorem relates kinetic and potential energy by
+<span class="xq">4</span> Globular clusters are about
 
 > [!mcq|c4]
-> - **A** $E_k = E_g$
-> - **B** $E_k = -2E_g$
-> - **C** $E_k = 0$
-> - **D** $E_k = -\tfrac12E_g$
+> - **A** 10 million years old
+> - **B** 1 billion years old
+> - **C** 100 billion years old
+> - **D** 12–13 billion years old
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> What do the Doppler velocities of a spectroscopic binary actually measure?
+<span class="xq">5</span> What can be found from an eclipsing binary that a non-eclipsing spectroscopic binary cannot give?
 
 > [!mcq|c4]
-> - **A** $v\cos i$
-> - **B** $v$
-> - **C** $v/\sin i$
-> - **D** $v\sin i$
+> - **A** The radial velocities
+> - **B** The orbital period
+> - **C** The total luminosity
+> - **D** True masses and radii
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> During contraction a stellar core follows
+<span class="xq">7</span> Horizontal branch stars burn
 
 > [!mcq|c4]
-> - **A** $\rho_c$ constant
-> - **B** $\rho_c \propto T_c^{3/2}$
-> - **C** $\rho_c \propto T_c^{-3}$
-> - **D** $\rho_c \propto T_c^3/M^2$
+> - **A** Nothing
+> - **B** Hydrogen in their cores
+> - **C** Carbon in their cores
+> - **D** Helium in their cores
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> What does $p + p \to {}^2\text{H} + e^+ + \nu_e$ produce besides deuterium?
+<span class="xq">8</span> The Coulomb barrier between two protons is about
 
 > [!mcq|c4]
-> - **A** A positron and a neutrino
-> - **B** Helium-3
-> - **C** Two photons
-> - **D** A neutron
+> - **A** 1 MeV
+> - **B** 1 GeV
+> - **C** 1 keV
+> - **D** 1 eV
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> In a binary, the gravitational-wave frequency is:
+<span class="xq">10</span> What is the Roche limit for a moon with the same density as its planet?
 
-> [!mcq|c2]
-> - **A** Unrelated to the orbit
-> - **B** Half the orbital frequency
-> - **C** Twice the orbital frequency
-> - **D** Equal to the orbital frequency
+> [!mcq|c4]
+> - **A** 0.5 planetary radii
+> - **B** 10 planetary radii
+> - **C** 2.44 planetary radii
+> - **D** 1 planetary radius
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *scientific notation*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *parsec*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -168,7 +168,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why gravity dominates the structure of the Universe even though it is by far the weakest force. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why a measurement should be quoted with an uncertainty. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -180,7 +180,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about planets of the solar system.
 
-<span class="xp">(a)</span> Define the term *crust*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *runaway greenhouse*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -190,12 +190,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Show that the equilibrium temperature of a planet with zero albedo is $T_\text{eq} = T_\odot\sqrt{R_\odot/2a}$, and evaluate it for Mars at 1.52 AU. ($T_\odot = 5800$ K, $R_\odot = 6.96\times10^8$ m, 1 AU $= 1.50\times10^{11}$ m.) <span class="xm">[4]</span>
+<span class="xp">(c)</span> Calculate the scale height of Earth's atmosphere at 288 K for nitrogen molecules (mass $4.65\times10^{-26}$ kg). <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why Earth has lost its hydrogen but kept its nitrogen. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why Venus is hotter than Mercury despite being further from the Sun. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -205,9 +205,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
+<span class="xp">(f)</span> Find the equilibrium temperature of Earth (distance 1.0 AU, Bond albedo 0.306), assuming heat is spread over the whole surface. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
 <span class="xq">13</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *light curve*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *direct imaging*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -217,14 +222,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how microlensing can reveal a planet. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why exoplanets are hard to observe directly. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why habitable-zone planets around red dwarfs are easier to find than those around Sun-like stars. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the Solar System's circular, coplanar orbits point to formation in a disc. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> A planet orbits a Sun-like star every 160 days. Estimate its maximum transit duration in hours, using $T \approx (P/\pi)(R_\star/a)$. <span class="xm">[3]</span>
@@ -232,9 +237,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why direct imaging of exoplanets is so difficult. <span class="xm">[2]</span>
+<span class="xp">(f)</span> Explain why the habitable zone is further out around more luminous stars. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(g)</span> Explain why the known exoplanet sample is biased towards hot Jupiters. <span class="xm">[2]</span>
@@ -244,7 +249,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *pressure*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *virial theorem*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -254,19 +259,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a contracting cloud heats up, using the virial theorem. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Explain why pressure must decrease outwards in a star. <span class="xm">[2]</span>
+<span class="xp">(c)</span> A star has 10 times the Sun's mass and $L \propto M^{3.5}$. Estimate its main-sequence lifetime given the Sun's is 10 Gyr. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why a contracting star heats up rather than cools. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why main-sequence stars have radii roughly proportional to their masses. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain why pressure must decrease outwards in a star. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> Photons in a star of radius 1 $R_\odot$ have a mean free path of 0.0100 m. Estimate the photon diffusion time in years. <span class="xm">[2]</span>
@@ -281,7 +286,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">15</span> This question is about radiation from accelerated charges.
 
-<span class="xp">(a)</span> Define the term *bremsstrahlung*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *ionisation loss*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -291,14 +296,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why a compact H II region is opaque at low radio frequencies. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why electrons, not protons, dominate radiation processes. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why electrons, not protons, dominate radiation processes. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why accelerated charges radiate. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> An electron is accelerated at 1.30 × 10¹⁵ m s⁻². Find the power it radiates (Larmor formula). <span class="xm">[2]</span>

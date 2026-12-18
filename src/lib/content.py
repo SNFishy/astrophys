@@ -36,6 +36,20 @@ def parse(path):
             buf.append(line)
     if cur:
         secs[cur] = "\n".join(buf).strip("\n")
+    # extra questions for the chapter live in content/extra/chNN.md (same '=== section' format); they are appended
+    import os
+    xp = os.path.join(os.path.dirname(path), "extra", os.path.basename(path))
+    if os.path.exists(xp):
+        xc, xb = None, []
+        for line in open(xp, encoding="utf-8").read().split("\n") + ["=== __end"]:
+            m = re.match(r"^=== (\w+)\s*$", line)
+            if m:
+                if xc and "\n".join(xb).strip():
+                    sep = "\n\n" if xc in ("mcq", "short", "derivs", "order", "classify", "eqns") else "\n"
+                    secs[xc] = (secs.get(xc, "").rstrip("\n") + sep + "\n".join(xb).strip("\n")).strip("\n")
+                xc, xb = m.group(1), []
+            else:
+                xb.append(line)
     C = {"raw": secs}
     meta = {}
     for l in secs.get("meta", "").split("\n"):

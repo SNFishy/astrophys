@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP15"
-marks: 81
+marks: 79
 type: "paper"
 markscheme: "PP15 Mark Scheme"
 chapters: [2, 8, 9, 11, 12, 14, 17, 18, 21, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP15 Mark 
 
 > [!paper] PP15 · Introduction to Astrophysics practice paper
 > **Past Paper 15 · whole course**
-> Time allowed: **2 hours** · Total: **81 marks**
+> Time allowed: **2 hours** · Total: **79 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (71 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (69 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP15 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "code": "PP15", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 15], [13, 14], [14, 12], [15, 16]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "code": "PP15", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 14], [13, 15], [14, 11], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP15 Mark Scheme.md", "code": "PP15", "marks": 81})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP15 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP15 Mark Scheme.md", "code": "PP15", "marks": 79})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The plate scale of a telescope with focal length 20 m is about
+<span class="xq">1</span> How many photons are needed for 1% precision?
 
 > [!mcq|c4]
-> - **A** 206″ per mm
-> - **B** 1″ per mm
-> - **C** 10″ per mm
-> - **D** 20″ per mm
+> - **A** 1000
+> - **B** 1,000,000
+> - **C** 10,000
+> - **D** 100
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Bremsstrahlung is produced by
+<span class="xq">2</span> The hot gas in the Perseus cluster has a temperature of about
 
-> [!mcq|c2]
-> - **A** Electrons spiralling in magnetic fields
-> - **B** Photons scattering off electrons
-> - **C** Electrons deflected by ions
-> - **D** Nuclear reactions
+> [!mcq|c4]
+> - **A** $7500$ K
+> - **B** $7.5\times10^4$ K
+> - **C** $7.5\times10^7$ K
+> - **D** $7.5\times10^{10}$ K
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The Strömgren radius depends on density as
+<span class="xq">4</span> If $E(B-V) = 1$, the V-band extinction is about
 
 > [!mcq|c4]
-> - **A** $n^{-2/3}$
-> - **B** $n^{-2}$
-> - **C** $n^{1/3}$
-> - **D** $n$
+> - **A** 3.1 magnitudes
+> - **B** 1 magnitude
+> - **C** 0.31 magnitudes
+> - **D** 31 magnitudes
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> The Sunyaev–Zeldovich effect at low frequency appears as
+<span class="xq">5</span> More energetic synchrotron electrons have
 
-> [!mcq|c2]
-> - **A** A shift in the CMB dipole
-> - **B** A decrement in CMB temperature
-> - **C** An excess in CMB temperature
-> - **D** A radio burst
+> [!mcq|c4]
+> - **A** Infinite lifetimes
+> - **B** Shorter lifetimes
+> - **C** Longer lifetimes
+> - **D** The same lifetime
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Helium ignites at about
+<span class="xq">7</span> A planetary nebula is
 
-> [!mcq|c4]
-> - **A** $10^7$ K
-> - **B** $10^8$ K
-> - **C** $10^6$ K
-> - **D** $10^9$ K
+> [!mcq|c2]
+> - **A** A forming planetary system
+> - **B** Ejected stellar layers lit by a hot core
+> - **C** A supernova remnant
+> - **D** A cloud of comets
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Which is NOT a non-electromagnetic messenger?
+<span class="xq">8</span> Which wavelengths reach the ground through the atmosphere?
 
 > [!mcq|c4]
-> - **A** Ultraviolet light
-> - **B** Cosmic rays
-> - **C** Neutrinos
-> - **D** Gravitational waves
+> - **A** Visible light and radio
+> - **B** Ultraviolet and X-rays
+> - **C** X-rays and gamma rays
+> - **D** Far infrared only
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Why can apparent magnitudes be used for a cluster HR diagram?
+<span class="xq">10</span> The main-sequence lifetime of a 4 $M_\odot$ star is about
 
-> [!mcq|c2]
-> - **A** Clusters have no dust
-> - **B** All stars have the same temperature
-> - **C** All stars share the same distance
-> - **D** Apparent magnitude equals luminosity
+> [!mcq|c4]
+> - **A** 40 Gyr
+> - **B** 2.5 Gyr
+> - **C** 0.3 Gyr
+> - **D** 10 Gyr
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about telescopes across the spectrum.
 
-<span class="xp">(a)</span> Define the term *very long baseline interferometry*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *coded-aperture mask*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why ultraviolet, X-ray and gamma-ray astronomy must be done from space. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why there is an optimum size for a pinhole. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -173,7 +173,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how a two-element interferometer locates a source. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why radio telescopes can be much larger than optical telescopes. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -190,7 +190,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about why stars shine.
 
-<span class="xp">(a)</span> Define the term *isotope*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *nucleon*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -200,7 +200,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Calculate the energy released when four hydrogen atoms (1.007825 u each) fuse into helium-4 (4.002603 u), and the fraction of mass converted. (1 u = 931.5 MeV/c².) <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how protons in the Sun's core overcome the Coulomb barrier. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -210,14 +210,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the Sun burns its hydrogen slowly enough to last 10 billion years. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why the CNO cycle dominates in massive stars. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *mass–radius relation*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *pauli exclusion principle*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -227,7 +227,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Use the uncertainty principle to show that the degeneracy pressure of a cold gas is of order $\hbar^2n^{5/3}/m$, and explain why it is dominated by electrons. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why more massive white dwarfs are smaller and state the mass–radius relation. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -237,7 +237,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how white dwarfs can be used to estimate the ages of stellar populations. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why a star's core heats up when fusion stops. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -247,9 +247,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
+<span class="xp">(g)</span> Find the mean density of a white dwarf of 1.3 $M_\odot$ and radius 3,800 km. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
 <span class="xq">14</span> This question is about synchrotron radiation and compton scattering.
 
-<span class="xp">(a)</span> Define the term *linear polarisation*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *pion decay*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -259,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why inverse Compton and synchrotron losses have the same form. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why inverse Compton scattering can turn radio or microwave photons into X-rays. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -281,7 +286,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">15</span> This question is about the milky way and the interstellar medium.
 
-<span class="xp">(a)</span> Define the term *mean free path*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *dynamical temperature*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -291,7 +296,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain what determines the size of an H II region. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the 21 cm line is so useful for mapping the Galaxy. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

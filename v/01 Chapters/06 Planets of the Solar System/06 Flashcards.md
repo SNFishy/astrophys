@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 6 · Flashcards
 
 > [!lede]
-> 213 flashcards for chapter 6. Rate each card and it comes back when it is due.
+> 244 flashcards for chapter 6. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -194,6 +194,12 @@ Explain why Jupiter is made mostly of hydrogen and helium while Earth is rocky.:
 Explain how mean density tells us about a planet's interior.::Rock has a density of about 3 g cm⁻³ and iron about 8. A mean density like Earth's 5.5 g cm⁻³ requires a dense iron core under the rock, while very low densities like Saturn's 0.69 require mostly hydrogen and helium.
 Explain why the Moon is geologically dead but Earth is active.::Heat content scales with volume ($R^3$) and heat loss with surface area ($R^2$), so the cooling time scales with $R$. The small Moon has lost its internal heat while Earth still has a hot convecting mantle and liquid core.
 Explain why giant planets have strong magnetic fields.::Deep inside Jupiter and Saturn, hydrogen becomes liquid metallic hydrogen, an excellent conductor. Convection in this rapidly rotating conducting layer drives a powerful dynamo. Uranus and Neptune have conducting layers of ionised ices.
+Explain the greenhouse effect.::Visible sunlight passes through the atmosphere and warms the surface. The surface radiates in the infrared, which gases such as CO₂ and water vapour absorb and re-emit, partly back downwards. The surface warms until the energy escaping to space balances the energy absorbed.
+Explain why Venus is hotter than Mercury despite being further from the Sun.::Venus has a very thick carbon-dioxide atmosphere about 90 times Earth's surface pressure. Its runaway greenhouse effect traps infrared radiation, raising the surface to about 740 K, while airless Mercury cannot trap heat.
+Explain why some planets keep their atmospheres and others lose them.::A gas escapes if a significant fraction of its molecules move faster than about a sixth of the escape speed over billions of years. Massive, cold planets have high escape speeds and slow molecules, so they keep even hydrogen; small, hot planets lose light gases.
+Explain why the giant planets formed far from the Sun.::Beyond the snow line it was cold enough for water and other ices to condense, giving much more solid material. Cores grew to about ten Earth masses quickly and could then capture hydrogen and helium gas from the disc before it dispersed.
+Explain why atmospheric pressure falls exponentially with height.::In hydrostatic equilibrium each layer supports the weight of gas above it, $dP/dz = -\rho g$. Since density is proportional to pressure for an ideal gas at fixed temperature, pressure falls by the same fraction per metre, giving $P = P_0 e^{-z/H}$.
+Explain why terrestrial planets have layered interiors.::When young planets were hot and molten, denser materials such as iron sank to the centre and lighter silicate rock floated up. This differentiation produced a metal core, a rocky mantle and a thin crust.
 
 ## True or false
 #flashcards/oc/ch06/truefalse
@@ -217,6 +223,16 @@ True or false: Jupiter has a solid surface.::False. It is gas and liquid all the
 True or false: Methane makes Uranus and Neptune look blue.::True. It absorbs red light.
 True or false: The scale height is larger for heavier gases.::False. $H \propto 1/\bar m$.
 True or false: Hydrogen and helium are the most common elements in the Universe.::True. Made in the Big Bang.
+True or false: Albedo is the fraction of light a planet reflects.::True. Earth's is about 0.3.
+True or false: The greenhouse effect makes Earth about 33 K warmer.::True. 255 K to 288 K.
+True or false: Mars has a thick atmosphere.::False. About 1% of Earth's surface pressure.
+True or false: Equilibrium temperature depends on the planet's size.::False. The radius cancels out.
+True or false: Jupiter has a solid surface like Earth's.::False. It is mostly fluid hydrogen and helium.
+True or false: The snow line is where ices could condense in the young Solar System.::True. About 3 AU.
+True or false: Hydrogen escapes more easily than carbon dioxide.::True. It is lighter and faster.
+True or false: Scale height is larger on hotter planets.::True. $H \propto T$.
+True or false: Earth's core is mostly iron and nickel.::True. Dense metals sank.
+True or false: Saturn would float in a big enough ocean.::True. Its mean density is below water's.
 
 ## Quick questions
 #flashcards/oc/ch06/mcq
@@ -240,6 +256,14 @@ Which is NOT a source of heat inside a young rocky planet?::Nuclear fusion (Fusi
 What is Earth's atmospheric scale height?::About 8.5 km ($kT/\bar mg$ with N₂ at 288 K.)
 Why did giant planets form beyond about 3 AU?::Cold enough for cores to capture hydrogen (Low $v_\text{th}$, plus ices.)
 Saturn emits more energy than it receives because of::Helium rain and leftover formation heat (Gravitational energy release.)
+A planet's radiative equilibrium temperature scales with distance from the Sun as::$d^{-1/2}$ (Absorbed flux ∝ $d^{-2}$, emitted ∝ $T^4$.)
+Which planet has the hottest surface?::Venus (A thick CO₂ greenhouse.)
+Earth's equilibrium temperature without a greenhouse effect would be about::255 K (The actual mean is about 288 K.)
+A planet with higher albedo::Reflects more sunlight and is cooler (Albedo is the reflected fraction.)
+The atmospheric scale height is::$kT/mg$ (Pressure falls by $e$ per scale height.)
+Jupiter is mostly made of::Hydrogen and helium (A gas giant.)
+Light gases escape a planet's atmosphere more easily because::Their thermal speeds are higher at the same temperature ($v \propto \sqrt{kT/m}$.)
+Why does Mercury have almost no atmosphere?::It is small and hot, so gas escapes easily (Low escape speed, high temperature.)
 
 ## Cause and effect
 #flashcards/oc/ch06/cause
@@ -253,6 +277,10 @@ What does this lead to: Iron sinking in a molten planet?::Formation of a core an
 What does this lead to: A small planet?::Fast cooling and little geological activity
 What does this lead to: Methane in the atmosphere?::A blue colour
 What does this lead to: Helium rain inside Saturn?::Extra internal heat
+What does this lead to: Thick CO₂ atmosphere on Venus?::Runaway greenhouse heating
+What does this lead to: Ices condensing beyond the snow line?::Giant planets far from the Sun
+What does this lead to: Molten young planets?::Iron cores and rocky mantles
+What does this lead to: Low escape speed and high temperature?::Lost atmospheres
 
 ## Common mistakes
 #flashcards/oc/ch06/mistakes
@@ -264,6 +292,9 @@ What is wrong with: "Heavier molecules move faster."::Lighter molecules move fas
 What is wrong with: "Jupiter has a solid surface under its clouds."::It has no solid surface; gas becomes liquid with depth.
 What is wrong with: "Giant planets shine by fusion."::They emit leftover heat; they are far too small for fusion.
 What is wrong with: "Use the semimajor axis for Mercury's hottest temperature."::Use the perihelion distance $a(1-e)$.
+What is wrong with: "Planets closer to the Sun are always hotter."::Venus is hotter than Mercury because of its greenhouse effect.
+What is wrong with: "A larger planet has a higher equilibrium temperature."::Radius cancels; distance and albedo matter.
+What is wrong with: "Gas giants have rocky surfaces under thin air."::They are mostly fluid with no solid surface.
 
 ## Sequences
 #flashcards/oc/ch06/order

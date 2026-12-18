@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 20 · Flashcards
 
 > [!lede]
-> 205 flashcards for chapter 20. Rate each card and it comes back when it is due.
+> 236 flashcards for chapter 20. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -186,6 +186,12 @@ Explain why the cosmic-ray spectrum at Earth is steeper than the spectrum produc
 Explain what evidence shows cosmic rays are accelerated in supernova remnants.::X-ray images of remnants such as SN 1006 show thin rims of synchrotron emission, requiring electrons of about 100 TeV at the shock. TeV gamma rays come from several remnants, and the gamma-ray spectra of remnants interacting with clouds show the pion-decay signature of accelerated protons.
 Explain the origin of the GZK cut-off.::The CMB fills space with photons of about $6\times10^{-4}$ eV. To a proton of $5\times10^{19}$ eV these photons are blueshifted to about 300 MeV, enough to create pions. Each collision removes about 20% of the proton's energy, so protons cannot travel more than about 100 Mpc above this energy.
 Explain why a strong shock compresses gas by exactly a factor of 4 (for $\gamma = 5/3$).::Conservation of mass, momentum and energy across the shock (the jump conditions) give the density ratio $(\gamma + 1)M^2/[(\gamma - 1)M^2 + 2]$. For a strong shock $M \to \infty$, so the ratio tends to $(\gamma + 1)/(\gamma - 1) = 4$: extra kinetic energy goes into heating, not further compression.
+Explain why we cannot easily tell where cosmic rays come from.::Cosmic rays are charged, so magnetic fields in the Galaxy bend their paths into spirals with radii much smaller than the distances travelled. Their directions are scrambled and they arrive almost uniformly from all directions.
+Explain how shocks accelerate particles.::Particles scatter off magnetic irregularities on both sides of a shock and repeatedly cross it. Each crossing they meet gas approaching them and gain a small fraction of their energy, so after many crossings some reach very high energies, naturally giving a power-law spectrum.
+Explain why supernova remnants are favoured sources of Galactic cosmic rays.::Supernovae provide enough energy: about 10% of their kinetic energy would maintain the cosmic-ray energy density. Their strong shocks can accelerate particles efficiently, and observations show high-energy electrons and gamma rays from remnant shells.
+Explain why the highest-energy cosmic rays must come from relatively nearby.::Above about $5\times10^{19}$ eV, protons interact with CMB photons and produce pions, losing energy over about 50 Mpc. Particles observed with such energies cannot have travelled much further.
+Explain why magnetic fields are "frozen into" astrophysical plasmas.::Astrophysical plasmas have very high electrical conductivity and enormous sizes, so field lines cannot slip through the gas on any reasonable timescale. The field moves with the plasma, and compressing the plasma strengthens the field.
+Explain why cosmic rays stay in the Galaxy for millions of years.::The Galaxy's tangled magnetic field makes them diffuse rather than travel straight. Their gyroradii are tiny compared with the disc, so they wander for around 10 million years before escaping, as shown by the amounts of rare light elements they make in collisions.
 
 ## True or false
 #flashcards/oc/ch20/truefalse
@@ -209,6 +215,16 @@ True or false: Supernova remnants can supply Galactic cosmic rays with about 10%
 True or false: The GZK cut-off is caused by interstellar dust.::False. Pion production on CMB photons.
 True or false: Air showers spread over many square kilometres.::True. Billions of secondaries.
 True or false: High-energy neutrinos have been detected from space.::True. IceCube.
+True or false: Cosmic rays are mostly high-energy photons.::False. Mostly protons and nuclei.
+True or false: The highest cosmic-ray energies exceed $10^{20}$ eV.::True. Like a fast tennis ball in one particle.
+True or false: Shock acceleration naturally gives a power-law energy spectrum.::True. A key success.
+True or false: Lithium, beryllium and boron are overabundant in cosmic rays.::True. Made by spallation.
+True or false: Charged particles move straight across magnetic fields.::False. They spiral around field lines.
+True or false: The Debye length is the scale over which charges are screened in a plasma.::True. Beyond it the plasma is neutral.
+True or false: Cosmic-ray air showers are detected by ground arrays.::True. For example the Pierre Auger Observatory.
+True or false: The solar wind is a plasma.::True. Ionised gas from the Sun.
+True or false: Faster particles have smaller gyroradii in the same field.::False. $r = p/qB$ grows with momentum.
+True or false: Cosmic rays can affect electronics in satellites.::True. Single-event upsets.
 
 ## Quick questions
 #flashcards/oc/ch20/mcq
@@ -232,6 +248,14 @@ The GZK cut-off is caused by::Pion production on CMB photons (Above $5\times10^{
 Evidence for proton acceleration in supernova remnants comes from::Pion-decay gamma rays (Fermi satellite spectra.)
 The fraction of supernova energy needed to power Galactic cosmic rays is about::10% ($10^{34}$ of $10^{35}$ W.)
 The energy density of cosmic rays is comparable to that of::Starlight and the interstellar magnetic field (About 1 eV cm⁻³.)
+Most cosmic rays are::Protons (About 90% protons.)
+The gyroradius of a charged particle scales as::$p/qB$ (Larmor radius.)
+Cosmic rays below about $10^{18}$ eV are thought to be accelerated mainly in::Supernova remnant shocks (Diffusive shock acceleration.)
+First-order Fermi acceleration happens at::Shock fronts (Particles cross the shock repeatedly.)
+A plasma is::An ionised gas whose behaviour is dominated by collective electromagnetic effects (Most visible matter is plasma.)
+Galactic magnetic fields make cosmic-ray arrival directions::Nearly isotropic (Particles are scrambled.)
+The GZK cut-off is caused by::Interactions with CMB photons (Pion production above ~$5\times10^{19}$ eV.)
+The cosmic-ray energy spectrum is roughly a power law with index about::$-2.7$ (Steepening at the knee.)
 
 ## Cause and effect
 #flashcards/oc/ch20/cause
@@ -245,6 +269,10 @@ What does this lead to: Oppositely directed field lines meeting?::Magnetic recon
 What does this lead to: Supersonic supernova ejecta?::A strong shock wave
 What does this lead to: Repeated shock crossings?::A power-law particle spectrum
 What does this lead to: Collisions with CMB photons?::The GZK cut-off
+What does this lead to: Galactic magnetic fields?::Isotropic cosmic-ray arrival
+What does this lead to: Repeated shock crossings?::Power-law energy spectrum
+What does this lead to: Collisions with interstellar nuclei?::Extra lithium, beryllium and boron
+What does this lead to: Interaction with CMB photons?::GZK cut-off
 
 ## Common mistakes
 #flashcards/oc/ch20/mistakes
@@ -256,6 +284,9 @@ What is wrong with: "Shocks can compress gas indefinitely."::A strong shock comp
 What is wrong with: "Fermi acceleration needs particles to collide with matter."::They scatter off magnetic irregularities.
 What is wrong with: "Shock acceleration produces the observed $E^{-2.7}$ directly."::It produces $E^{-2}$; escape steepens it.
 What is wrong with: "The highest-energy cosmic rays come from the Sun."::They are extragalactic.
+What is wrong with: "Cosmic rays point back to their sources."::Magnetic fields scramble their directions.
+What is wrong with: "Cosmic rays are a kind of light."::They are charged particles.
+What is wrong with: "Plasmas are rare in the Universe."::Most visible matter is ionised plasma.
 
 ## Sequences
 #flashcards/oc/ch20/order

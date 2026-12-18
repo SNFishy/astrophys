@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 1
 page: "paper"
 paper: "CH01"
-marks: 63
+marks: 62
 type: "paper"
 markscheme: "01 Mark Scheme"
 chapters: [1]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Scales, Units and th
 
 > [!paper] CH01 · Introduction to Astrophysics practice paper
 > **Chapter 1: Scales, Units and the Forces of Nature**
-> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Scales, Units and th
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/01 Scales, Units and the Forces of Nature/01 Exam Paper.md", "code": "CH01", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 12], [14, 14]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/01 Scales, Units and the Forces of Nature/01 Exam Paper.md", "code": "CH01", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 14], [13, 12], [14, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/01 Scales, Units and the Forces of Nature/01 Exam Paper.md", "ms": "01 Chapters/01 Scales, Units and the Forces of Nature/01 Mark Scheme.md", "code": "CH01", "marks": 63})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/01 Scales, Units and the Forces of Nature/01 Exam Paper.md", "ms": "01 Chapters/01 Scales, Units and the Forces of Nature/01 Mark Scheme.md", "code": "CH01", "marks": 62})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Which objects show almost no change in radius over a factor of 100 in mass?
+<span class="xq">1</span> Which quantity has units of time?
 
-> [!mcq|c2]
-> - **A** Giant planets and brown dwarfs
-> - **B** Rocky planets
-> - **C** Asteroids
-> - **D** Main-sequence stars
+> [!mcq|c4]
+> - **A** $1/\sqrt{G\rho}$
+> - **B** $\sqrt{G\rho}$
+> - **C** $G/\rho$
+> - **D** $G\rho$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> What is $\log_{10}(10^{-4})$?
+<span class="xq">2</span> Which force allows a neutron to turn into a proton?
 
 > [!mcq|c4]
-> - **A** 0.0001
-> - **B** −0.4
-> - **C** 4
-> - **D** −4
+> - **A** Gravity
+> - **B** The electric force
+> - **C** The strong nuclear force
+> - **D** The weak nuclear force
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Which unit is about 215 solar radii?
+<span class="xq">4</span> What is the approximate ratio of electric to gravitational force between two protons?
 
 > [!mcq|c4]
-> - **A** The astronomical unit
-> - **B** The light-year
-> - **C** The Earth radius
-> - **D** The parsec
+> - **A** $10^{36}$
+> - **B** $10^{-36}$
+> - **C** $10^{18}$
+> - **D** $10^{6}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> How many AU are in one parsec?
+<span class="xq">5</span> What is $\log_{10}(10^{-4})$?
 
 > [!mcq|c4]
-> - **A** 206 265
-> - **B** 63 240
-> - **C** 3.26
-> - **D** 1000
+> - **A** −4
+> - **B** 0.0001
+> - **C** 4
+> - **D** −0.4
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> How many joules is 1 MeV?
+<span class="xq">7</span> Which combination has the dimensions of a speed?
 
 > [!mcq|c4]
-> - **A** $1.6\times10^{-16}$ J
-> - **B** $1.6\times10^{-19}$ J
-> - **C** $1.6\times10^{-10}$ J
-> - **D** $1.6\times10^{-13}$ J
+> - **A** $GM/r^2$
+> - **B** $GM/r$
+> - **C** $\sqrt{GMr}$
+> - **D** $\sqrt{GM/r}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Which regime of the radius–mass relation has a slope of about 1/3?
+<span class="xq">8</span> Which objects show almost no change in radius over a factor of 100 in mass?
 
 > [!mcq|c2]
-> - **A** Rocky bodies of roughly constant density
-> - **B** Gas giants
-> - **C** Brown dwarfs
-> - **D** Stars
+> - **A** Giant planets and brown dwarfs
+> - **B** Asteroids
+> - **C** Main-sequence stars
+> - **D** Rocky planets
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> How many times more massive than an electron is a proton?
+<span class="xq">10</span> Which statement about neutrinos is correct?
 
-> [!mcq|c4]
-> - **A** About 100
-> - **B** About $10^{6}$
-> - **C** About 1836
-> - **D** About 2
+> [!mcq|c2]
+> - **A** They feel the strong force
+> - **B** They are found inside nuclei
+> - **C** They are neutral and far lighter than electrons
+> - **D** They are charged and heavier than protons
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *femtometre*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *significant figures*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why we can feel contact forces at all if atoms are neutral. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why astronomers use logarithmic scales and charts. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -177,19 +177,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why astronomers use different units at different scales. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why the neutrino was predicted from beta decay. <span class="xm">[3]</span>
 
-> [!answerlines|2]
->
-
-<span class="xp">(f)</span> Individual parallax measurements of a star scatter with a standard deviation of 2.3 milliarcseconds. What is the uncertainty in the mean of 100 measurements? <span class="xm">[2]</span>
-
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *logarithm*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *astronomical unit*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -199,9 +194,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why dimensional analysis can predict the form of a formula. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why astronomers use different units at different scales. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Individual parallax measurements of a star scatter with a standard deviation of 0.97 milliarcseconds. What is the uncertainty in the mean of 4 measurements? <span class="xm">[2]</span>
@@ -209,19 +204,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why gravity dominates the structure of the Universe even though it is by far the weakest force. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why an order-of-magnitude estimate is often enough in astrophysics. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why collecting more photons improves a measurement only slowly. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why atoms are stable even though electrons are attracted to the nucleus. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *light-year*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *scientific notation*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -231,7 +226,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> A star is observed to give 900 counts in one exposure. State the uncertainty in the count and how many counts are needed to reduce the fractional uncertainty to 1 %. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Show that the ratio of the electrostatic to the gravitational force between two protons is about $10^{36}$. ($e = 1.60\times10^{-19}$ C, $\varepsilon_0 = 8.85\times10^{-12}$ F m⁻¹, $G = 6.67\times10^{-11}$, $m_p = 1.67\times10^{-27}$ kg.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -253,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *random uncertainty*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *light-year*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -263,17 +258,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why an order-of-magnitude estimate is often enough in astrophysics. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Explain why a straight line on a log–log plot implies a power law. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why rocky bodies follow $R \propto M^{1/3}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the radii of giant planets and brown dwarfs hardly change with mass. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how dimensional analysis can check an equation. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Explain how the uncertainty principle makes atoms stable. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

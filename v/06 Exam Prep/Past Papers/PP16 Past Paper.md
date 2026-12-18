@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP16"
-marks: 83
+marks: 82
 type: "paper"
 markscheme: "PP16 Mark Scheme"
 chapters: [1, 2, 8, 9, 10, 11, 13, 15, 16, 17, 19, 21, 23]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP16 Mark 
 
 > [!paper] PP16 · Introduction to Astrophysics practice paper
 > **Past Paper 16 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **82 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (72 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP16 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "code": "PP16", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 12], [13, 15], [14, 14], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "code": "PP16", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 12], [13, 14], [14, 14], [15, 17]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP16 Mark Scheme.md", "code": "PP16", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP16 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP16 Mark Scheme.md", "code": "PP16", "marks": 82})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The photosphere is the layer where the optical depth is about
+<span class="xq">1</span> Molecular bands such as TiO appear in
 
 > [!mcq|c4]
-> - **A** 0
-> - **B** $10^{10}$
-> - **C** 1
-> - **D** 100
+> - **A** O stars
+> - **B** A stars
+> - **C** M stars
+> - **D** B stars
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The mass function of a single-lined binary gives
+<span class="xq">2</span> Stars in the upper right of the HR diagram are
 
-> [!mcq|c2]
-> - **A** The distance
-> - **B** The exact companion mass
-> - **C** The temperature
-> - **D** A lower limit on the companion's mass
+> [!mcq|c4]
+> - **A** Hot main-sequence stars
+> - **B** Hot, faint white dwarfs
+> - **C** Brown dwarfs
+> - **D** Cool, luminous giants
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,13 +79,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Which is NOT one of the four equations of stellar structure?
+<span class="xq">4</span> The Sun's outer 30% by radius transports energy by
 
 > [!mcq|c4]
-> - **A** Hydrostatic equilibrium
-> - **B** Kepler's third law
-> - **C** Energy transport
-> - **D** Mass continuity
+> - **A** Radiation only
+> - **B** Convection
+> - **C** Neutrinos
+> - **D** Conduction
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> A source varying in 10 hours is smaller than about
+<span class="xq">7</span> The dusty torus emits mainly in the
 
 > [!mcq|c4]
-> - **A** 1 pc
-> - **B** $10^{20}$ m
-> - **C** $10^{13}$ m
-> - **D** $10^{8}$ m
+> - **A** Gamma-ray
+> - **B** X-ray
+> - **C** Infrared
+> - **D** Radio
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Which statement about neutrinos is correct?
+<span class="xq">8</span> Which quantity is written correctly to 3 significant figures?
 
-> [!mcq|c2]
-> - **A** They are charged and heavier than protons
-> - **B** They are found inside nuclei
-> - **C** They feel the strong force
-> - **D** They are neutral and far lighter than electrons
+> [!mcq|c4]
+> - **A** $299792458$ m s⁻¹
+> - **B** $2.9979\times10^8$ m s⁻¹
+> - **C** $3\times10^8$ m s⁻¹
+> - **D** $2.99\times10^8$ m s⁻¹
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *vernal equinox*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *radar ranging*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -168,9 +168,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why parallax only works out to about 10 kpc. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Explain why parallax can only measure distances to relatively nearby stars. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(e)</span> A star at 35 pc has proper motion 0.32″ per year and radial velocity -52 km s⁻¹. Find its space velocity. <span class="xm">[3]</span>
@@ -178,14 +178,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how interstellar dust affects distance measurements. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why the distance ladder needs several rungs. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about when stars grow old.
 
-<span class="xp">(a)</span> Define the term *core collapse*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *hayashi track*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -195,9 +195,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why stars up to about 8 $M_\odot$ can end as white dwarfs below 1.4 $M_\odot$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why stars swell into red giants when core hydrogen runs out. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(d)</span> Estimate the Jeans mass $M_J \sim (kT/G\mu m_H)^{3/2}\rho^{-1/2}$ for H₂ gas ($\mu = 2$) at 10 K with $n = 1.00\times10^{8}$ m⁻³. <span class="xm">[3]</span>
@@ -212,7 +212,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about supernovae, neutron stars and pulsars.
 
-<span class="xp">(a)</span> Define the term *type ii supernova*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *lighthouse model*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -227,14 +227,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain the lighthouse model of pulsars. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Explain how supernovae enrich the Galaxy with heavy elements. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Explain why pulsars have very strong magnetic fields. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Explain how a pulsar's characteristic age is obtained and why it is only approximate. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xp">(f)</span> Find the characteristic age of a pulsar with $P = 0.22$ s and $\dot P = 1.30\times10^{-14}$. <span class="xm">[2]</span>
@@ -244,7 +244,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about radiation from accelerated charges.
 
-<span class="xp">(a)</span> Define the term *collision parameter*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *bragg peak*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -254,24 +254,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how an electromagnetic shower develops. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why thermal bremsstrahlung emissivity depends on density squared. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how X-ray observations of thermal bremsstrahlung reveal the properties of hot cluster gas. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the ionisation loss rate depends on $1/v^2$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why a particle's ionisation is greatest near the end of its track. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain how X-ray spectra measure the temperature of hot gas. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">15</span> This question is about the milky way and the interstellar medium.
 
-<span class="xp">(a)</span> Define the term *interstellar dust*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *galactic disc*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -281,7 +281,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how the Jeans mass depends on temperature and density, and why stars form in molecular clouds. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Calculate the Strömgren radius for an O star emitting $10^{49}$ ionising photons per second into gas of density $10^7$ m⁻³ ($\alpha_B = 2.6\times10^{-19}$ m³ s⁻¹). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -291,12 +291,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why spiral arms are thought to be density waves rather than material arms. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why H II regions glow red. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why stars form in cold, dense molecular clouds. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain what determines the size of an H II region. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

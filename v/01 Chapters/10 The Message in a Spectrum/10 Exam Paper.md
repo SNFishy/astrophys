@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 10
 page: "paper"
 paper: "CH10"
-marks: 64
+marks: 61
 type: "paper"
 markscheme: "10 Mark Scheme"
 chapters: [10]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 The Message in a Spe
 
 > [!paper] CH10 · Introduction to Astrophysics practice paper
 > **Chapter 10: The Message in a Spectrum**
-> Time allowed: **1 hour 15 minutes** · Total: **64 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (54 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (51 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 The Message in a Spe
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "code": "CH10", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 13], [13, 13], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "code": "CH10", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 13], [13, 12], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "ms": "01 Chapters/10 The Message in a Spectrum/10 Mark Scheme.md", "code": "CH10", "marks": 64})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 The Message in a Spectrum/10 Exam Paper.md", "ms": "01 Chapters/10 The Message in a Spectrum/10 Mark Scheme.md", "code": "CH10", "marks": 61})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Thermal broadening of a line depends on
+<span class="xq">1</span> Zeeman splitting is used to measure
 
 > [!mcq|c4]
-> - **A** Only the wavelength
-> - **B** The magnetic field
-> - **C** The distance to the star
-> - **D** Temperature and atomic mass
+> - **A** Distances
+> - **B** Temperatures
+> - **C** Masses
+> - **D** Magnetic fields
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> What wavelength is emitted by hydrogen's $4\to2$ transition?
+<span class="xq">2</span> A forbidden line is seen only when
 
 > [!mcq|c4]
-> - **A** 486 nm
-> - **B** 122 nm
-> - **C** 656 nm
-> - **D** 1875 nm
+> - **A** Density is very low
+> - **B** The source is moving fast
+> - **C** Temperature is very low
+> - **D** A magnetic field is present
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -93,13 +93,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Cecilia Payne showed that stars
+<span class="xq">5</span> Titanium oxide bands are prominent in
 
-> [!mcq|c2]
-> - **A** Differ widely in hydrogen content
-> - **B** Are made mainly of iron
-> - **C** Have nearly the same composition, with temperature driving the sequence
-> - **D** Are all the same temperature
+> [!mcq|c4]
+> - **A** O stars
+> - **B** A stars
+> - **C** M stars
+> - **D** White dwarfs
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> By mass, stars are roughly
+<span class="xq">7</span> Hα observed at 656.5 nm (rest 656.3 nm) implies a radial velocity of about
 
-> [!mcq|c2]
-> - **A** 50% H, 50% He
-> - **B** 90% He, 10% H
-> - **C** 75% He, 24% H
-> - **D** 75% H, 24% He, 1% heavier elements
+> [!mcq|c4]
+> - **A** 90 km s⁻¹ towards
+> - **B** 900 km s⁻¹ away
+> - **C** 9 km s⁻¹ away
+> - **D** 90 km s⁻¹ away
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> What energy is released when hydrogen drops from $n = 3$ to $n = 2$?
+<span class="xq">8</span> Balmer lines weaken in very hot stars because
 
-> [!mcq|c4]
-> - **A** 0.66 eV
-> - **B** 13.6 eV
-> - **C** 1.89 eV
-> - **D** 10.2 eV
+> [!mcq|c2]
+> - **A** The lines move into the radio
+> - **B** Hydrogen is mostly in the ground state
+> - **C** Hydrogen is mostly ionised
+> - **D** Those stars have no hydrogen
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Hα observed at 656.5 nm (rest 656.3 nm) implies a radial velocity of about
+<span class="xq">10</span> What wavelength is emitted by hydrogen's $4\to2$ transition?
 
 > [!mcq|c4]
-> - **A** 90 km s⁻¹ towards
-> - **B** 900 km s⁻¹ away
-> - **C** 9 km s⁻¹ away
-> - **D** 90 km s⁻¹ away
+> - **A** 656 nm
+> - **B** 122 nm
+> - **C** 1875 nm
+> - **D** 486 nm
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about the message in a spectrum.
 
-<span class="xp">(a)</span> Define the term *standing wave*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *composition by mass*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,9 +167,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why a classical model of the atom fails. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a nebula shows an emission spectrum while a star shows a continuous spectrum. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Estimate the thermal Doppler width $\Delta\lambda$ of a hydrogen line at 656.3 nm in gas at 1.00 × 10⁶ K. <span class="xm">[3]</span>
@@ -182,14 +182,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why the spectral sequence is a temperature sequence, not a composition sequence. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain how the Doppler shift of lines measures a star's radial velocity. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Use the Rydberg formula to find the wavelength of the hydrogen line from $n = 4$ to $n = 3$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">12</span> This question is about the message in a spectrum.
 
-<span class="xp">(a)</span> Define the term *schrödinger equation*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *emission nebula*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -199,7 +204,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Use the Boltzmann equation to find the ratio of hydrogen atoms in $n = 2$ to $n = 1$ at 10 000 K. ($g_n = 2n^2$, $k = 8.62\times10^{-5}$ eV K⁻¹.) <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the Orion Nebula shows an emission-line spectrum while the Sun shows absorption lines on a continuum. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -216,7 +221,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about the message in a spectrum.
 
-<span class="xp">(a)</span> Define the term *optical depth*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *emission line*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -226,7 +231,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the strength of the Balmer lines varies along the spectral sequence, peaking in A stars. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Use the Boltzmann equation to find the ratio of hydrogen atoms in $n = 2$ to $n = 1$ at 10 000 K. ($g_n = 2n^2$, $k = 8.62\times10^{-5}$ eV K⁻¹.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -243,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about the message in a spectrum.
 
-<span class="xp">(a)</span> Define the term *fraunhofer lines*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *mean free path*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -253,7 +258,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain limb darkening. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why emission nebulae show strong forbidden lines. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -263,7 +268,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why rare elements like sodium can produce strong absorption lines. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain limb darkening. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

@@ -171,6 +171,7 @@
       if (!site && location.hash === "#!settings") for (const a of bar.querySelectorAll("a")) a.classList.toggle("is-on", a.dataset.sec === "More");
     }
     window.OCSync && window.OCSync.paintDot && window.OCSync.paintDot();
+    window.OCNav && window.OCNav.paint();
   };
   OC.chrome = chrome;
 

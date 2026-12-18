@@ -5,7 +5,7 @@ Shell: shell-app/ + shell-root/. Output: a static site (index.html, app/, v/ vau
 import sys, os, json, hashlib, shutil, re, time, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "lib"))
-import content, chapters as CH, engine, hubs, trdata, numeric, papers, refpages, potd
+import content, chapters as CH, engine, hubs, trdata, numeric, papers, refpages, potd, subtopics
 from registry import TRAINERS
 from pagekit import j
 
@@ -73,19 +73,27 @@ for n, C in sorted(CHS.items()):
     for gi, (g, pts) in enumerate(C["spec"]):
         spec_modules.append({"id": f"{n}.{gi+1}", "title": f"Chapter {n} · {g}", "points": [{"id": f"{n}.{gi+1}.{k+1}", "text": p, "chapters": [n], "links": [{"ch": n, "t": C["title"]}]} for k, p in enumerate(pts)]})
 
+SUB = subtopics.Matcher(CHS)
 for n, Q in qfiles.items():
+    for x in Q:
+        sec = SUB.best(n, x)
+        if sec:
+            x["sec"] = sec
     putj(f"_Data/q/{n:02d}.json", Q)
 putj("_Data/chapters.json", chapters_json)
 putj("_Data/fields.json", {"fields": [{"name": nm, "icon": ic, "from": a0, "to": b0} for (nm, a0, b0), ic in zip(PARTS, ["🧭", "🪐", "🌈", "🌍", "🔭", "⭐", "💥", "⚡", "🌌"])]})
+SUB.tag(glossary, "chapter")
 putj("_Data/glossary.json", glossary)
 putj("_Data/equations.json", equations)
 putj("_Data/book-spec.json", {"chapters": book_spec})
 putj("_Data/spec.json", {"source": "AstroPhys learning outcomes, written for this site from Winn, Norton and Longair", "verified": BUILT, "modules": spec_modules})
 
 # ------------------------------------------------------------------ question bank, papers, mini papers
+putj("_Data/sections.json", SUB.sections_json(CHS))
 QB = papers.qbank(CHS)
+SUB.tag(QB, "chapter")
 putj("_Data/qbank.json", QB)
-PAPERS, paper_pages, minis = papers.build(CHS, TOTAL)
+PAPERS, paper_pages, minis = papers.build(CHS, TOTAL, PARTS)
 for rel, txt in paper_pages.items():
     put(rel, txt)
 putj("_Data/papers.json", PAPERS)
@@ -94,6 +102,7 @@ putj("_Data/minipapers.json", minis)
 # ------------------------------------------------------------------ trainers
 TR = trdata.build(CHS, cards_by_ch)
 for k, t in TR.items():
+    SUB.tag(t["items"])
     putj(f"_Data/tr/{k}.json", t)
 tr_counts = {k: len(t["items"]) for k, t in TR.items()}
 pool = {"qbank": len(QB), "chq": n_q, "daily": None, "mini": len(minis), "mock": len(QB), "paper": len(PAPERS), "srs": len(equations) + len(glossary), "redo": None, "glossary": len(glossary)}
@@ -106,7 +115,9 @@ putj("_Data/explore.json", refpages.explore_json(CHS))
 # ------------------------------------------------------------------ hubs, tools, reference pages
 S = {"chapters": N, "parts": [p for p in PARTS if p[1] <= TOTAL], "defs": len(glossary), "eqns": len(equations), "derivs": n_derivs, "qbank": len(QB), "chq": n_q,
      "papers": len(PAPERS), "minis": len(minis), "spec": sum(len(m["points"]) for m in spec_modules), "tr_counts": tr_counts, "tr_about": {k: t["about"] for k, t in TR.items()},
-     "paper_list": papers.list_block(PAPERS)}
+     "paper_list": papers.list_block(PAPERS),
+     "zenprog": {"trainers": [[k, page, i, d, g, tr_counts.get(k, pool.get(k)) or 0] for k, page, i, d, g, s in TRAINERS],
+                 "totals": {"qbank": len(QB), "chq": n_q, "chapters": N, "papers": len(PAPERS), "minis": len(minis)}}}
 for rel, txt in hubs.pages(S).items():
     put(rel, txt)
 for rel, txt in refpages.pages(CHS, S).items():
@@ -167,7 +178,7 @@ for rel in sorted(FILES):
             fms[rel] = f
 shutil.copytree(os.path.join(HERE, "shell-app"), os.path.join(OUT, "app"))
 for f in os.listdir(os.path.join(OUT, "app")):
-    if f.endswith(".css") and f != "zen.css":
+    if f.endswith(".css") and f not in ("zen.css", "nav.css"):
         fp = os.path.join(OUT, "app", f); css = zen_css(open(fp, encoding="utf-8").read()); open(fp, "w", encoding="utf-8").write(css)
 ver = hashlib.sha1(json.dumps(hashes, sort_keys=True).encode()).hexdigest()[:10]
 appver = hashlib.sha1(b"".join(open(os.path.join(r, f), "rb").read() for r, d, fs in sorted(os.walk(os.path.join(OUT, "app"))) for f in sorted(fs))).hexdigest()[:10]

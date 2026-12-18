@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP11"
-marks: 85
+marks: 87
 type: "paper"
 markscheme: "PP11 Mark Scheme"
 chapters: [2, 7, 9, 10, 11, 12, 14, 15, 16, 18, 22, 23]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP11 Mark 
 
 > [!paper] PP11 · Introduction to Astrophysics practice paper
 > **Past Paper 11 · whole course**
-> Time allowed: **2 hours** · Total: **85 marks**
+> Time allowed: **2 hours** · Total: **87 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (75 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (77 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP11 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP11 Past Paper.md", "code": "PP11", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 14], [14, 16], [15, 16]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP11 Past Paper.md", "code": "PP11", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 14], [14, 16], [15, 16]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP11 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP11 Mark Scheme.md", "code": "PP11", "marks": 85})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP11 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP11 Mark Scheme.md", "code": "PP11", "marks": 87})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Dark matter must be cold because
+<span class="xq">1</span> A mass-to-light ratio much greater than 1 in solar units suggests
 
-> [!mcq|c2]
-> - **A** Small structures formed early
-> - **B** It has no mass
-> - **C** It glows in the infrared
-> - **D** It is made of ice
+> [!mcq|c4]
+> - **A** Dark matter or faint stars
+> - **B** A nearby galaxy
+> - **C** Very hot stars
+> - **D** An expanding galaxy
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Forbidden lines are seen in the narrow-line region because
+<span class="xq">2</span> A quasar of $10^{40}$ W must contain at least about
 
 > [!mcq|c4]
-> - **A** It is moving fast
-> - **B** Its density is low
-> - **C** It is very dense
-> - **D** It is very hot
+> - **A** $10^{13}M_\odot$
+> - **B** $10^9M_\odot$
+> - **C** $10M_\odot$
+> - **D** $10^5M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The gravitational binding energy of a 1.4 $M_\odot$, 10 km neutron star is about
+<span class="xq">4</span> Supernova 1987A occurred in
 
 > [!mcq|c4]
-> - **A** $5\times10^{36}$ J
-> - **B** $5\times10^{26}$ J
-> - **C** $5\times10^{46}$ J
-> - **D** $5\times10^{56}$ J
+> - **A** The Andromeda Galaxy
+> - **B** The Galactic centre
+> - **C** The Large Magellanic Cloud
+> - **D** The Crab Nebula
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Zeeman splitting is used to measure
+<span class="xq">5</span> Hydrogen Balmer lines are strongest in stars of type
 
 > [!mcq|c4]
-> - **A** Distances
-> - **B** Temperatures
-> - **C** Magnetic fields
-> - **D** Masses
+> - **A** O
+> - **B** G
+> - **C** A
+> - **D** M
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> X-ray mirrors work by
+<span class="xq">7</span> Infrared penetrates dust better than visible light because
 
-> [!mcq|c4]
-> - **A** Grazing-incidence reflection
-> - **B** Normal-incidence reflection
-> - **C** Diffraction gratings
-> - **D** Refraction through glass
+> [!mcq|c2]
+> - **A** Extinction falls roughly as $1/\lambda$
+> - **B** Infrared photons have more energy
+> - **C** Dust reflects infrared
+> - **D** Dust is hotter than stars
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Synchrotron radiation from a uniform field is polarised up to about
+<span class="xq">8</span> The Sunyaev–Zeldovich effect at low frequency appears as
 
-> [!mcq|c4]
-> - **A** 7%
-> - **B** 70%
-> - **C** 0%
-> - **D** 100% circular
+> [!mcq|c2]
+> - **A** An excess in CMB temperature
+> - **B** A decrement in CMB temperature
+> - **C** A shift in the CMB dipole
+> - **D** A radio burst
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The mean thermal energy in the Sun's core is about
+<span class="xq">10</span> The solar neutrino problem was solved by
 
-> [!mcq|c4]
-> - **A** 2 MeV
-> - **B** 200 keV
-> - **C** 2 keV
-> - **D** 2 eV
+> [!mcq|c2]
+> - **A** A colder solar core
+> - **B** Detector faults
+> - **C** Neutrino oscillations
+> - **D** Neutrinos being absorbed by the Sun
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *type ia supernova*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *interstellar reddening*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -168,19 +168,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why distance and luminosity cannot both be found from flux alone. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how the Doppler effect gives only part of a star's velocity. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the magnitude scale is logarithmic. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain how a "standard candle" gives a distance. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> A star with $M = -4.0$ is seen at $m = 9.3$ behind 3.7 magnitudes of dust extinction. Find its true distance. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *transit duration*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *hot jupiter*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -190,7 +195,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why close-in exoplanets have nearly circular orbits. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain how the transit method finds planets. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -200,19 +205,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the Doppler signal of an Earth twin is so hard to detect. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain how microlensing can reveal a planet. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why combining transits with radial velocities is so powerful. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why the Doppler method gives only a lower limit on the planet's mass. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> A 1.2 $M_\odot$ star wobbles with $K = 120$ m s⁻¹ and period 3.2 days. Find the planet's minimum mass $m_p\sin I$ in Jupiter masses. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about why stars shine.
 
-<span class="xp">(a)</span> Define the term *catalyst*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *thermonuclear reaction*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -222,9 +232,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Show that the Sun could shine for only about 30 million years by gravitational contraction. ($G = 6.67\times10^{-11}$, $M_\odot = 2.0\times10^{30}$ kg, $R_\odot = 7.0\times10^8$ m, $L_\odot = 3.8\times10^{26}$ W.) <span class="xm">[3]</span>
+<span class="xp">(c)</span> Calculate the Sun's rate of mass loss due to its luminosity ($L_\odot = 3.8\times10^{26}$ W). <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Estimate the Kelvin–Helmholtz timescale of a 10 $M_\odot$ star (M = 10 $M_\odot$, R = 6 $R_\odot$, L = 1.00 × 10⁴ $L_\odot$). <span class="xm">[3]</span>
@@ -232,14 +242,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain the shape of the binding energy per nucleon curve. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why classical physics predicts no fusion in the Sun. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Estimate the Kelvin–Helmholtz timescale of a 0.3 $M_\odot$ star (M = 0.3 $M_\odot$, R = 0.3 $R_\odot$, L = 0.0100 $L_\odot$). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *red giant*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *fermi energy*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -249,7 +264,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Describe how a Sun-like star becomes a white dwarf. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Sirius B has $L = 0.025\,L_\odot$ and $T = 25\,000$ K. Find its radius and compare it with Earth's (6400 km). ($L_\odot = 3.8\times10^{26}$ W.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -259,19 +274,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why there is a maximum mass for white dwarfs. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why white dwarfs are hot but faint. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why more massive white dwarfs are smaller. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why a star's core heats up when fusion stops. <span class="xm">[3]</span>
+<span class="xp">(g)</span> Explain how white dwarfs can be used to estimate the ages of stellar populations. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">15</span> This question is about synchrotron radiation and compton scattering.
 
-<span class="xp">(a)</span> Define the term *klein–nishina regime*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *compton scattering*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -281,12 +301,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how ground-based telescopes detect TeV gamma rays. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why synchrotron radiation appears at frequencies about $\gamma^2$ times the gyrofrequency. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a power law of electron energies gives a power-law synchrotron spectrum with $\alpha = (p-1)/2$. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain how the Sunyaev–Zeldovich effect produces a decrement in the CMB at low frequencies. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -296,7 +316,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain how the Sunyaev–Zeldovich effect produces a decrement in the CMB at low frequencies. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain how Faraday rotation measures magnetic fields. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

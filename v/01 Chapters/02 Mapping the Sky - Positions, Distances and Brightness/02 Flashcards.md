@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 2 · Flashcards
 
 > [!lede]
-> 219 flashcards for chapter 2. Rate each card and it comes back when it is due.
+> 250 flashcards for chapter 2. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -200,6 +200,12 @@ Explain how the Doppler effect gives only part of a star's velocity.::The Dopple
 Explain why the colour index measures temperature independently of distance.::A colour index is a difference of two magnitudes, i.e. a ratio of fluxes in two wavebands. Distance dims both by the same factor, so the ratio, and the colour, depends only on the shape of the spectrum, set by temperature (apart from dust reddening).
 Explain why the diffraction limit improves with telescope diameter.::A plane wave from a slightly different direction only looks different across the aperture once the tilt puts a crest at one edge and a trough at the other. A wider aperture needs a smaller tilt for this, so it can separate smaller angles: $\theta \approx 1.22\lambda/D$.
 Explain why distance and luminosity cannot both be found from flux alone.::Flux is $L/4\pi d^2$, one equation with two unknowns. A faint flux could come from a luminous, distant source or a dim, nearby one, so either $L$ (standard candle) or $d$ (parallax) must be known independently.
+Explain why parallax can only measure distances to relatively nearby stars.::Parallax angles shrink as $1/d$. Beyond a few kiloparsecs even the best space astrometry cannot measure such tiny angles accurately, so other methods calibrated on parallax are needed for greater distances.
+Explain why the magnitude scale runs backwards.::Historically the brightest stars were called first magnitude and fainter ones second, third and so on. The modern logarithmic definition keeps this order, so a smaller (or more negative) magnitude means a brighter object.
+Explain how a "standard candle" gives a distance.::A standard candle is an object whose luminosity is known, for example a Cepheid from its period or a type Ia supernova. Measuring its flux and using $F = L/4\pi d^2$, or the distance modulus, gives the distance.
+Explain why the distance ladder needs several rungs.::Each method works only over a limited range of distances. Parallax calibrates nearby stars, which calibrate Cepheids, which calibrate brighter indicators such as type Ia supernovae, so each rung is calibrated by the one below.
+Explain why extinction makes stars look redder as well as fainter.::Dust grains are about the size of visible wavelengths and scatter and absorb blue light more strongly than red. More of the blue light is removed along the line of sight, so the light that reaches us is reddened as well as dimmed.
+Explain why a star's space velocity needs two different measurements.::The radial velocity along the line of sight comes from the Doppler shift of spectral lines. The transverse velocity across the sky comes from proper motion multiplied by distance. Combining them by Pythagoras gives the full space velocity.
 
 ## True or false
 #flashcards/oc/ch02/truefalse
@@ -223,6 +229,16 @@ True or false: The colour index depends on the distance to the star.::False. Dis
 True or false: Hubble's law is the top rung of the distance ladder.::True. $v = H_0d$.
 True or false: Seeing blurs ground-based images to about 1″.::True. Atmospheric turbulence.
 True or false: The Sun's absolute visual magnitude is about +4.8.::True. Apparent −26.7.
+True or false: One parsec is the distance at which 1 AU subtends 1 arcsecond.::True. That is its definition.
+True or false: A magnitude 1 star is fainter than a magnitude 6 star.::False. Smaller magnitude means brighter.
+True or false: Flux is measured in watts per square metre.::True. Power per unit area.
+True or false: Luminosity depends on the observer's distance.::False. Luminosity is intrinsic; flux depends on distance.
+True or false: Absolute magnitude is the apparent magnitude at 10 pc.::True. The standard distance.
+True or false: Redshift of spectral lines shows a star is moving towards us.::False. Redshift means moving away.
+True or false: The Gaia satellite measures parallaxes.::True. For over a billion stars.
+True or false: Extinction affects all wavelengths equally.::False. Blue is affected more.
+True or false: Cepheid variables have a period–luminosity relation.::True. Longer period, more luminous.
+True or false: Bigger telescopes resolve finer detail.::True. Resolution ∝ λ/D.
 
 ## Quick questions
 #flashcards/oc/ch02/mcq
@@ -246,6 +262,14 @@ Which mission measured parallaxes down to about 0.0001″?::Gaia (Launched by ES
 What does the Tully–Fisher relation use to estimate a galaxy's luminosity?::Its rotation speed (Faster-rotating spirals are more luminous.)
 The distance modulus of a star is 15 (no extinction). What is its distance?::10 kpc ($d = 10^{(15+5)/5}$ pc.)
 What is the main limit on resolution for large ground-based telescopes without adaptive optics?::Atmospheric seeing (About 0.5–1″.)
+A star's parallax angle is 0.05 arcseconds. Its distance is::20 pc ($d = 1/p$.)
+A star 5 magnitudes brighter than another is brighter in flux by a factor of::100 (Five magnitudes is defined as ×100.)
+Doubling the distance to a star changes its flux by a factor of::1/4 (Inverse-square law.)
+The distance modulus $m - M$ of a star at 10 pc is::0 ($M$ is defined at 10 pc.)
+Interstellar dust makes distant stars appear::Fainter and redder (Blue light is scattered more.)
+Proper motion measures::The angular motion of a star across the sky (Arcseconds per year.)
+The resolution limit of a 1 m telescope at 500 nm is about::0.13 arcsec ($1.22\lambda/D = 6.1\times10^{-7}$ rad.)
+A star's B − V colour index is large and positive. The star is::Cool and red (Fainter in B than in V.)
 
 ## Cause and effect
 #flashcards/oc/ch02/cause
@@ -259,6 +283,10 @@ What does this lead to: Atmospheric turbulence?::Seeing of about 1″
 What does this lead to: A source receding from us?::Spectral lines are redshifted
 What does this lead to: Echo strength falling as $1/d^4$?::Radar only works in the Solar System
 What does this lead to: Faster-fading Type Ia supernovae?::Lower peak luminosity
+What does this lead to: Earth's orbit around the Sun?::Stellar parallax
+What does this lead to: Dust scattering blue light?::Interstellar reddening
+What does this lead to: Light spreading over a sphere?::Inverse-square law
+What does this lead to: Motion along the line of sight?::Doppler shift of spectral lines
 
 ## Common mistakes
 #flashcards/oc/ch02/mistakes
@@ -270,6 +298,9 @@ What is wrong with: "Absolute magnitude depends on distance."::It is defined at 
 What is wrong with: "Flux and luminosity are the same thing."::Luminosity is total power; flux is power per unit area at the observer.
 What is wrong with: "The Doppler shift gives a star's total speed."::It gives only the line-of-sight component.
 What is wrong with: "Dust makes stars look closer."::It makes them fainter, so they look farther away.
+What is wrong with: "A bigger magnitude means a brighter star."::It means a fainter star.
+What is wrong with: "Parallax works for galaxies."::Their parallax is far too small to measure.
+What is wrong with: "A star's flux tells you its luminosity directly."::You also need its distance.
 
 ## Sequences
 #flashcards/oc/ch02/order

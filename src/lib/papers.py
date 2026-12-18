@@ -1,4 +1,4 @@
-"""Question Bank, 40 past papers with mark schemes, and 50 mini papers. All built from the chapter content and the
+"""Question Bank, 82 past and topic papers with mark schemes, and 50 mini papers. All built from the chapter content and the
 calculation generators, with fixed seeds so every build gives the same papers."""
 import random, re, math
 import numeric
@@ -137,6 +137,23 @@ def qbank(CHS):
             q = numeric.make(n, i, "qb")
             add(topic=q["topic"], type="calc", level=2 if q["marks"] <= 2 else 3, marks=q["marks"], q=f"{q['q']} [{q['marks']}]", options=None, answer=None, ms=_calc_ms(q),
                 guidance=f"Accept answers within 3 % of {q['ans_text']}. ecf from an earlier step. Penalise a missing or wrong unit once per paper.")
+        # more questions, added after the originals so earlier ids (and saved results) keep pointing at the same questions
+        for m in C["mcq"][5:13]:
+            order = list(range(4))
+            r.shuffle(order)
+            opts = [m["opts"][i] for i in order]
+            add(topic=C["meta"].get("short", C["title"]), type="mcq", level=1, marks=1, q=m["q"] + " [1]", options=opts, answer=LET[order.index(m["ans"])], ms=[m["ex"] or m["opts"][m["ans"]]], guidance="")
+        for s in C["short"][5:9]:
+            typ = "explain" if re.match(r"(Explain|Suggest|Discuss|Compare|Evaluate|Describe)", s["q"]) else "short"
+            mk = _marks(s["q"])
+            add(topic=C["meta"].get("short", C["title"]), type=typ, level=2 if mk <= 3 else 3, marks=mk, q=s["q"], options=None, answer=None, ms=s["ms"], guidance=s["g"] or "")
+        for w in C["why"][1:6]:
+            mk, pts = _why_ms(w, min(4, max(2, len(w["kw"]))))
+            add(topic=C["meta"].get("short", C["title"]), type="explain", level=2, marks=mk, q=f"{w['q']} [{mk}]", options=None, answer=None, ms=pts, guidance="Credit any clear wording that makes each point.")
+        for i in range(ncalc, ncalc + 5):
+            q = numeric.make(n, i, "qb")
+            add(topic=q["topic"], type="calc", level=2 if q["marks"] <= 2 else 3, marks=q["marks"], q=f"{q['q']} [{q['marks']}]", options=None, answer=None, ms=_calc_ms(q),
+                guidance=f"Accept answers within 3 % of {q['ans_text']}. ecf from an earlier step. Penalise a missing or wrong unit once per paper.")
     return out
 
 
@@ -235,7 +252,7 @@ def _paper_md(P, code, title, chapters_in, mcqs, sqs, paper_path, ms_path, mins,
     return join(*body, foot), join(*ms, foot), total
 
 
-def build(CHS, TOTAL):
+def build(CHS, TOTAL, PARTS=()):
     P = Pools(CHS)
     chs = sorted(CHS)
     papers, pages = [], {}
@@ -333,14 +350,46 @@ def build(CHS, TOTAL):
             per[n] = per.get(n, 0) + 1
             m += q["marks"]
         minis.append({"n": s, "title": f"Mini Paper {s}", "marks": m, "qs": qs})
+
+    # ---- more papers (built after the minis so every earlier paper keeps its questions)
+    def full_paper(p, code, title, pool_chs, folder, mins, n_mcq, n_sq, target, crumb):
+        pp, mp = f"{folder}/{code} Past Paper.md", f"{folder}/{code} Mark Scheme.md"
+        order = pool_chs[:]
+        random.Random(f"{code}-{p}").shuffle(order)
+        mcq_ch = (order * 10)[:n_mcq]
+        sq_ch = [(order * 10)[(p * 3 + k) % (len(order) * 10)] for k in range(n_sq)]
+        mcqs = [(mcq_for(n, i, f"{code}-{i}"), n) for i, n in enumerate(mcq_ch)]
+        sqs = [(f"This question is about {CHS[n]['title'].lower()}.", _structured(P, n, 10 + k, f"{code}-{k}", target)) for k, n in enumerate(sq_ch)]
+        crumbs = back([["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], ["Past Papers", "Past Papers"], [None, code]])
+        chs_in = sorted(set(mcq_ch + sq_ch))
+        pmd, mmd, tot = _paper_md(P, code, title, chs_in, mcqs, sqs, pp, mp, mins, None, crumbs, None)
+        pages[pp], pages[mp] = pmd, mmd
+        return {"code": code, "paper": pp, "ms": mp, "title": title, "chapter": None, "marks": tot, "chapters": chs_in}
+    for p in range(41 - len(chs), 41):
+        papers.append(full_paper(p, f"PP{p:02d}", f"Past Paper {p} · whole course", chs, "06 Exam Prep/Past Papers", 120, 10, 5, 14, None))
+    # topic papers: two per field, each covering only that field's chapters
+    k = 0
+    for name, a0, b0 in PARTS:
+        fch = [n for n in chs if a0 <= n <= b0]
+        if not fch:
+            continue
+        for v in (1, 2):
+            k += 1
+            code = f"TP{k:02d}"
+            x = full_paper(100 + k, code, f"Topic Paper · {name} {'AB'[v - 1]}", fch, "06 Exam Prep/Topic Papers", 60, 8, 3, 12, None)
+            x["field"] = name
+            papers.append(x)
     return papers, pages, minis
 
 
 def list_block(PAPERS):
     ch = [p for p in PAPERS if p["chapter"]]
-    full = [p for p in PAPERS if not p["chapter"]]
+    full = [p for p in PAPERS if not p["chapter"] and not p.get("field")]
+    topic = [p for p in PAPERS if p.get("field")]
     rows = ["## Full past papers", "| Paper | Marks | Chapters | Mark scheme |", "|---|---|---|---|"]
     rows += [f"| [[{p['paper'][:-3]}\\|{p['code']} · {p['title']}]] | {p['marks']} | {', '.join(map(str, p['chapters']))} | [[{p['ms'][:-3]}\\|Mark scheme]] |" for p in full]
+    rows += ["", "## Topic papers", "One field at a time: an hour each, two per field.", "", "| Paper | Marks | Chapters | Mark scheme |", "|---|---|---|---|"]
+    rows += [f"| [[{p['paper'][:-3]}\\|{p['code']} · {p['title'].replace('Topic Paper · ', '')}]] | {p['marks']} | {', '.join(map(str, p['chapters']))} | [[{p['ms'][:-3]}\\|Mark scheme]] |" for p in topic]
     rows += ["", "## Chapter papers", "| Paper | Marks | Mark scheme |", "|---|---|---|"]
     rows += [f"| [[{p['paper'][:-3]}\\|{p['code']} · {p['title']}]] | {p['marks']} | [[{p['ms'][:-3]}\\|Mark scheme]] |" for p in ch]
     return dv("exam-prep", {"papers": "all"}) + "\n" + "\n".join(rows)

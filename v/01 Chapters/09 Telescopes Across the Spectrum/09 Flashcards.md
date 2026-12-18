@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 9 · Flashcards
 
 > [!lede]
-> 202 flashcards for chapter 9. Rate each card and it comes back when it is due.
+> 233 flashcards for chapter 9. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -183,6 +183,12 @@ Explain why X-rays need grazing-incidence mirrors.::X-ray photons are so energet
 Explain why infrared astronomy is best done from space.::The atmosphere absorbs much of the infrared through water vapour, and the warm atmosphere and telescope glow brightly at about 10 μm, swamping faint sources. In space a cooled telescope avoids both problems.
 Explain why the infrared is used to study star formation and the Galactic Centre.::These regions are buried in dust that absorbs and scatters visible light. Dust extinction falls roughly as $1/\lambda$, so infrared light escapes, and the warm dust itself glows in the infrared.
 Explain how very-high-energy gamma rays can be detected by ground telescopes.::A TeV gamma ray striking the upper atmosphere produces a cascade of electrons, positrons and photons (an air shower). The charged particles move faster than light in air and emit Cherenkov light, a brief blue flash that ground telescopes image to reconstruct the gamma ray's direction and energy.
+Explain why X-ray and gamma-ray astronomy must be done from space.::Earth's atmosphere absorbs high-energy photons high above the ground: the column of air is equivalent to about 10 m of water. Detectors must be carried above the atmosphere on rockets, balloons or satellites.
+Explain how radio interferometry achieves very high resolution.::Signals from widely separated dishes are combined, and their interference pattern behaves like a single telescope as large as the separation. Resolution becomes about $\lambda/B$, and with baselines across continents it reaches milliarcseconds or better.
+Explain why different wavelengths reveal different objects.::Each part of the spectrum is emitted mainly by matter at particular temperatures or by particular processes. Radio shows cold gas and synchrotron sources, infrared shows dust and cool stars, optical shows stars, and X-rays and gamma rays show million-degree gas and high-energy particles.
+Explain why infrared observations can see into dusty star-forming regions.::Dust grains absorb and scatter light with wavelengths comparable to or smaller than their size. Infrared wavelengths are longer than most grains, so they pass through dust clouds that block visible light.
+Explain why a pinhole camera gives poor images of faint objects.::A small pinhole gives a sharp image but lets in very little light, while a larger hole lets in more light but blurs the image. Mirrors and lenses avoid this trade-off by collecting light over a large area and focusing it.
+Explain why neutrino astronomy needs huge detectors.::Neutrinos interact so weakly that almost all pass straight through Earth. Only a tiny fraction interact in any detector, so enormous volumes of water or ice are needed to catch enough events.
 
 ## True or false
 #flashcards/oc/ch09/truefalse
@@ -206,6 +212,16 @@ True or false: Infrared telescopes need cooling.::True. Room temperature glows a
 True or false: Cherenkov light comes from particles faster than light in air.::True. Not faster than $c$ in vacuum.
 True or false: X-ray astronomy began in 1962.::True. Rocket flight; Sco X-1.
 True or false: Silicon CCDs work well at 5 μm.::False. Cut-off near 1 μm.
+True or false: The atmosphere is transparent to most ultraviolet light.::False. Ozone absorbs it.
+True or false: Radio telescopes can observe in daytime.::True. Sunlight barely affects most radio bands.
+True or false: The Event Horizon Telescope is an interferometer.::True. Dishes across Earth.
+True or false: X-rays can be focused by ordinary curved mirrors at normal incidence.::False. Grazing incidence only.
+True or false: Infrared telescopes work best when cold.::True. Less thermal glow.
+True or false: A longer baseline gives finer resolution.::True. $\theta \approx \lambda/B$.
+True or false: Gamma rays are the lowest-energy photons.::False. They are the highest.
+True or false: Cosmic rays are a type of light.::False. They are charged particles.
+True or false: Spherical aberration was a flaw in Hubble's original mirror.::True. Fixed in 1993.
+True or false: Neutrinos from SN 1987A were detected on Earth.::True. About two dozen events.
 
 ## Quick questions
 #flashcards/oc/ch09/mcq
@@ -229,6 +245,14 @@ Infrared penetrates dust better than visible light because::Extinction falls rou
 Silicon CCDs stop working beyond about 1 μm because::Infrared photons have less energy than silicon's band gap (Band gap limit.)
 Who first detected radio waves from space?::Karl Jansky (1931, Bell Labs.)
 Which is NOT a non-electromagnetic messenger?::Ultraviolet light (UV is electromagnetic.)
+Which wavelengths reach the ground through the atmosphere?::Visible light and radio (The two atmospheric windows.)
+An interferometer with baseline $B$ has angular resolution about::$\lambda/B$ (The baseline acts as the aperture.)
+X-ray telescopes use mirrors at grazing incidence because::X-rays pass through or are absorbed by normal mirrors (They only reflect at shallow angles.)
+Infrared telescopes are cooled because::Warm equipment glows in the infrared (Thermal emission swamps faint signals.)
+Radio telescopes need very large dishes because::Radio wavelengths are long, so resolution is poor for small apertures ($\theta \approx \lambda/D$.)
+Gamma-ray telescopes in space detect photons by::Converting them into electron–positron pairs (Pair-production trackers.)
+The submillimetre band is useful for studying::Cold dust and molecular gas (Emission from 10–100 K material.)
+Which messengers besides light carry astrophysical information?::Neutrinos, cosmic rays and gravitational waves (Multi-messenger astronomy.)
 
 ## Cause and effect
 #flashcards/oc/ch09/cause
@@ -242,6 +266,10 @@ What does this lead to: Shallow grazing angles?::X-rays reflect and can be focus
 What does this lead to: Room-temperature telescopes?::Infrared background glow
 What does this lead to: Dust extinction falling with wavelength?::Infrared sees into dusty regions
 What does this lead to: A gamma ray hitting the atmosphere?::An air shower and Cherenkov flash
+What does this lead to: Atmospheric absorption?::X-ray telescopes in space
+What does this lead to: Long radio wavelengths?::Very large dishes and interferometers
+What does this lead to: Thermal glow of warm equipment?::Cooled infrared detectors
+What does this lead to: Weak neutrino interactions?::Kilometre-sized detectors
 
 ## Common mistakes
 #flashcards/oc/ch09/mistakes
@@ -253,6 +281,9 @@ What is wrong with: "Infrared is blocked by ozone."::Infrared is blocked mainly 
 What is wrong with: "Gamma rays are imaged with lenses."::They are imaged with masks or particle tracks.
 What is wrong with: "A smaller pinhole always sharpens the image."::Diffraction sets a limit at $D \sim \sqrt{\lambda F}$.
 What is wrong with: "Cherenkov light means particles exceed $c$."::They exceed the speed of light in air, not $c$.
+What is wrong with: "Radio telescopes detect sound from space."::They detect radio-wavelength light.
+What is wrong with: "X-ray mirrors work like optical mirrors."::X-rays reflect only at grazing angles.
+What is wrong with: "An interferometer collects as much light as a dish the size of its baseline."::It matches the resolution, not the collecting area.
 
 ## Sequences
 #flashcards/oc/ch09/order

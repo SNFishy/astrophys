@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 12
 page: "paper"
 paper: "CH12"
-marks: 62
+marks: 60
 type: "paper"
 markscheme: "12 Mark Scheme"
 chapters: [12]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/12 Why Stars Shine/12 M
 
 > [!paper] CH12 · Introduction to Astrophysics practice paper
 > **Chapter 12: Why Stars Shine**
-> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/12 Why Stars Shine/12 M
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/12 Why Stars Shine/12 Exam Paper.md", "code": "CH12", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 13], [13, 12], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/12 Why Stars Shine/12 Exam Paper.md", "code": "CH12", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 13], [13, 13], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/12 Why Stars Shine/12 Exam Paper.md", "ms": "01 Chapters/12 Why Stars Shine/12 Mark Scheme.md", "code": "CH12", "marks": 62})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/12 Why Stars Shine/12 Exam Paper.md", "ms": "01 Chapters/12 Why Stars Shine/12 Mark Scheme.md", "code": "CH12", "marks": 60})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Helium burning starts at about
+<span class="xq">1</span> The solar neutrino problem was solved by discovering that
 
-> [!mcq|c4]
-> - **A** $10^{10}$ K
-> - **B** $10^6$ K
-> - **C** $10^8$ K
-> - **D** $1.5\times10^7$ K
+> [!mcq|c2]
+> - **A** Detectors were broken
+> - **B** The Sun's core is cooler than thought
+> - **C** Neutrinos change flavour on the way to Earth
+> - **D** Neutrinos are absorbed by the Sun
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> How long could the Sun shine by gravitational contraction?
+<span class="xq">2</span> The CNO cycle uses carbon, nitrogen and oxygen as
 
 > [!mcq|c4]
-> - **A** Forever
-> - **B** About 10 billion years
-> - **C** About 30 million years
-> - **D** About 30 thousand years
+> - **A** Neutrino sources only
+> - **B** Products
+> - **C** Catalysts
+> - **D** Fuel that is consumed
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Protons fuse in the Sun because of
+<span class="xq">4</span> Fusing elements heavier than iron
 
-> [!mcq|c2]
-> - **A** Gravity overcoming the Coulomb force
-> - **B** Their high average energy
-> - **C** Magnetic fields
-> - **D** Quantum tunnelling
+> [!mcq|c4]
+> - **A** Happens in the Sun
+> - **B** Releases the most energy
+> - **C** Releases neutrinos only
+> - **D** Absorbs energy
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Light nuclei have low binding energy per nucleon mainly because of
+<span class="xq">5</span> At what rate does the Sun lose mass by radiation?
 
 > [!mcq|c4]
-> - **A** Gravity
-> - **B** Neutrino emission
-> - **C** Coulomb repulsion
-> - **D** Surface effects
+> - **A** $4\times10^{19}$ kg s⁻¹
+> - **B** $4$ kg s⁻¹
+> - **C** $4\times10^{26}$ kg s⁻¹
+> - **D** $4\times10^9$ kg s⁻¹
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> The CNO cycle uses carbon, nitrogen and oxygen as
+<span class="xq">7</span> How much energy is released when four protons fuse to helium-4?
 
 > [!mcq|c4]
-> - **A** Fuel that is consumed
-> - **B** Neutrino sources only
-> - **C** Catalysts
-> - **D** Products
+> - **A** 7 MeV
+> - **B** 938 MeV
+> - **C** 26.7 MeV
+> - **D** 2.5 keV
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The Coulomb barrier between two protons is about
+<span class="xq">8</span> What fraction of rest-mass energy does hydrogen fusion release?
 
 > [!mcq|c4]
-> - **A** 1 GeV
-> - **B** 1 MeV
-> - **C** 1 keV
-> - **D** 1 eV
+> - **A** 70%
+> - **B** 0.7%
+> - **C** 7%
+> - **D** 0.07%
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> At what rate does the Sun lose mass by radiation?
+<span class="xq">10</span> The Sun converts mass to energy at about
 
-> [!mcq|c4]
-> - **A** $4\times10^9$ kg s⁻¹
-> - **B** $4$ kg s⁻¹
-> - **C** $4\times10^{26}$ kg s⁻¹
-> - **D** $4\times10^{19}$ kg s⁻¹
+> [!mcq|c2]
+> - **A** $4\times10^9$ kg per second
+> - **B** $4\times10^{20}$ kg per second
+> - **C** $4$ kg per second
+> - **D** $4\times10^{3}$ kg per second
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about why stars shine.
 
-<span class="xp">(a)</span> Define the term *binding energy per nucleon*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *mass number*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the CNO cycle dominates in massive stars. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why fusion only produces energy up to iron. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -177,19 +177,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why classical physics predicts no fusion in the Sun. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(f)</span> A 5.3 $M_\odot$ star has $L = 343\,L_\odot$. Estimate its nuclear timescale if 10% of its hydrogen fuses with efficiency 0.007. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why neutrinos are a direct probe of the Sun's core. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about why stars shine.
 
-<span class="xp">(a)</span> Define the term *nucleon*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *triple-alpha process*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -199,7 +194,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how protons in the Sun's core overcome the Coulomb barrier. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why helium burning requires a temperature of about $10^8$ K. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -209,14 +204,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why chemical burning cannot power the Sun. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain how the mass defect relates to binding energy. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
 <span class="xq">13</span> This question is about why stars shine.
 
-<span class="xp">(a)</span> Define the term *nuclear fusion*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *mass defect*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -226,7 +221,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why neutrinos are a direct probe of the Sun's core. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how quantum tunnelling allows fusion in the Sun. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -238,7 +233,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about why stars shine.
 
-<span class="xp">(a)</span> Define the term *mass–energy equivalence*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *proton–proton chain*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -253,12 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why gravitational contraction cannot be the Sun's main energy source. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Explain why the Sun loses mass as it shines. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how fusion makes the Sun's core gradually richer in helium. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

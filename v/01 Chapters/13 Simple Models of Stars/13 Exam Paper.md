@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 13
 page: "paper"
 paper: "CH13"
-marks: 60
+marks: 62
 type: "paper"
 markscheme: "13 Mark Scheme"
 chapters: [13]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Simple Models of Sta
 
 > [!paper] CH13 · Introduction to Astrophysics practice paper
 > **Chapter 13: Simple Models of Stars**
-> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Simple Models of Sta
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/13 Simple Models of Stars/13 Exam Paper.md", "code": "CH13", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 12], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/13 Simple Models of Stars/13 Exam Paper.md", "code": "CH13", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 12], [14, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Simple Models of Stars/13 Exam Paper.md", "ms": "01 Chapters/13 Simple Models of Stars/13 Mark Scheme.md", "code": "CH13", "marks": 60})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Simple Models of Stars/13 Exam Paper.md", "ms": "01 Chapters/13 Simple Models of Stars/13 Mark Scheme.md", "code": "CH13", "marks": 62})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The photon diffusion time from the Sun's centre is about
+<span class="xq">1</span> Hydrostatic equilibrium balances
 
-> [!mcq|c4]
-> - **A** 8 minutes
-> - **B** 50 000 years
-> - **C** 2.3 seconds
-> - **D** 10 billion years
+> [!mcq|c2]
+> - **A** Rotation against magnetism
+> - **B** The pressure gradient against gravity
+> - **C** Fusion against radiation
+> - **D** Convection against conduction
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The ratio $T_\text{eff}/T_c$ for the Sun is about
+<span class="xq">2</span> Estimating central pressure as $GM^2/R^4$ gives the Sun a value of about
 
 > [!mcq|c4]
-> - **A** $10^{-12}$
-> - **B** $0.5$
-> - **C** $10^{-3}$
-> - **D** $10^{-6}$
+> - **A** $10^5$ Pa
+> - **B** $10^{25}$ Pa
+> - **C** $10^{15}$ Pa
+> - **D** $10^{10}$ Pa
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Doubling a main-sequence star's mass multiplies its luminosity (model $L \propto M^3$) by
+<span class="xq">4</span> Stars below about $0.08\,M_\odot$
 
-> [!mcq|c4]
-> - **A** 2
-> - **B** 4
-> - **C** 8
-> - **D** 16
+> [!mcq|c2]
+> - **A** Explode as supernovae
+> - **B** Become black holes
+> - **C** Never get hot enough to fuse hydrogen
+> - **D** Burn helium only
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Massive stars have convective cores because
+<span class="xq">5</span> Convection occurs when
 
 > [!mcq|c2]
-> - **A** They rotate slowly
-> - **B** The CNO cycle concentrates energy release
-> - **C** They have no opacity
-> - **D** They are cooler
+> - **A** Fusion stops
+> - **B** The temperature gradient is too steep for radiation to carry the energy
+> - **C** The star is very cool at the core only
+> - **D** The star is rotating
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> After $N$ random steps of length $\ell$, the typical distance is
+<span class="xq">7</span> The ratio $T_\text{eff}/T_c$ for the Sun is about
 
 > [!mcq|c4]
-> - **A** $\sqrt N\ell$
-> - **B** $N\ell$
-> - **C** $\ell/N$
-> - **D** $N^2\ell$
+> - **A** $10^{-3}$
+> - **B** $10^{-12}$
+> - **C** $10^{-6}$
+> - **D** $0.5$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> In hydrostatic equilibrium, pressure
+<span class="xq">8</span> The virial theorem states
 
 > [!mcq|c4]
-> - **A** Is constant
-> - **B** Decreases outwards
-> - **C** Increases outwards
-> - **D** Is zero at the centre
+> - **A** $K = U$
+> - **B** $2K + U = 0$
+> - **C** $K + U = 0$
+> - **D** $2U + K = 0$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> If $T_c$ is fixed and $T_c \propto M/R$, then
+<span class="xq">10</span> The free-fall time of a self-gravitating cloud scales as
 
 > [!mcq|c4]
-> - **A** $R \propto 1/M$
-> - **B** $R \propto M$
-> - **C** $R$ is constant
-> - **D** $R \propto M^2$
+> - **A** $G\rho$
+> - **B** $1/\sqrt{G\rho}$
+> - **C** $1/(G\rho)$
+> - **D** $\sqrt{G\rho}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *hydrostatic equilibrium*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *radiative diffusion*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,9 +167,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why pressure must decrease outwards in a star. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why the Sun's surface is about 1000 times cooler than its core. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(d)</span> Find the free-fall time of a cloud or star of mean density 1.00 × 10⁹ kg m⁻³. <span class="xm">[2]</span>
@@ -189,7 +189,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *convective envelope*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *radiative zone*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -199,19 +199,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how the simple stellar model predicts $L \propto M^3$ for main-sequence stars. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Show that the root-mean-square distance in a random walk of $N$ steps is $\sqrt N\ell$, and hence estimate the photon diffusion time of the Sun for $\ell = 1$ mm. <span class="xm">[5]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the free-fall time shows that stars must be in equilibrium. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why massive stars have convective cores while the Sun has a convective envelope. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *pressure gradient*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *convective core*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -221,24 +221,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why main-sequence stars have radii roughly proportional to their masses. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the Sun does not collapse under its own gravity. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a star's luminosity is set by radiative diffusion rather than by its fusion rate. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why there is an upper limit to stellar masses. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why massive stars have convective cores while the Sun has a convective envelope. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why photons take so long to escape from the Sun. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *free-fall time*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *convection*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -248,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Show that the root-mean-square distance in a random walk of $N$ steps is $\sqrt N\ell$, and hence estimate the photon diffusion time of the Sun for $\ell = 1$ mm. <span class="xm">[5]</span>
+<span class="xp">(c)</span> Explain how the simple stellar model predicts $L \propto M^3$ for main-sequence stars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -261,6 +261,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(e)</span> The diffusion model gives $L \propto M^3$. By what factor is the luminosity of a 0.5 $M_\odot$ star larger than the Sun's? <span class="xm">[1]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(f)</span> Explain why photons take thousands of years to leave the Sun. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

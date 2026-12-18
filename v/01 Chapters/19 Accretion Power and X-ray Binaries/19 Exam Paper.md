@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 19
 page: "paper"
 paper: "CH19"
-marks: 60
+marks: 59
 type: "paper"
 markscheme: "19 Mark Scheme"
 chapters: [19]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/19 Accretion Power and 
 
 > [!paper] CH19 · Introduction to Astrophysics practice paper
 > **Chapter 19: Accretion Power and X-ray Binaries**
-> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (49 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/19 Accretion Power and 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "code": "CH19", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 13], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "code": "CH19", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 12], [14, 13]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "ms": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Mark Scheme.md", "code": "CH19", "marks": 60})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Exam Paper.md", "ms": "01 Chapters/19 Accretion Power and X-ray Binaries/19 Mark Scheme.md", "code": "CH19", "marks": 59})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Accretion efficiency is roughly
+<span class="xq">1</span> X-ray binary masses above about $3\,M_\odot$ for the compact object indicate
 
 > [!mcq|c4]
-> - **A** $GM/R$
-> - **B** $GM/Rc^2$
-> - **C** $Rc^2/GM$
-> - **D** $0.007$ always
+> - **A** A neutron star
+> - **B** A black hole
+> - **C** A white dwarf
+> - **D** A main-sequence star
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The mass function gives the compact object's mass as
+<span class="xq">2</span> Type I X-ray bursts are caused by
 
-> [!mcq|c4]
-> - **A** An upper limit
-> - **B** A lower limit
-> - **C** The exact value
-> - **D** The companion's mass
+> [!mcq|c2]
+> - **A** Disc instabilities
+> - **B** Thermonuclear flashes on neutron stars
+> - **C** Magnetic reconnection
+> - **D** Black-hole mergers
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The accretion efficiency of a neutron star is about
+<span class="xq">4</span> A mass function above $3M_\odot$ indicates
 
 > [!mcq|c4]
-> - **A** 0.007
-> - **B** $3\times10^{-4}$
-> - **C** 1
-> - **D** 0.1–0.2
+> - **A** A white dwarf
+> - **B** A neutron star
+> - **C** A brown dwarf
+> - **D** A black hole
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> A mass function above $3M_\odot$ indicates
+<span class="xq">5</span> The low/hard state of a black-hole binary is dominated by
 
-> [!mcq|c4]
-> - **A** A black hole
-> - **B** A white dwarf
-> - **C** A brown dwarf
-> - **D** A neutron star
+> [!mcq|c2]
+> - **A** Power-law emission from a hot corona
+> - **B** Thermal disc emission
+> - **C** Radio pulses
+> - **D** Optical starlight
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> The Bondi accretion rate scales with mass as
+<span class="xq">7</span> The Eddington luminosity scales with mass as
 
 > [!mcq|c4]
-> - **A** $M^2$
-> - **B** $M$
+> - **A** $M$
+> - **B** $M^2$
 > - **C** $M^{1/2}$
-> - **D** $M^3$
+> - **D** $M^{-1}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Angular momentum in accretion discs is transported
+<span class="xq">8</span> The Roche lobe is
 
-> [!mcq|c4]
-> - **A** By radiation pressure
-> - **B** Outwards by viscosity
-> - **C** Inwards by viscosity
-> - **D** Not at all
+> [!mcq|c2]
+> - **A** The event horizon
+> - **B** The region within which material is bound to one star of a binary
+> - **C** A type of supernova
+> - **D** The disc's inner edge
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The Eddington luminosity of a $10M_\odot$ black hole is about
+<span class="xq">10</span> The Eddington luminosity scales with mass as
 
 > [!mcq|c4]
-> - **A** $10^{26}$ W
-> - **B** $10^{32}$ W
-> - **C** $10^{28}$ W
-> - **D** $10^{40}$ W
+> - **A** $M^2$
+> - **B** $M$
+> - **C** $1/M$
+> - **D** $M^{3.5}$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about accretion power and x-ray binaries.
 
-<span class="xp">(a)</span> Define the term *corona*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *alpha prescription*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why discs around supermassive black holes are cooler than those around stellar-mass black holes. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain the Eddington limit. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -189,7 +189,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about accretion power and x-ray binaries.
 
-<span class="xp">(a)</span> Define the term *multi-colour blackbody*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *magnetorotational instability*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -199,9 +199,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how type I X-ray bursts reveal neutron stars. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain how X-ray binaries prove that black holes exist. <span class="xm">[4]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(d)</span> An accreting compact object radiates 4.50 × 10³⁰ W from a region of radius 100 km. Estimate the blackbody temperature. <span class="xm">[2]</span>
@@ -214,14 +214,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why accretion onto a neutron star is much more efficient than nuclear fusion. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">13</span> This question is about accretion power and x-ray binaries.
 
-<span class="xp">(a)</span> Define the term *eddington accretion rate*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *magnetospheric radius*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -231,7 +226,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why black holes, which have no surface, still convert accreted mass to radiation efficiently. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the mass function gives a lower limit on the mass of a compact object. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -241,19 +236,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain the origin of the Eddington limit. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why black holes, which have no surface, still convert accreted mass to radiation efficiently. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Find the radius of the innermost stable circular orbit around a non-rotating black hole of 10.0 $M_\odot$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
 <span class="xq">14</span> This question is about accretion power and x-ray binaries.
 
-<span class="xp">(a)</span> Define the term *bondi accretion*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *viscous timescale*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -268,9 +258,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why disc gas needs viscosity to accrete. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why mass transfer happens in close binaries. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> Find the radius of the innermost stable circular orbit around a non-rotating black hole of 4.00 × 10⁶ $M_\odot$. <span class="xm">[2]</span>
@@ -279,6 +269,11 @@ You should spend a maximum of 20 minutes on this section.
 >
 
 <span class="xp">(f)</span> Find the Eddington luminosity of a 1.00 × 10⁶ $M_\odot$ object. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Explain how X-ray binaries prove black holes exist. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >

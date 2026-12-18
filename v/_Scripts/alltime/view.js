@@ -113,7 +113,7 @@ if (typeof dv !== "undefined") {
       const det = chs.map(c => { const r2 = Object.entries(R).filter(([id]) => id.split("-")[0] === String(c)).map(([, r]) => r), gg = r2.reduce((s, r) => s + r.got, 0), oo = r2.reduce((s, r) => s + r.of, 0); return [`Ch ${c} · ${(chapters[c] || {}).title || ""}`, Object.keys(T[c] || {}).length, (chapters[c] || {}).questions || 0, oo ? gg / oo : null, `${(chapters[c] || {}).folder}/${String(c).padStart(2, "0")} Practice Questions`]; });
       B.push({ i: "📝", t: "Chapter Questions", p: "Chapter Questions", d: `book problems · ${rs.length} auto-marked`, tried: done, tot, acc: o ? g / o : null, n: past.filter(e => e.k === "chq").length, last: last(rs.map(r => r.t || 0)), det }); }
     // Exam papers (A-level) and University papers: scores typed in the Redo boxes (_Data/exam-prep.json)
-    for (const [f, i, t, p, d] of [["papers.json", "📝", "Past papers", "Past Papers", "40 papers with mark schemes"]]) {
+    for (const [f, i, t, p, d] of [["papers.json", "📝", "Past papers", "Past Papers", "82 papers with mark schemes"]]) {
       const L = V[f] || [], EP = ep.papers || {};
       const per = L.map(x => { const g = Object.values(EP[x.paper] || {}).filter(y => y && y.t); const sc = g.map(y => { const m = String(y.s || "").match(/(\d+(?:\.\d+)?)\s*(?:\/\s*(\d+))?/); return m ? (m[2] ? m[1] / m[2] : m[1] / 100) : null; }).filter(v => v != null); return { x, n: g.length, best: sc.length ? Math.max(...sc) : null, last: g.length ? Math.max(...g.map(y => y.t)) : null }; });
       const tried = per.filter(r => r.n), sc = tried.map(r => r.best).filter(v => v != null);

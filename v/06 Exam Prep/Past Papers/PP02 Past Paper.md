@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP02"
-marks: 80
+marks: 84
 type: "paper"
 markscheme: "PP02 Mark Scheme"
 chapters: [2, 3, 4, 5, 7, 9, 12, 15, 16, 18, 19, 20, 22, 23, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP02 Mark 
 
 > [!paper] PP02 · Introduction to Astrophysics practice paper
 > **Past Paper 2 · whole course**
-> Time allowed: **2 hours** · Total: **80 marks**
+> Time allowed: **2 hours** · Total: **84 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (70 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (74 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP02 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "code": "PP02", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 11], [14, 14], [15, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "code": "PP02", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 14], [13, 13], [14, 16], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP02 Mark Scheme.md", "code": "PP02", "marks": 80})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP02 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP02 Mark Scheme.md", "code": "PP02", "marks": 84})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Which transition produces Hα?
+<span class="xq">1</span> What does a hot, dense body emit?
 
 > [!mcq|c4]
-> - **A** $n = 3 \to n = 2$
-> - **B** $n = 2 \to n = 1$
-> - **C** $n = 3 \to n = 1$
-> - **D** $n = 4 \to n = 3$
+> - **A** A continuous spectrum
+> - **B** Only emission lines
+> - **C** Only absorption lines
+> - **D** No radiation
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The low/hard state of a black-hole binary is dominated by
+<span class="xq">2</span> In a thin accretion disc, temperature varies with radius as
 
-> [!mcq|c2]
-> - **A** Optical starlight
-> - **B** Thermal disc emission
-> - **C** Power-law emission from a hot corona
-> - **D** Radio pulses
+> [!mcq|c4]
+> - **A** $R^{1/2}$
+> - **B** $R^{-2}$
+> - **C** $R^{-3/4}$
+> - **D** Constant
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The pitch-averaged synchrotron loss rate scales as
+<span class="xq">4</span> The threshold photon energy to make an electron–positron pair near a nucleus is
 
 > [!mcq|c4]
-> - **A** $B^2\gamma^4$
-> - **B** $B\gamma^2$
-> - **C** $B^2\gamma^2$
-> - **D** $B\gamma$
+> - **A** 13.6 eV
+> - **B** 938 MeV
+> - **C** 1.02 MeV
+> - **D** 511 eV
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> How much energy is released when four protons fuse to helium-4?
+<span class="xq">5</span> The first step of the pp chain is slow because it requires
 
 > [!mcq|c4]
-> - **A** 7 MeV
-> - **B** 26.7 MeV
-> - **C** 938 MeV
-> - **D** 2.5 keV
+> - **A** The strong force
+> - **B** The weak interaction
+> - **C** Electromagnetism
+> - **D** Gravity
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Radiation energy density scales with scale factor as
+<span class="xq">7</span> The CMB was released when the Universe was about
 
 > [!mcq|c4]
-> - **A** $a^{-3}$
-> - **B** $a^{-4}$
-> - **C** $a^{-2}$
-> - **D** constant
+> - **A** 3 minutes old
+> - **B** 380 000 years old
+> - **C** 1 billion years old
+> - **D** 1 second old
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> On the asymptotic giant branch a star has
+<span class="xq">8</span> An object of 0.05 $M_\odot$ ends as
 
-> [!mcq|c2]
-> - **A** A neutron star core
-> - **B** Only core hydrogen burning
-> - **C** An iron core
-> - **D** He and H shells around a C–O core
+> [!mcq|c4]
+> - **A** A red giant
+> - **B** A neutron star
+> - **C** A white dwarf
+> - **D** A brown dwarf
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Why can the Event Horizon Telescope resolve a black hole shadow?
+<span class="xq">10</span> How does the tidal force on a body depend on its distance $r$ from the attracting mass?
 
-> [!mcq|c2]
-> - **A** It measures gravitational waves
-> - **B** It uses X-ray mirrors
-> - **C** It is a 10 m optical telescope in space
-> - **D** It links radio telescopes across Earth to make an Earth-sized aperture
+> [!mcq|c4]
+> - **A** $\propto r$
+> - **B** $\propto 1/r$
+> - **C** $\propto 1/r^2$
+> - **D** $\propto 1/r^3$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *altitude*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *apparent magnitude*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -163,12 +163,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the diffraction limit improves with telescope diameter. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how interstellar dust affects distance measurements. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how parallax gives a star's distance. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -185,7 +185,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about planets around other stars.
 
-<span class="xp">(a)</span> Define the term *direct imaging*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *radial velocity method*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -195,7 +195,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Describe three ways in which known exoplanet systems differ from the Solar System, and give one explanation. <span class="xm">[4]</span>
+<span class="xp">(c)</span> A star of mass $1.0\,M_\odot$ shows a radial velocity amplitude of 56 m s⁻¹ with period 4.23 days. Find $m_p\sin I$. ($M_\odot = 1.99\times10^{30}$ kg, $G = 6.67\times10^{-11}$.) <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -210,14 +210,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> A 1.0 $M_\odot$ star wobbles with $K = 130$ m s⁻¹ and period 65 days. Find the planet's minimum mass $m_p\sin I$ in Jupiter masses. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">13</span> This question is about telescopes across the spectrum.
 
-<span class="xp">(a)</span> Define the term *ozone cut-off*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *grazing incidence*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -227,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why infrared astronomy is best done from space. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain how radio interferometry achieves very high resolution. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -242,14 +237,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why interferometers do not replace big single dishes entirely. <span class="xm">[2]</span>
+<span class="xp">(f)</span> Explain why a single radio dish has poor angular resolution. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about galaxies, clusters and dark matter.
 
-<span class="xp">(a)</span> Define the term *hubble time*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *flat rotation curve*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -259,12 +254,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Show how the Tully–Fisher relation follows from simple assumptions. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A spiral galaxy has a flat rotation curve at 200 km s⁻¹ out to 50 kpc. Find the mass within 50 kpc and compare with a stellar mass of $5\times10^{10}M_\odot$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain the origin of the Tully–Fisher relation. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why gravitational lensing is a powerful way to measure mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -274,14 +269,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why gravitational lensing is a powerful way to measure mass. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain how X-ray observations of hot gas give the total mass of a cluster. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">15</span> This question is about active galaxies and supermassive black holes.
 
-<span class="xp">(a)</span> Define the term *black-hole shadow*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *fr ii source*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -291,9 +286,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why tidal disruption events occur only for black holes below about $10^8M_\odot$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how variability limits the size of an emitting region. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> Estimate the angular diameter of the shadow of Sgr A* (mass 4.00 × 10⁶ $M_\odot$, distance 2.53 × 10²⁰ m), in microarcseconds. <span class="xm">[3]</span>
@@ -306,7 +301,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how the Eddington limit gives a minimum mass for a quasar's black hole. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why quasars must be powered by supermassive black holes. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Estimate the angular diameter of the shadow of a $10^9\,M_\odot$ black hole at 100 Mpc (mass 1.00 × 10⁹ $M_\odot$, distance 3.09 × 10²⁴ m), in microarcseconds. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

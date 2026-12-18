@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 12 · Flashcards
 
 > [!lede]
-> 209 flashcards for chapter 12. Rate each card and it comes back when it is due.
+> 240 flashcards for chapter 12. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -190,6 +190,12 @@ Explain why the Sun burns its hydrogen slowly enough to last 10 billion years.::
 Explain why the CNO cycle dominates in massive stars.::The CNO cycle involves nuclei with charges 6–8, so its Coulomb barriers are higher and its rate is extremely temperature-sensitive ($T^{17}$). In the hotter cores of stars above about 1.3 $M_\odot$ it overtakes the pp chain.
 Explain why neutrinos are a direct probe of the Sun's core.::Neutrinos interact so weakly that they escape from the core in about two seconds and travel straight to Earth. Photons are absorbed and re-emitted countless times and take thousands of years or more to escape, so only neutrinos show what the core is doing now.
 Explain why helium burning needs much higher temperatures than hydrogen burning.::Helium nuclei have charge 2, so the Coulomb barrier between them is four times higher than between protons. In addition, two helium nuclei form unstable beryllium-8, so a third must arrive before it decays. Only at about $10^8$ K is the rate high enough.
+Explain why the Sun's core is stable rather than exploding.::If fusion speeds up, the extra energy heats and expands the core. Expansion lowers density and temperature, which slows fusion again. This negative feedback, together with the very slow first pp step, keeps the energy release steady.
+Explain why the core temperature, not just density, controls fusion rates.::Fusion needs nuclei to tunnel through the Coulomb barrier, which needs fast particles. Raising temperature puts many more nuclei in the high-energy tail of the Maxwell–Boltzmann distribution, increasing the reaction rate steeply.
+Explain how fusion makes the Sun's core gradually richer in helium.::Four protons become one helium nucleus in each chain, so the number of particles per unit mass falls and helium builds up. Fewer particles give less pressure, so the core contracts and heats slowly, and the Sun gradually brightens.
+Explain why solar neutrino detectors are deep underground.::Neutrinos interact so rarely that detection rates are tiny, a few events per day in huge tanks. Cosmic rays would swamp the signal at the surface, so detectors are placed in mines where rock shields out everything except neutrinos.
+Explain how the mass defect relates to binding energy.::A nucleus has less mass than its separate protons and neutrons. The missing mass, times $c^2$, is the binding energy: the energy that was released when the nucleus formed and that must be supplied to pull it apart.
+Explain why fusion only produces energy up to iron.::Fusion releases energy only if the product has higher binding energy per nucleon than the reactants. Binding energy per nucleon peaks near iron-56, so fusing iron or heavier nuclei would need energy rather than release it.
 
 ## True or false
 #flashcards/oc/ch12/truefalse
@@ -213,6 +219,16 @@ True or false: Beryllium-8 is stable.::False. It decays almost immediately.
 True or false: Neutrinos carry away about 2% of the Sun's fusion energy.::True. They escape freely.
 True or false: Neutrinos take thousands of years to leave the Sun.::False. About 2 seconds.
 True or false: Neutrino oscillations show neutrinos have mass.::True. Flavour change requires mass.
+True or false: The pp chain needs the weak interaction.::True. To turn a proton into a neutron.
+True or false: The Sun gets most of its energy from the CNO cycle.::False. About 99% from the pp chain.
+True or false: Helium burning produces carbon.::True. Triple-alpha.
+True or false: Neutrinos interact strongly with matter.::False. Extremely weakly.
+True or false: Mass is lost from the Sun as it shines.::True. About 4 million tonnes per second.
+True or false: Higher core temperature makes the CNO cycle more important.::True. Its rate ∝ $T^{17}$.
+True or false: Fusion in the Sun happens throughout its whole volume.::False. Only in the core, inside about 0.25 $R_\odot$.
+True or false: Binding energy per nucleon is about 8 MeV for most nuclei.::True. Except the lightest.
+True or false: Positrons released in fusion annihilate with electrons.::True. Producing gamma rays.
+True or false: The Sun's luminosity has been constant since it formed.::False. It has brightened by about 30%.
 
 ## Quick questions
 #flashcards/oc/ch12/mcq
@@ -236,6 +252,14 @@ Why does fusion beyond iron not power stars?::It absorbs energy (Peak binding en
 The pp chain rate scales roughly as::$T^4$ (Moderate temperature sensitivity.)
 The solar neutrino problem was solved by::Neutrino oscillations (Flavour change.)
 The power density in the Sun's core is about::300 W m⁻³ (Like spaced-out toasters.)
+The Sun converts mass to energy at about::$4\times10^9$ kg per second ($L/c^2$.)
+The Gamow peak is::The narrow energy range where most fusion reactions happen (Boltzmann tail × tunnelling.)
+In the CNO cycle, carbon acts as::A catalyst (It is returned at the end.)
+Which particle is released in the first step of the pp chain besides deuterium?::A positron and a neutrino ($p + p \to d + e^+ + \nu_e$.)
+The triple-alpha process makes::Carbon-12 from three helium-4 nuclei (Via unstable beryllium-8.)
+The solar neutrino problem was solved by discovering that::Neutrinos change flavour on the way to Earth (Oscillations need mass.)
+The mean thermal energy of particles at 15 million K is about::2 keV ($\tfrac32kT$.)
+Fusing elements heavier than iron::Absorbs energy (Beyond the binding-energy peak.)
 
 ## Cause and effect
 #flashcards/oc/ch12/cause
@@ -249,6 +273,10 @@ What does this lead to: Higher Coulomb barriers for heavier nuclei?::Higher igni
 What does this lead to: Steep temperature dependence of the CNO cycle?::Convective cores in massive stars
 What does this lead to: Iron's maximum binding energy?::Fusion stops releasing energy at iron
 What does this lead to: Neutrino oscillations?::Fewer electron neutrinos detected than produced
+What does this lead to: Negative feedback between temperature and fusion rate?::Steady solar luminosity
+What does this lead to: Helium build-up in the core?::Slow brightening of the Sun
+What does this lead to: Binding energy peak at iron?::Fusion chains end at iron
+What does this lead to: Rock shielding in mines?::Neutrino detection without cosmic-ray noise
 
 ## Common mistakes
 #flashcards/oc/ch12/mistakes
@@ -260,6 +288,9 @@ What is wrong with: "The Sun's core is a violent nuclear explosion."::It produce
 What is wrong with: "The CNO cycle uses up carbon."::Carbon is a catalyst.
 What is wrong with: "Helium burning happens at the same temperature as hydrogen burning."::It needs about $10^8$ K.
 What is wrong with: "Neutrinos take as long as photons to escape."::They escape in seconds.
+What is wrong with: "The Sun gets most energy from the CNO cycle."::The pp chain supplies about 99%.
+What is wrong with: "Fusion happens across the whole Sun."::Only in the hot, dense core.
+What is wrong with: "Neutrinos are absorbed by the Sun."::Almost all pass straight out.
 
 ## Sequences
 #flashcards/oc/ch12/order

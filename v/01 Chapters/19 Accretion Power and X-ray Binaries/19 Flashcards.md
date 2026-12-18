@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 19 · Flashcards
 
 > [!lede]
-> 211 flashcards for chapter 19. Rate each card and it comes back when it is due.
+> 242 flashcards for chapter 19. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -192,6 +192,12 @@ Explain how mass transfer starts in a close binary.::Each star is surrounded by 
 Explain how type I X-ray bursts reveal neutron stars.::Accreted hydrogen and helium accumulate on the surface until the base ignites in a thermonuclear flash, releasing energy in about 10 s. The ratio of the persistent accretion energy to burst energy (about 100) matches the ratio of gravitational energy per nucleon on a neutron star (200 MeV) to nuclear energy (a few MeV).
 Explain why the mass function gives a lower limit on the mass of a compact object.::$f(M) = M_1^3\sin^3i/(M_1 + M_2)^2$. Since $\sin i \leq 1$ and $M_2 \geq 0$, $M_1 \geq f(M)$. The actual mass is larger unless the orbit is edge-on and the companion massless.
 Explain how X-ray binaries prove that black holes exist.::In some binaries the visible star's period and velocity amplitude give a mass function above about $3M_\odot$, so the unseen companion is heavier than any neutron star can be. It is compact (rapid X-ray variability) and shows no pulses or surface bursts, so it must be a black hole.
+Explain why accretion is a more efficient power source than fusion.::Matter falling to the surface of a compact object releases gravitational energy $GMm/R$. For a neutron star or black hole this is 10% or more of $mc^2$, compared with 0.7% for hydrogen fusion, because $R$ is so small.
+Explain the Eddington limit.::Radiation from an accreting object pushes on electrons through Thomson scattering, and the electrons drag protons with them. When this outward force equals gravity's pull on the protons, infalling gas is stopped, so steady accretion cannot power much more than this luminosity.
+Explain why accretion discs form.::Gas transferred from a companion has too much angular momentum to fall straight in. It settles into a rotating ring in the orbital plane, then spreads into a disc as internal stresses move angular momentum outwards and mass inwards.
+Explain how X-ray binaries prove black holes exist.::Measuring the companion star's orbital speed and period gives the mass function, a lower limit to the compact object's mass. When this exceeds about $3\,M_\odot$, above the maximum neutron-star mass, and the object is too small and dark to be a star, it must be a black hole.
+Explain why the inner parts of an accretion disc are hottest.::Gas releases more gravitational energy per step closer in, where the potential well is steepest. That energy is radiated from a smaller area, so the temperature rises inwards, reaching millions of kelvin near a compact object.
+Explain why mass transfer happens in close binaries.::When a star expands, for example becoming a giant, it can fill its Roche lobe. Gas at the inner Lagrangian point is then pulled by the companion and flows across, often forming an accretion disc.
 
 ## True or false
 #flashcards/oc/ch19/truefalse
@@ -215,6 +221,16 @@ True or false: The mass function is an upper limit on the compact object's mass.
 True or false: Cygnus X-1 contains a black hole.::True. About $20M_\odot$.
 True or false: Microquasars launch relativistic jets.::True. E.g. SS 433, GRS 1915+105.
 True or false: Isolated black holes are typically very bright from Bondi accretion.::False. The rate is usually tiny.
+True or false: Accretion can release more energy per kilogram than fusion.::True. Up to tens of per cent of $mc^2$.
+True or false: The Eddington limit depends on the opacity of the gas.::True. Thomson scattering for ionised hydrogen.
+True or false: White dwarfs are the most efficient accretors.::False. Their radii are large, giving ~$10^{-4}$ efficiency.
+True or false: Cygnus X-1 contains a black hole.::True. About 21 $M_\odot$.
+True or false: Accretion discs are cooler near the centre.::False. Hotter.
+True or false: Low-mass X-ray binaries transfer mass by Roche lobe overflow.::True. Through the L1 point.
+True or false: High-mass X-ray binaries are often fed by stellar winds.::True. From O or B companions.
+True or false: Spherical accretion is more common than disc accretion in binaries.::False. Angular momentum leads to discs.
+True or false: The mass function gives the exact compact-object mass.::False. It gives a lower limit.
+True or false: Millisecond pulsars can be spun up by accretion.::True. Recycled pulsars.
 
 ## Quick questions
 #flashcards/oc/ch19/mcq
@@ -238,6 +254,14 @@ A mass function above $3M_\odot$ indicates::A black hole (Above the neutron-star
 The low/hard state of a black-hole binary is dominated by::Power-law emission from a hot corona (Comptonisation.)
 Accretion of $10^{15}$ kg s⁻¹ at $\eta = 0.1$ gives::$10^{31}$ W ($\eta\dot mc^2$.)
 The Bondi accretion rate scales with mass as::$M^2$ ($4\pi G^2M^2\rho/c_s^3$.)
+Accretion onto a neutron star releases about::10% of the rest-mass energy ($GM/Rc^2 \approx 0.1$–0.2.)
+The Eddington luminosity is reached when::Radiation pressure on electrons balances gravity on protons ($L_E \approx 1.3\times10^{31}(M/M_\odot)$ W.)
+The Eddington luminosity scales with mass as::$M$ (Linear.)
+Accretion discs around stellar black holes emit mostly::X-rays (Inner disc at ~$10^7$ K.)
+In an accretion disc, matter moves inwards because::Viscosity transfers angular momentum outwards (Friction-like stresses.)
+The Roche lobe is::The region within which material is bound to one star of a binary (Overflowing it transfers mass.)
+X-ray binary masses above about $3\,M_\odot$ for the compact object indicate::A black hole (Above the neutron-star limit.)
+The temperature of an accretion disc::Rises towards its centre ($T \propto r^{-3/4}$.)
 
 ## Cause and effect
 #flashcards/oc/ch19/cause
@@ -251,6 +275,10 @@ What does this lead to: Accreted helium igniting?::Type I X-ray bursts
 What does this lead to: Accreted angular momentum?::Spin-up to millisecond periods
 What does this lead to: Thermal instability in a disc?::Dwarf nova outbursts
 What does this lead to: Mass function above $3M_\odot$?::Identification of a black hole
+What does this lead to: Small radius of a compact object?::High accretion efficiency
+What does this lead to: Radiation pressure on electrons?::Eddington limit
+What does this lead to: Outward transport of angular momentum?::Inflow through an accretion disc
+What does this lead to: A star filling its Roche lobe?::Mass transfer in binaries
 
 ## Common mistakes
 #flashcards/oc/ch19/mistakes
@@ -262,6 +290,9 @@ What is wrong with: "Bigger black holes have hotter discs."::$T \propto M^{-1/4}
 What is wrong with: "The mass function gives the exact mass of the compact object."::It is only a lower limit.
 What is wrong with: "X-ray bursts happen on black holes."::They need a solid neutron-star surface.
 What is wrong with: "Dwarf novae and classical novae are the same thing."::Dwarf novae are disc instabilities; classical novae are surface thermonuclear runaways.
+What is wrong with: "Accretion discs are hottest at their outer edge."::They are hottest near the centre.
+What is wrong with: "The Eddington limit is a limit on mass."::It is a limit on steady luminosity.
+What is wrong with: "Black holes are seen by their own light."::They are seen by the hot gas around them and by companions' orbits.
 
 ## Sequences
 #flashcards/oc/ch19/order

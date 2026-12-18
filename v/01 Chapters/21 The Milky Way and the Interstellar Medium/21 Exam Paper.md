@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 21
 page: "paper"
 paper: "CH21"
-marks: 64
+marks: 60
 type: "paper"
 markscheme: "21 Mark Scheme"
 chapters: [21]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/21 The Milky Way and th
 
 > [!paper] CH21 · Introduction to Astrophysics practice paper
 > **Chapter 21: The Milky Way and the Interstellar Medium**
-> Time allowed: **1 hour 15 minutes** · Total: **64 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (54 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/21 The Milky Way and th
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/21 The Milky Way and the Interstellar Medium/21 Exam Paper.md", "code": "CH21", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 13], [13, 15], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/21 The Milky Way and the Interstellar Medium/21 Exam Paper.md", "code": "CH21", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 13], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/21 The Milky Way and the Interstellar Medium/21 Exam Paper.md", "ms": "01 Chapters/21 The Milky Way and the Interstellar Medium/21 Mark Scheme.md", "code": "CH21", "marks": 64})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/21 The Milky Way and the Interstellar Medium/21 Exam Paper.md", "ms": "01 Chapters/21 The Milky Way and the Interstellar Medium/21 Mark Scheme.md", "code": "CH21", "marks": 60})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Molecular hydrogen in clouds is usually traced by
+<span class="xq">1</span> Elliptical galaxies are described as dynamically
 
 > [!mcq|c4]
-> - **A** The 21 cm line
-> - **B** Hα emission
-> - **C** X-rays
-> - **D** CO emission
+> - **A** Cold
+> - **B** Frozen
+> - **C** Collisional
+> - **D** Hot
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The free-fall time depends on density as
+<span class="xq">2</span> Molecular hydrogen in clouds is usually traced by
 
 > [!mcq|c4]
-> - **A** $\rho^{-2}$
-> - **B** $\rho^{1/2}$
-> - **C** $\rho^{-1/2}$
-> - **D** $\rho$
+> - **A** Hα emission
+> - **B** X-rays
+> - **C** CO emission
+> - **D** The 21 cm line
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Dust extinction in the optical is
+<span class="xq">4</span> The Sun is about how far from the Galactic centre?
 
-> [!mcq|c2]
-> - **A** Independent of wavelength
-> - **B** Stronger at shorter wavelengths
-> - **C** Zero in the Galactic plane
-> - **D** Stronger at longer wavelengths
+> [!mcq|c4]
+> - **A** 80 kpc
+> - **B** 8 kpc
+> - **C** 1 Mpc
+> - **D** 800 pc
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> The Jeans mass is smaller in gas that is
+<span class="xq">5</span> The Salpeter initial mass function means
 
-> [!mcq|c4]
-> - **A** Hot and diffuse
-> - **B** Cold and diffuse
-> - **C** Hot and dense
-> - **D** Cold and dense
+> [!mcq|c2]
+> - **A** High-mass stars are most common
+> - **B** Stars of all masses are equally common
+> - **C** All stars form with one solar mass
+> - **D** Low-mass stars greatly outnumber high-mass stars
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Population II stars are
+<span class="xq">7</span> The Jeans mass is smaller in gas that is
 
 > [!mcq|c4]
-> - **A** Old and metal-poor
-> - **B** Mostly O and B stars
-> - **C** Young and metal-rich
-> - **D** Found only in spiral arms
+> - **A** Cold and dense
+> - **B** Cold and diffuse
+> - **C** Hot and dense
+> - **D** Hot and diffuse
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> If $E(B-V) = 1$, the V-band extinction is about
+<span class="xq">8</span> A galaxy with $\sigma_v = 200$ km s⁻¹ and $R = 10$ kpc has a virial mass of about
 
 > [!mcq|c4]
-> - **A** 31 magnitudes
-> - **B** 3.1 magnitudes
-> - **C** 0.31 magnitudes
-> - **D** 1 magnitude
+> - **A** $10^5M_\odot$
+> - **B** $10^{11}M_\odot$
+> - **C** $10^{15}M_\odot$
+> - **D** $10^7M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The Salpeter initial mass function means
+<span class="xq">10</span> The hot ionised medium has a temperature of about
 
-> [!mcq|c2]
-> - **A** High-mass stars are most common
-> - **B** Low-mass stars greatly outnumber high-mass stars
-> - **C** Stars of all masses are equally common
-> - **D** All stars form with one solar mass
+> [!mcq|c4]
+> - **A** 100 K
+> - **B** $10^6$ K
+> - **C** 10 K
+> - **D** $10^4$ K
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about the milky way and the interstellar medium.
 
-<span class="xp">(a)</span> Define the term *metallicity*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *sagittarius a**. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,7 +167,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how Population I and Population II stars record the history of the Galaxy. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain the different phases of the interstellar medium. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -177,7 +177,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the mass of Sgr A* was measured. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how 21 cm observations give the rotation curve of the Milky Way. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -189,7 +189,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about the milky way and the interstellar medium.
 
-<span class="xp">(a)</span> Define the term *reddening*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *extinction*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -199,12 +199,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Estimate the mass of an elliptical galaxy with velocity dispersion 250 km s⁻¹ and radius 5 kpc. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Estimate the mass of the Galaxy inside the Sun's orbit using $M = v^2r/G$. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why the Galaxy forms stars much more slowly than the free-fall time suggests. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the stars in a galaxy can be treated as a collisionless gas. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -221,7 +221,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about the milky way and the interstellar medium.
 
-<span class="xp">(a)</span> Define the term *velocity dispersion*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *stellar halo*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -231,7 +231,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Calculate the Strömgren radius for an O star emitting $10^{49}$ ionising photons per second into gas of density $10^7$ m⁻³ ($\alpha_B = 2.6\times10^{-19}$ m³ s⁻¹). <span class="xm">[3]</span>
+<span class="xp">(c)</span> The star S2 orbits Sgr A* with period 16 yr and semi-major axis 1000 AU. Find the black hole's mass and explain why it must be a black hole. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -241,19 +241,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the virial theorem lets us weigh an elliptical galaxy. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(f)</span> Explain why we conclude the Milky Way is a disc galaxy, even though we cannot see it from outside. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why we conclude the Milky Way is a disc galaxy, even though we cannot see it from outside. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about the milky way and the interstellar medium.
 
-<span class="xp">(a)</span> Define the term *hot ionised medium*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *metallicity*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -263,9 +258,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> The star S2 orbits Sgr A* with period 16 yr and semi-major axis 1000 AU. Find the black hole's mass and explain why it must be a black hole. <span class="xm">[3]</span>
+<span class="xp">(c)</span> The Sun orbits the Galactic centre at 230 km s⁻¹ at 8.2 kpc. Calculate the orbital period in years. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(d)</span> A star has colour excess $E(B-V) = 0.46$. Find the V-band extinction and by what factor the dust dims the star. Give the dimming factor. <span class="xm">[2]</span>
@@ -278,7 +273,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why dust makes stars appear both fainter and redder. <span class="xm">[2]</span>
+<span class="xp">(f)</span> Explain how we know a supermassive black hole sits at the Galactic centre. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >

@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 22 · Flashcards
 
 > [!lede]
-> 223 flashcards for chapter 22. Rate each card and it comes back when it is due.
+> 254 flashcards for chapter 22. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -204,6 +204,12 @@ Explain why the Bullet Cluster is strong evidence for dark matter.::Two clusters
 Explain why dark matter is thought to be non-baryonic.::Big Bang nucleosynthesis and the CMB fix the density of ordinary (baryonic) matter at about one-sixth of the total matter density measured by dynamics and lensing. Microlensing searches rule out compact baryonic objects as the main component. So most dark matter must be some other kind of particle.
 Explain why Hubble's law suggests the Universe had a beginning.::If velocity is proportional to distance, every galaxy would have been at the same place at a time $d/v = 1/H_0$ ago, about 14 billion years. This is what an expansion from a dense initial state predicts and gives a timescale close to the age of the oldest stars.
 Explain how we know galaxies are arranged in a cosmic web.::Redshift surveys measure the positions and distances of millions of galaxies, producing 3D maps. These show galaxies concentrated in filaments and walls surrounding empty voids, with clusters at intersections. The correlation function quantifies the clustering, and on scales above about 100 Mpc the distribution becomes uniform.
+Explain how rotation curves reveal dark matter.::For stars in circular orbits $v^2 = GM(r)/r$. If most mass were in the visible disc, speeds beyond it would fall as $r^{-1/2}$. Observed speeds stay flat far out, so enclosed mass keeps growing with radius, revealing an unseen halo.
+Explain why galaxy clusters show that dark matter dominates.::Galaxy speeds, hot gas temperatures and gravitational lensing all give cluster masses several times larger than stars plus gas. Without extra unseen mass, the galaxies would fly apart and the gas would escape.
+Explain how Hubble's law shows the Universe is expanding.::Distant galaxies' spectra are redshifted by amounts proportional to their distances. Uniform expansion of space produces exactly this pattern for every observer, so all galaxies recede from each other rather than from a centre.
+Explain why gravitational lensing is a powerful way to weigh galaxies and clusters.::Mass bends light by an amount depending only on the total mass, whatever form it takes. Measuring the distortion and multiple images of background galaxies maps the total mass, including dark matter, without assuming the system is in equilibrium.
+Explain why spiral galaxies are blue and ellipticals are red.::Spirals still contain cold gas and form new stars, including short-lived hot blue stars. Ellipticals used up or lost their gas long ago; only long-lived, cool, red low-mass stars remain.
+Explain why dark matter is thought to be non-baryonic.::Big Bang nucleosynthesis and the CMB fix the density of ordinary matter at about 5% of the critical density, while total matter is about 30%. Most of the matter must therefore be something other than protons and neutrons.
 
 ## True or false
 #flashcards/oc/ch22/truefalse
@@ -227,6 +233,16 @@ True or false: The Bullet Cluster's mass follows its hot gas.::False. It follows
 True or false: Dark matter is mostly brown dwarfs.::False. Microlensing rules this out.
 True or false: Dark matter is about five times more abundant than ordinary matter.::True. About 85% of matter.
 True or false: The Universe is homogeneous on scales above about 100 Mpc.::True. Cosmological principle.
+True or false: The Hubble constant is about 70 km s⁻¹ Mpc⁻¹.::True. Measured values range from 67 to 73.
+True or false: Galaxies recede because they move through space away from a central point.::False. Space itself expands; there is no centre.
+True or false: Spiral galaxy rotation curves fall steeply outside the disc.::False. They stay flat.
+True or false: Ellipticals are rich in cold gas.::False. They contain little.
+True or false: Lensing can produce multiple images of one background galaxy.::True. And Einstein rings.
+True or false: Dark matter emits light at radio wavelengths.::False. It emits no detectable light.
+True or false: Andromeda is approaching the Milky Way.::True. It is gravitationally bound to us.
+True or false: Clusters contain thousands of galaxies.::True. Rich clusters.
+True or false: Ordinary matter is about 5% of the Universe's energy density.::True. Dark matter about 27%.
+True or false: The cosmic web consists of filaments, walls and voids.::True. Large-scale structure.
 
 ## Quick questions
 #flashcards/oc/ch22/mcq
@@ -250,6 +266,14 @@ Microlensing surveys showed that dark matter is not mainly::Compact objects such
 Dark matter must be cold because::Small structures formed early (Slow particles.)
 The galaxy correlation function falls with separation as about::$r^{-1.8}$ ($r_0 \approx 7$ Mpc.)
 Galaxies are arranged on large scales in::A cosmic web of filaments and voids (Redshift surveys.)
+Hubble's law states that::Recession velocity is proportional to distance ($v = H_0d$.)
+With $H_0 = 70$ km s⁻¹ Mpc⁻¹, a galaxy receding at 7000 km s⁻¹ is at::100 Mpc ($d = v/H_0$.)
+Flat rotation curves of spiral galaxies imply::Large amounts of unseen mass in haloes ($M(r) \propto r$.)
+Elliptical galaxies mostly contain::Old stars and little cold gas (Red and dead.)
+Gravitational lensing measures::The total mass of the lens, including dark matter (Light bending.)
+Most of the ordinary matter in a galaxy cluster is in::Hot X-ray-emitting gas (Several times the stellar mass.)
+The Bullet Cluster is evidence that dark matter::Is separate from the hot gas (Lensing mass follows the galaxies.)
+A mass-to-light ratio much greater than 1 in solar units suggests::Dark matter or faint stars (More mass than light.)
 
 ## Cause and effect
 #flashcards/oc/ch22/cause
@@ -263,6 +287,10 @@ What does this lead to: Dark-matter halo?::Flat rotation curves
 What does this lead to: Cluster potential well?::$10^8$ K X-ray gas
 What does this lead to: Mass bending light?::Arcs and Einstein rings
 What does this lead to: Collision of two clusters?::Gas separated from the mass in the Bullet Cluster
+What does this lead to: Unseen mass in haloes?::Flat rotation curves
+What does this lead to: Expansion of space?::Redshift proportional to distance
+What does this lead to: Mass bending light?::Arcs and Einstein rings
+What does this lead to: Gas used up long ago?::Red elliptical galaxies
 
 ## Common mistakes
 #flashcards/oc/ch22/mistakes
@@ -274,6 +302,9 @@ What is wrong with: "Gravitational lensing measures only visible matter."::It me
 What is wrong with: "Dark matter is just cold gas we haven't seen."::Gas would be detected; most dark matter is non-baryonic.
 What is wrong with: "The Universe looks clumpy on every scale."::It is smooth above about 100 Mpc.
 What is wrong with: "$1/H_0$ is exactly the age of the Universe."::It is close but only a scale; the true age depends on the expansion history.
+What is wrong with: "We are at the centre of the expansion."::Every observer sees the same recession.
+What is wrong with: "Dark matter is just dust."::Dust is ordinary matter and emits infrared.
+What is wrong with: "Rotation curves show galaxies have no mass beyond their stars."::They show extra unseen mass.
 
 ## Sequences
 #flashcards/oc/ch22/order

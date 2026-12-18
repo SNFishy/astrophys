@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP14"
-marks: 83
+marks: 80
 type: "paper"
 markscheme: "PP14 Mark Scheme"
 chapters: [3, 6, 7, 9, 10, 11, 12, 13, 17, 19, 20, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP14 Mark 
 
 > [!paper] PP14 · Introduction to Astrophysics practice paper
 > **Past Paper 14 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **80 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (70 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP14 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "code": "PP14", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 14], [14, 11], [15, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "code": "PP14", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 16], [12, 14], [13, 14], [14, 11], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP14 Mark Scheme.md", "code": "PP14", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP14 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP14 Mark Scheme.md", "code": "PP14", "marks": 80})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> What curve does a planet's velocity vector trace in velocity space?
+<span class="xq">1</span> Measuring a binary's period and separation gives
 
 > [!mcq|c4]
-> - **A** A straight line
-> - **B** A parabola
-> - **C** A circle
-> - **D** An ellipse
+> - **A** Their luminosities
+> - **B** The stars' radii
+> - **C** The sum of the two masses
+> - **D** Each mass separately
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The time for light to cross the Sun with no opacity is about
+<span class="xq">2</span> The simple estimate of the Sun's central pressure gives about
 
 > [!mcq|c4]
-> - **A** 1 hour
-> - **B** 2.3 s
-> - **C** 8 min
-> - **D** 50 000 yr
+> - **A** $5\times10^{30}$ Pa
+> - **B** $5\times10^{14}$ Pa
+> - **C** $10^5$ Pa
+> - **D** $5\times10^{8}$ Pa
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -89,13 +89,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> At the same speed, an alpha particle loses energy by ionisation compared with a proton
+<span class="xq">5</span> Ionisation loss rate scales with particle speed as
 
 > [!mcq|c4]
-> - **A** 4 times faster
-> - **B** 4 times slower
-> - **C** 2 times faster
-> - **D** At the same rate
+> - **A** $1/v^2$
+> - **B** independent of $v$
+> - **C** $v^2$
+> - **D** $1/v$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> What is the equilibrium temperature of a planet at 4 AU with zero albedo?
+<span class="xq">7</span> What does the factor 4 in $T_\text{eq} = (F/4\sigma)^{1/4}$ represent?
 
-> [!mcq|c4]
-> - **A** 280 K
-> - **B** 70 K
-> - **C** 140 K
-> - **D** 560 K
+> [!mcq|c2]
+> - **A** Ratio of day to night
+> - **B** Number of planets compared
+> - **C** Ratio of surface area to cross-sectional area
+> - **D** Wien's constant
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> What is the typical binding energy per nucleon?
+<span class="xq">8</span> The CNO cycle dominates in stars
 
-> [!mcq|c4]
-> - **A** About 8 eV
-> - **B** About 8 MeV
-> - **C** About 80 MeV
-> - **D** About 0.8 MeV
+> [!mcq|c2]
+> - **A** Less massive than the Sun
+> - **B** More massive than about 1.3 $M_\odot$
+> - **C** Only during helium burning
+> - **D** Only in white dwarfs
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Alpha Centauri's total mass is about
+<span class="xq">10</span> On the H–R diagram, white dwarfs lie
 
 > [!mcq|c4]
-> - **A** 200 $M_\odot$
-> - **B** 0.2 $M_\odot$
-> - **C** 20 $M_\odot$
-> - **D** 2 $M_\odot$
+> - **A** Bottom right
+> - **B** Top right: cool and luminous
+> - **C** Top left
+> - **D** Bottom left: hot but faint
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about gravity, orbits and kepler's laws.
 
-<span class="xp">(a)</span> Define the term *central force*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *kepler's third law*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Show that the escape speed from the surface of a body is $\sqrt{2GM/R}$ and calculate it for Earth ($M = 6.0\times10^{24}$ kg, $R = 6.4\times10^6$ m). <span class="xm">[3]</span>
+<span class="xp">(c)</span> A moon orbits a planet in a circle of radius $4.0\times10^8$ m with period 27 days. Calculate the planet's mass. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -173,19 +173,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how Kepler's third law can be used to measure the mass of a star or planet. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why an orbit's energy does not depend on its eccentricity. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why in a binary the more massive star moves less. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain how the effective potential classifies orbits. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about the message in a spectrum.
 
-<span class="xp">(a)</span> Define the term *balmer series*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *optically thick*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -195,7 +195,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Calculate the thermal Doppler width of the Hα line in gas at 8000 K. ($m_H = 1.67\times10^{-27}$ kg.) <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the strength of the Balmer lines varies along the spectral sequence, peaking in A stars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -215,14 +215,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(g)</span> Estimate the thermal Doppler width $\Delta\lambda$ of a helium line at 500 nm in gas at 1.00 × 10⁴ K. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">13</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *mean molecular weight*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *stellar thermostat*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -232,7 +227,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the Sun's surface is about 1000 times cooler than its core. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a contracting star heats up rather than cools. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -254,7 +249,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about accretion power and x-ray binaries.
 
-<span class="xp">(a)</span> Define the term *accretion rate*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *x-ray burst*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -291,7 +286,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">15</span> This question is about cosmology and the history of the universe.
 
-<span class="xp">(a)</span> Define the term *horizon problem*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *dark energy*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -301,22 +296,22 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain the horizon problem and how inflation solves it. <span class="xm">[3]</span>
+<span class="xp">(c)</span> The CMB was released at about 3000 K. Calculate the redshift of recombination, given $T_0 = 2.73$ K. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Explain how type Ia supernovae revealed dark energy. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain the Newtonian derivation of the Friedmann equation. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain how Olbers' paradox shows the Universe is not infinite, eternal and static. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why dark energy causes acceleration while matter causes deceleration. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(f)</span> Explain how inflation solves the horizon and flatness problems. <span class="xm">[4]</span>
+<span class="xp">(f)</span> Explain why recombination occurred at about 3000 K rather than at the temperature corresponding to 13.6 eV. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

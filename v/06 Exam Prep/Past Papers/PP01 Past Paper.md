@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP01"
-marks: 84
+marks: 88
 type: "paper"
 markscheme: "PP01 Mark Scheme"
 chapters: [2, 4, 5, 10, 11, 13, 14, 15, 16, 20]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP01 Mark 
 
 > [!paper] PP01 · Introduction to Astrophysics practice paper
 > **Past Paper 1 · whole course**
-> Time allowed: **2 hours** · Total: **84 marks**
+> Time allowed: **2 hours** · Total: **88 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (74 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (78 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP01 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "code": "PP01", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 16], [13, 15], [14, 14], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "code": "PP01", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 16], [13, 14], [14, 16], [15, 17]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP01 Mark Scheme.md", "code": "PP01", "marks": 84})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP01 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP01 Mark Scheme.md", "code": "PP01", "marks": 88})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Second-order Fermi acceleration gains per collision
+<span class="xq">1</span> The gyroradius of a charged particle scales as
 
 > [!mcq|c4]
-> - **A** $\gamma^2$
-> - **B** Nothing
-> - **C** $(V/c)^2$
-> - **D** $V/c$
+> - **A** $pqB$
+> - **B** $q/pB$
+> - **C** $p/qB$
+> - **D** $qB/p$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The free-fall collapse time of an iron core is about
+<span class="xq">2</span> The Crab Nebula is powered by
 
-> [!mcq|c4]
-> - **A** 0.5 s
-> - **B** 30 min
-> - **C** 1 year
-> - **D** 1 day
+> [!mcq|c2]
+> - **A** The spin-down of its central pulsar
+> - **B** Ongoing fusion
+> - **C** Radioactive decay of uranium
+> - **D** A black hole
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,13 +79,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> The virial theorem states
+<span class="xq">4</span> In hydrostatic equilibrium, pressure
 
 > [!mcq|c4]
-> - **A** $2U + K = 0$
-> - **B** $K = U$
-> - **C** $K + U = 0$
-> - **D** $2K + U = 0$
+> - **A** Is zero at the centre
+> - **B** Is constant
+> - **C** Increases outwards
+> - **D** Decreases outwards
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> On an HR diagram temperature conventionally
+<span class="xq">7</span> In a binary, the centre of mass
 
-> [!mcq|c4]
-> - **A** Increases upwards
-> - **B** Increases to the left
-> - **C** Increases to the right
-> - **D** Is not shown
+> [!mcq|c2]
+> - **A** Is always at the heavier star
+> - **B** Moves at constant velocity
+> - **C** Orbits the heavier star
+> - **D** Accelerates towards the lighter star
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> How does the photon number density in blackbody radiation scale with temperature?
+<span class="xq">8</span> Light passes through material of optical depth 2. What fraction emerges?
 
 > [!mcq|c4]
-> - **A** $T^4$
-> - **B** $T^3$
-> - **C** $T$
-> - **D** It is constant
+> - **A** 37 %
+> - **B** 14 %
+> - **C** 50 %
+> - **D** 2 %
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> A white dwarf twice as massive as another is
+<span class="xq">10</span> A white dwarf is supported mainly by
 
-> [!mcq|c2]
-> - **A** Eight times smaller
-> - **B** The same size
-> - **C** Twice as large
-> - **D** Smaller by a factor $2^{1/3}$
+> [!mcq|c4]
+> - **A** Neutron degeneracy pressure
+> - **B** Radiation pressure
+> - **C** Thermal gas pressure
+> - **D** Electron degeneracy pressure
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *transverse velocity*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *colour index*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the colour index measures temperature independently of distance. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the magnitude scale is logarithmic. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -173,19 +173,19 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the Doppler effect gives only part of a star's velocity. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why extinction makes stars look redder as well as fainter. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why Cepheid variables are useful standard candles. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why distance and luminosity cannot both be found from flux alone. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about tides, black holes and gravitational waves.
 
-<span class="xp">(a)</span> Define the term *event horizon*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *chirp*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -195,9 +195,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why black holes do not "suck in" everything around them. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain why there are two tidal bulges on Earth. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(d)</span> Find the Schwarzschild radius of a 1.9 × 10⁹ solar-mass black hole. <span class="xm">[2]</span>
@@ -205,14 +205,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the Roche limit exists. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why spring tides are higher than neap tides. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain why spring tides are higher than neap tides. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why merging neutron stars produced both gravitational waves and light, unlike merging black holes. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(g)</span> Explain how LIGO detects gravitational waves. <span class="xm">[3]</span>
@@ -222,7 +222,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about light, photons and thermal radiation.
 
-<span class="xp">(a)</span> Define the term *boltzmann factor*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *emission-line spectrum*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -232,7 +232,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why photons take thousands of years to escape the Sun even though they travel at the speed of light. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Calculate the wavelength of the photon emitted when hydrogen drops from $n = 4$ to $n = 2$, and name the series. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -259,7 +259,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about the properties of stars.
 
-<span class="xp">(a)</span> Define the term *white dwarf*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *mk classification*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -269,7 +269,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the heavier star in a binary moves more slowly. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how the H–R diagram shows stellar radii. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -279,14 +279,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the main sequence contains most stars. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why eclipsing spectroscopic binaries give the most accurate stellar masses. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">15</span> This question is about white dwarfs and degeneracy.
 
-<span class="xp">(a)</span> Define the term *degeneracy pressure*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *type ia supernova*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -296,17 +296,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why white dwarfs cannot exceed the Chandrasekhar limit. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the Sun will become a white dwarf rather than a neutron star. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Explain why white dwarfs cool very slowly. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain what Chandrasekhar concluded about massive stars. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Explain why white dwarfs are hot but faint. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain how white dwarfs form. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -314,6 +314,11 @@ You should spend a maximum of 20 minutes on this section.
 <span class="xp">(f)</span> Find the mean density of a white dwarf of 0.88 $M_\odot$ and radius 7,300 km. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(g)</span> Explain why white dwarfs cannot have masses above about 1.4 solar masses. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

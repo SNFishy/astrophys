@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 18 · Flashcards
 
 > [!lede]
-> 217 flashcards for chapter 18. Rate each card and it comes back when it is due.
+> 248 flashcards for chapter 18. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -198,6 +198,12 @@ Explain why inverse Compton and synchrotron losses have the same form.::In the e
 Explain why a scattered photon gains about $\gamma^2$ in energy in inverse Compton scattering.::Transforming into the electron's frame boosts the photon's energy by about $\gamma$. In that frame the electron scatters it with little change in energy (Thomson scattering). Transforming back to the lab frame gives a second factor of $\gamma$, so the photon ends with about $\gamma^2$ times its original energy.
 Explain how the Sunyaev–Zeldovich effect produces a decrement in the CMB at low frequencies.::Hot electrons in cluster gas scatter a small fraction ($\sim y$) of CMB photons, increasing their energies. The number of photons is conserved, so photons are moved from low to high frequencies. At frequencies below 218 GHz the CMB intensity falls, by $\Delta T/T = -2y$, and above that there is an excess.
 Explain how ground-based telescopes detect TeV gamma rays.::A TeV gamma ray entering the atmosphere makes an electron–positron pair, starting an electromagnetic shower. The shower particles travel faster than light does in air and emit a brief cone of Cherenkov light, which reaches the ground over a pool about 100 m across, where large mirrors and fast cameras detect it.
+Explain why synchrotron radiation is beamed.::A charge moving close to the speed of light emits most of its radiation into a narrow cone of half-angle about $1/\gamma$ along its velocity. An observer sees a brief pulse each time the cone sweeps past, producing radiation at high harmonics of the gyrofrequency.
+Explain why synchrotron spectra are power laws.::Each electron radiates mainly near a characteristic frequency proportional to $\gamma^2B$. If the electrons have a power-law energy distribution, summing their contributions gives a power-law spectrum whose index depends on the electron index.
+Explain why inverse Compton scattering can turn radio or microwave photons into X-rays.::In the electron's frame the photon arrives with energy boosted by about $\gamma$, scatters, and is boosted again by about $\gamma$ when transformed back. The photon gains energy by roughly $\gamma^2$, so electrons with $\gamma \sim 10^3$–$10^4$ raise microwave photons to X-ray or gamma-ray energies.
+Explain how the minimum-energy argument estimates magnetic fields in radio sources.::The synchrotron luminosity depends on both electron energy and field strength. For a given luminosity, total energy in particles plus field has a minimum when the two are roughly equal, giving an estimate of the field and the least energy the source must contain.
+Explain how the Sunyaev–Zeldovich effect reveals galaxy clusters.::Hot electrons in cluster gas inverse-Compton scatter CMB photons to slightly higher energies. The CMB looks fainter at low frequencies and brighter at high ones in the cluster's direction, and the size of the effect does not fade with redshift, so it finds distant clusters.
+Explain why synchrotron sources become self-absorbed at low frequencies.::The relativistic electrons that emit synchrotron radiation can also absorb it, and absorption grows towards low frequencies. Below a turnover frequency the source is optically thick and its spectrum rises as $\nu^{5/2}$ rather than falling.
 
 ## True or false
 #flashcards/oc/ch18/truefalse
@@ -221,6 +227,16 @@ True or false: Cherenkov light is emitted by particles faster than $c$ in vacuum
 True or false: The 511 keV line comes from positron annihilation.::True. $m_ec^2$.
 True or false: TeV gamma rays can be absorbed by background starlight photons.::True. Photon–photon pair production.
 True or false: Neutral pions decay into two gamma rays.::True. Each 67.5 MeV in rest frame.
+True or false: Synchrotron radiation is thermal radiation.::False. It comes from non-thermal relativistic electrons.
+True or false: The Crab Nebula shines by synchrotron radiation.::True. From radio to gamma rays.
+True or false: Thomson scattering changes the photon's energy significantly.::False. Energy is nearly unchanged at low energy.
+True or false: Higher-energy electrons radiate synchrotron at higher frequencies.::True. $\nu \propto \gamma^2B$.
+True or false: Inverse Compton losses rise with the radiation energy density.::True. Power ∝ $\gamma^2U_{rad}$.
+True or false: Faraday rotation angle increases with wavelength squared.::True. $\Delta\theta = RM\,\lambda^2$.
+True or false: Synchrotron cooling is slower for more energetic electrons.::False. Faster, as $1/\gamma$.
+True or false: Compton scattering transfers energy from photons to electrons.::True. When photons are energetic.
+True or false: Pair production needs photons above about 1 MeV.::True. Twice $m_ec^2$.
+True or false: Synchrotron radiation is used to map magnetic fields in galaxies.::True. Through polarisation.
 
 ## Quick questions
 #flashcards/oc/ch18/mcq
@@ -244,6 +260,14 @@ The threshold photon energy to make an electron–positron pair near a nucleus i
 Synchrotron self-Compton emission comes from::Electrons scattering their own synchrotron photons (SSC.)
 Neutral pion decay produces::Two gamma rays ($\pi^0 \to 2\gamma$.)
 A magnetic field changes a charged particle's::Direction of motion (Force perpendicular to velocity.)
+The gyrofrequency of a non-relativistic electron in field $B$ is::$eB/2\pi m_e$ (Independent of speed.)
+Synchrotron radiation is produced by::Relativistic electrons spiralling in magnetic fields (Beamed emission.)
+Synchrotron radiation is usually::Strongly linearly polarised (Up to ~70%.)
+A power-law electron distribution with index $p$ gives a synchrotron spectrum with index::$(p-1)/2$ ($S \propto \nu^{-(p-1)/2}$.)
+In inverse Compton scattering, photons::Gain energy from fast electrons (Boosted by about $\gamma^2$.)
+The Thomson cross-section is about::$6.65\times10^{-29}$ m² ($\sigma_T$.)
+The Sunyaev–Zeldovich effect is::CMB photons scattered by hot cluster gas (A distortion of the CMB spectrum.)
+Faraday rotation measures::The magnetic field along the line of sight in ionised gas (Rotation ∝ $\lambda^2$.)
 
 ## Cause and effect
 #flashcards/oc/ch18/cause
@@ -257,6 +281,10 @@ What does this lead to: Very high radiation energy density?::Inverse Compton cat
 What does this lead to: Relativistic electrons meeting CMB photons?::X-ray inverse Compton emission
 What does this lead to: Hot gas in a galaxy cluster?::A decrement in the CMB at low frequency
 What does this lead to: Particles faster than light in air?::Cherenkov flashes
+What does this lead to: Relativistic beaming?::High-frequency synchrotron pulses
+What does this lead to: Power-law electron energies?::Power-law synchrotron spectrum
+What does this lead to: Hot cluster electrons scattering the CMB?::Sunyaev–Zeldovich effect
+What does this lead to: Magnetised ionised gas?::Faraday rotation
 
 ## Common mistakes
 #flashcards/oc/ch18/mistakes
@@ -268,6 +296,9 @@ What is wrong with: "Self-absorbed synchrotron gives a $\nu^2$ spectrum like a b
 What is wrong with: "Inverse Compton scattering reduces the photon energy."::It raises it by about $\gamma^2$.
 What is wrong with: "The Thomson cross-section rises with frequency."::It is constant until the Klein–Nishina regime, then falls.
 What is wrong with: "The SZ effect makes clusters brighter at all frequencies."::It gives a decrement below 218 GHz.
+What is wrong with: "Synchrotron light comes from very hot thermal gas."::It comes from relativistic electrons in magnetic fields.
+What is wrong with: "Inverse Compton scattering always lowers photon energies."::Fast electrons raise them.
+What is wrong with: "The SZ effect fades with redshift like surface brightness."::Its strength is nearly redshift-independent.
 
 ## Sequences
 #flashcards/oc/ch18/order

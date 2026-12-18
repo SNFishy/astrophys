@@ -28,19 +28,53 @@ if (typeof dv !== "undefined") {
     let RES = await rj(TR_RES, {}); const R = () => (RES[ID] = RES[ID] || {});
     const chs = [...new Set(T.items.map(x => x.c).filter(x => x != null))].sort((a, b) => a - b);
     if (st.a < chs[0] || st.a > chs[chs.length - 1]) st.a = chs[0]; if (st.b > chs[chs.length - 1] || st.b < chs[0]) st.b = chs[chs.length - 1];
+    // what to practise: everything, one chapter, one subtopic (12.3), or a chapter range
+    const SECS = await rj("_Data/sections.json", {}), CHJ = await rj("_Data/chapters.json", {});
+    if (!st.sel) st.sel = (st.a === chs[0] && st.b === chs[chs.length - 1]) ? "all" : st.a === st.b ? "c" + st.a : "range";
     let round = { n: 0, s: 0 }, cur = null, done = null, view = {};
     const stats = root.createDiv({ cls: "ot-stats" });
-    const bar = root.createDiv({ cls: "ot-panel ot-row" });
+    const bar = root.createDiv({ cls: "ot-panel ot-row tr-topic" });
     const card = root.createDiv({ cls: "ot-panel tr-card" });
-    // chapter range
-    if (chs.length > 1) {
-      bar.createSpan({ cls: "ot-k", text: "Chapters" });
-      const mk = v => { const s = bar.createEl("select", { cls: "dropdown" }); for (const c of chs) s.createEl("option", { text: String(c), value: String(c) }); s.value = String(v); return s; };
-      const sA = mk(st.a); bar.createSpan({ text: "to" }); const sB = mk(st.b);
+    if (chs.length) {
+      const cnt = {}; for (const x of T.items) { if (x.c == null) continue; cnt["c" + x.c] = (cnt["c" + x.c] || 0) + 1; if (x.sec) cnt["s" + x.sec] = (cnt["s" + x.sec] || 0) + 1; }
+      // "Practise 12.3 in a trainer" from the notes: start on that subtopic
+      try { const f = JSON.parse(localStorage.getItem("astro:focus") || "null"); if (f && Date.now() - f.t < 2 * 3600e3 && st.focusT !== f.t && cnt[f.v]) { st.sel = f.v; st.focusT = f.t; keep(); } } catch (e) {}
+      if (st.sel !== "all" && st.sel !== "range" && !cnt[st.sel]) st.sel = "all";
+      const items = [{ v: "all", badge: "All", label: "All chapters", sub: `${T.items.length} questions` }];
+      if (chs.length > 1) items.push({ v: "range", badge: "↔", label: "A range of chapters", sub: "Pick a first and last chapter" });
+      for (const c of chs) {
+        const ss = (SECS[c] || []).filter(([sid]) => cnt["s" + sid]);
+        const whole = { v: "c" + c, badge: String(c), label: `Whole of chapter ${c}`, sub: `${cnt["c" + c] || 0} questions` };
+        items.push(ss.length ? { v: "g" + c, badge: String(c), label: (CHJ[c] || {}).title || "Chapter " + c, sub: `${cnt["c" + c] || 0} questions · ${ss.length} subtopics`, kids: [whole, ...ss.map(([sid, t]) => ({ v: "s" + sid, badge: sid, label: t, sub: `${cnt["s" + sid]} questions` }))] }
+          : Object.assign(whole, { label: (CHJ[c] || {}).title || "Chapter " + c }));
+      }
+      const label = () => { const S = st.sel; if (S === "all") return ["All", "All chapters"]; if (S === "range") return ["↔", `Chapters ${Math.min(st.a, st.b)} to ${Math.max(st.a, st.b)}`];
+        if (S[0] === "c") { const c = Number(S.slice(1)); return [String(c), (CHJ[c] || {}).title || "Chapter " + c]; } const sid = S.slice(1), c = Number(sid.split(".")[0]); return [sid, ((SECS[c] || []).find(x => x[0] === sid) || [0, sid])[1]]; };
+      bar.createSpan({ cls: "ot-k", text: "Topic" });
+      const pill = bar.createEl("button", { cls: "oc-pill tr-pill" }); pill.type = "button";
+      const paintPill = () => { const [n0, t0] = label(); pill.innerHTML = `<i class="oc-pill-n">${trEsc(n0)}</i><span class="oc-pill-t">${trEsc(t0)}</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>`; pill.classList.toggle("is-set", st.sel !== "all"); };
+      paintPill();
+      const rng = bar.createSpan({ cls: "tr-range" });
+      const mk = v => { const s = rng.createEl("select", { cls: "dropdown" }); for (const c of chs) s.createEl("option", { text: String(c), value: String(c) }); s.value = String(v); return s; };
+      const sA = mk(st.a); rng.createSpan({ text: "to" }); const sB = mk(st.b);
+      const showRng = () => { rng.style.display = st.sel === "range" ? "" : "none"; };
       sA.onchange = () => { st.a = Number(sA.value); keep(); next(); }; sB.onchange = () => { st.b = Number(sB.value); keep(); next(); };
+      const choose = v => { st.sel = v; if (v[0] === "c") st.a = st.b = Number(v.slice(1)); keep(); paintPill(); showRng(); next(); };
+      pill.onclick = e => {
+        e.stopPropagation();
+        if (window.OCPick) window.OCPick.open(pill, { title: "Practise a topic", value: st.sel, items }, choose);
+      };
+      sA.addEventListener("change", paintPill); sB.addEventListener("change", paintPill);
+      showRng();
     }
     const skipB = bar.createEl("button", { cls: "ot-btn", text: "Skip ▶" }); skipB.style.marginLeft = "auto"; skipB.onclick = () => next();
-    const pool = () => T.items.filter(x => x.c == null || (x.c >= Math.min(st.a, st.b) && x.c <= Math.max(st.a, st.b)));
+    const pool = () => {
+      const S = st.sel || "all";
+      if (S === "all") return T.items;
+      if (S[0] === "c") { const c = Number(S.slice(1)); return T.items.filter(x => x.c === c); }
+      if (S[0] === "s") { const s = S.slice(1); return T.items.filter(x => x.sec === s); }
+      return T.items.filter(x => x.c == null || (x.c >= Math.min(st.a, st.b) && x.c <= Math.max(st.a, st.b)));
+    };
     const drawStats = () => {
       const P = pool(), r = R(), seen = P.filter(x => r[x.id]);
       stats.innerHTML = `<div class="ot-stat"><b>${seen.length}<small>/${P.length}</small></b><span>tried</span></div><div class="ot-stat"><b>${seen.filter(x => r[x.id].last_s >= 1).length}</b><span>right last time</span></div><div class="ot-stat"><b>${round.n ? Math.round(100 * round.s / round.n) + "%" : "–"}</b><span>this session (${round.n})</span></div>`;
@@ -58,7 +92,7 @@ if (typeof dv !== "undefined") {
       const w = P.map(x => { const y = r[x.id]; return !y ? 2 : y.last_s >= 1 ? (Date.now() - y.last > 4 * 864e5 ? 0.8 : 0.15) : 3; });
       let t = Math.random() * w.reduce((a, b) => a + b, 0); for (let i = 0; i < P.length; i++) { t -= w[i]; if (t <= 0) return P[i]; } return P[P.length - 1];
     };
-    const head = x => `<div class="tr-h">${x.c != null ? `<span class="ot-badge">Chapter ${x.c}</span>` : ""}${x.tag ? `<span class="ot-badge">${trEsc(x.tag)}</span>` : ""}${R()[x.id] ? `<span class="ot-muted">seen ${R()[x.id].n}×</span>` : `<span class="ot-muted">new</span>`}</div>`;
+    const head = x => `<div class="tr-h">${x.c != null ? `<span class="ot-badge">${x.sec ? "Subtopic " + x.sec : "Chapter " + x.c}</span>` : ""}${x.tag ? `<span class="ot-badge">${trEsc(x.tag)}</span>` : ""}${R()[x.id] ? `<span class="ot-muted">seen ${R()[x.id].n}×</span>` : `<span class="ot-muted">new</span>`}</div>`;
     const nextRow = (extra) => `<div class="ot-row">${extra || ""}<button class="ot-btn is-main tr-next" style="margin-left:auto">Next ▶ <small>(Enter)</small></button></div>`;
     const wireNext = () => { const b = card.querySelector(".tr-next"); if (b) { b.onclick = next; setTimeout(() => b.focus(), 0); } };
     const verdict = (s, txt) => `<div class="tr-res ${s >= 1 ? "" : s > 0 ? "is-mid" : "is-bad"}"><b>${s >= 1 ? "✓ Correct" : s > 0 ? "~ Partly right" : "✗ Not quite"}</b>${txt ? `<div class="tr-ex">${txt}</div>` : ""}</div>`;

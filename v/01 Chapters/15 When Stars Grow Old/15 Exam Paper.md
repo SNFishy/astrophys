@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 15
 page: "paper"
 paper: "CH15"
-marks: 62
+marks: 63
 type: "paper"
 markscheme: "15 Mark Scheme"
 chapters: [15]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 When Stars Grow Old/
 
 > [!paper] CH15 · Introduction to Astrophysics practice paper
 > **Chapter 15: When Stars Grow Old**
-> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **63 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (53 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 When Stars Grow Old/
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/15 When Stars Grow Old/15 Exam Paper.md", "code": "CH15", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 14], [13, 13], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/15 When Stars Grow Old/15 Exam Paper.md", "code": "CH15", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 12], [13, 15], [14, 14]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 When Stars Grow Old/15 Exam Paper.md", "ms": "01 Chapters/15 When Stars Grow Old/15 Mark Scheme.md", "code": "CH15", "marks": 62})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 When Stars Grow Old/15 Exam Paper.md", "ms": "01 Chapters/15 When Stars Grow Old/15 Mark Scheme.md", "code": "CH15", "marks": 63})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> The helium flash occurs because the core is
+<span class="xq">1</span> Asymptotic giant branch stars are
 
-> [!mcq|c4]
-> - **A** Made of iron
-> - **B** Too cold
-> - **C** Rotating rapidly
-> - **D** Nearly degenerate
+> [!mcq|c2]
+> - **A** Neutron stars
+> - **B** Main-sequence stars
+> - **C** Protostars
+> - **D** Low- and intermediate-mass stars burning helium and hydrogen in shells
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> The non-relativistic degeneracy boundary follows
+<span class="xq">2</span> Silicon burning in a 25 $M_\odot$ star lasts about
 
 > [!mcq|c4]
-> - **A** $\rho \propto T^3$
-> - **B** $\rho \propto T$
-> - **C** $\rho \propto T^{3/2}$
-> - **D** $\rho \propto T^{5/3}$
+> - **A** A million years
+> - **B** A thousand years
+> - **C** A day
+> - **D** A second
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Silicon burning in a 25 $M_\odot$ star lasts about
+<span class="xq">4</span> Globular clusters are
 
 > [!mcq|c4]
-> - **A** A second
-> - **B** A day
-> - **C** A million years
-> - **D** A thousand years
+> - **A** In spiral arms only
+> - **B** Old, 10–13 Gyr
+> - **C** Very young, a few Myr
+> - **D** Made only of massive stars
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Horizontal branch stars burn
+<span class="xq">5</span> Fusion in a massive star stops at
 
 > [!mcq|c4]
-> - **A** Helium in their cores
-> - **B** Carbon in their cores
-> - **C** Nothing
-> - **D** Hydrogen in their cores
+> - **A** Iron
+> - **B** Carbon
+> - **C** Uranium
+> - **D** Helium
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -123,13 +123,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> When core hydrogen runs out, a Sun-like star
+<span class="xq">8</span> The Hayashi track describes
 
 > [!mcq|c2]
-> - **A** Immediately becomes a white dwarf
-> - **B** Explodes as a supernova
-> - **C** Burns hydrogen in a shell and swells
-> - **D** Shrinks to a brown dwarf
+> - **A** A white dwarf cooling
+> - **B** A supernova
+> - **C** A fully convective protostar contracting
+> - **D** A horizontal branch star
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> The Jeans mass is smaller for
+<span class="xq">10</span> Stars form in
 
 > [!mcq|c4]
-> - **A** Rotating clouds only
-> - **B** Hotter, thinner clouds
-> - **C** Colder, denser clouds
-> - **D** Clouds with no dust
+> - **A** Globular clusters only
+> - **B** Hot ionised gas
+> - **C** Cold, dense molecular clouds
+> - **D** Supernova remnants only
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about when stars grow old.
 
-<span class="xp">(a)</span> Define the term *fragmentation*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *horizontal branch*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,14 +167,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why stars swell into red giants when core hydrogen runs out. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a star's core heats up when its fuel runs out. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why a star's core heats up when its fuel runs out. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain why stars up to about 8 $M_\odot$ can end as white dwarfs below 1.4 $M_\odot$. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(e)</span> Betelgeuse has $L = 1.00 × 10⁵\,L_\odot$ and $T = 3600$ K. Find its radius in AU. <span class="xm">[3]</span>
@@ -184,7 +184,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">12</span> This question is about when stars grow old.
 
-<span class="xp">(a)</span> Define the term *subgiant*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *asymptotic giant branch*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -194,7 +194,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how a cluster's HR diagram reveals its age. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain how cluster H–R diagrams give ages. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -209,14 +209,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why each fuel has a sharp ignition temperature. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
 <span class="xq">13</span> This question is about when stars grow old.
 
-<span class="xp">(a)</span> Define the term *hayashi track*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *iron core*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -226,24 +221,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the later burning stages of a massive star are so short. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Explain why massive stars avoid degeneracy and burn to iron. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why massive stars avoid degeneracy and burn to iron. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why stars much more massive than 100 $M_\odot$ are rare. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the later burning stages of a massive star are so short. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Explain why massive stars evolve faster than low-mass stars. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about when stars grow old.
 
-<span class="xp">(a)</span> Define the term *supergiant*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *degeneracy boundary*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -253,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why low-mass objects become brown dwarfs. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a core follows a line $\rho_c \propto T_c^3/M^2$ as it contracts. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -263,7 +258,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the helium flash happens in low-mass stars. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why a cloud must exceed the Jeans mass to collapse. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

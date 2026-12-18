@@ -23,13 +23,14 @@ if (typeof dv !== "undefined") {
   const sel = (label, opts, v) => { const s = filt.createEl("select", { cls: "dropdown" }); for (const [k, t] of opts) s.createEl("option", { text: t, value: k }); s.value = v; return s; };
   const chs = [...new Set(Q.map(q => q.chapter))].sort((a, b) => a - b);
   filt.createSpan({ cls: "ot-k", text: "Practise" });
-  const sC = sel("ch", [["all", "All chapters"], ...chs.map(c => [String(c), `Ch ${c} · ${(Q.find(q => q.chapter === c) || {}).title || ""}`])], fC);
+  const SECS = await rj("_Data/sections.json", {});
+  const sC = sel("ch", [["all", "All chapters"], ...chs.flatMap(c => [[String(c), `Ch ${c} · ${(Q.find(q => q.chapter === c) || {}).title || ""}`], ...(SECS[c] || []).filter(([s]) => Q.some(q => q.sec === s)).map(([s, t]) => ["s" + s, ` ${s} ${t}`])])], fC);
   const sT = sel("type", [["all", "Any type"], ...Object.entries(QB_TYPES)], fT);
   const sL = sel("lvl", [["all", "Any level"], ["1", "Level 1 · recall"], ["2", "Level 2 · apply"], ["3", "Level 3 · stretch"]], fL);
   const sS = sel("st", [["all", "All questions"], ["new", "Not tried yet"], ["weak", "Dropped marks last time"]], fS);
   const nextB = filt.createEl("button", { cls: "ot-btn is-main", text: "Next question ▶" });
   const card = root.createDiv({ cls: "ot-panel qb-card" });
-  const pool = () => Q.filter(q => (fC === "all" || String(q.chapter) === fC) && (fT === "all" || q.type === fT) && (fL === "all" || String(q.level) === fL)
+  const pool = () => Q.filter(q => (fC === "all" || String(q.chapter) === fC || (fC[0] === "s" && q.sec === fC.slice(1))) && (fT === "all" || q.type === fT) && (fL === "all" || String(q.level) === fL)
     && (fS === "all" || (fS === "new" ? !res[q.id] : res[q.id] && res[q.id].got < res[q.id].marks)));
   const due = r => r.last + [0, 1, 3, 7, 16, 35][Math.min(r.box || 0, 5)] * 864e5;
   const pick = () => {

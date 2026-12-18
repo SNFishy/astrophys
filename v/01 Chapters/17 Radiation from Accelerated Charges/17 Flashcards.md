@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 17 · Flashcards
 
 > [!lede]
-> 202 flashcards for chapter 17. Rate each card and it comes back when it is due.
+> 233 flashcards for chapter 17. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -183,6 +183,12 @@ Explain why hot gas in galaxy clusters stays hot.::The gas is extremely dilute, 
 Explain why a compact H II region is opaque at low radio frequencies.::Free–free absorption, the inverse of bremsstrahlung, has a coefficient proportional to $\nu^{-2}$ at low frequency. Below some frequency the optical depth exceeds 1 and the region radiates like a blackbody with $I_\nu \propto \nu^2$; above it the region is transparent and the spectrum is flat.
 Explain why every emission process must have a matching absorption process.::In thermodynamic equilibrium the radiation must have the Planck spectrum and stay steady, so emission at each frequency must be exactly balanced by absorption through the inverse process (detailed balance). This links emission and absorption coefficients, $\chi_\nu B_\nu = \kappa_\nu/4\pi$.
 Explain how an electromagnetic shower develops.::A very energetic electron radiates bremsstrahlung photons; each photon converts into an electron–positron pair; each of these radiates again. The number of particles roughly doubles each radiation length while energy per particle halves, until the particles are too low in energy to continue.
+Explain why accelerated charges radiate.::A charge's electric field changes when it accelerates, but the change can only spread outwards at the speed of light. A kink forms in the field lines between the old and new field, and this kink travels outwards as an electromagnetic wave carrying energy.
+Explain why thermal bremsstrahlung emissivity depends on density squared.::The radiation comes from electrons being deflected by ions, so the emission rate is proportional to the number of electrons times the number of ions per unit volume. For ionised gas both scale with density, giving $n^2$.
+Explain how X-ray spectra measure the temperature of hot gas.::The thermal bremsstrahlung spectrum is roughly flat up to photon energies near $kT$ and then falls exponentially. Measuring where it cuts off gives $kT$, and so the gas temperature.
+Explain why the radio spectrum of an H II region turns over at low frequencies.::Free–free absorption grows strongly at low frequencies, roughly as $\nu^{-2}$. Below some frequency the region becomes optically thick and its spectrum follows the blackbody Rayleigh–Jeans form, rising as $\nu^2$, while at high frequencies it is thin and nearly flat.
+Explain why a high-energy cosmic ray creates a particle shower in the atmosphere.::A high-energy electron or photon radiates or pair-produces after about one radiation length, splitting its energy between two particles. Each repeats the process, so the number of particles doubles every radiation length until their energies fall below the critical energy.
+Explain why ionisation losses depend on the speed of a particle.::A slow particle spends longer near each atomic electron and gives it a bigger impulse, so it loses more energy per metre. Losses fall as $1/v^2$ at moderate speeds, reaching a minimum near relativistic speeds.
 
 ## True or false
 #flashcards/oc/ch17/truefalse
@@ -206,6 +212,16 @@ True or false: Free–free absorption is strongest at high frequencies.::False. 
 True or false: H II regions are opaque at low radio frequencies.::True. Free–free absorption.
 True or false: Iron lines confirm the temperature of cluster gas.::True. Highly ionised iron.
 True or false: Relativistic electrons lose energy by bremsstrahlung at a rate proportional to their energy.::True. $E/X_0$.
+True or false: A charge moving at constant velocity radiates.::False. It must accelerate.
+True or false: Bremsstrahlung is also called free–free emission.::True. The electron is free before and after.
+True or false: Hot gas in galaxy clusters emits X-rays.::True. Temperatures of $10^7$–$10^8$ K.
+True or false: Protons radiate bremsstrahlung as efficiently as electrons.::False. Their acceleration is $m_p/m_e$ times smaller.
+True or false: Free–free absorption is strongest at high frequencies.::False. It is strongest at low frequencies.
+True or false: Radiated power depends on the square of the acceleration.::True. Larmor formula.
+True or false: Thermal bremsstrahlung has a sharp cut-off near $h\nu \approx kT$.::True. Exponential fall.
+True or false: Particle showers grow without limit.::False. They stop at the critical energy.
+True or false: Radiative transfer describes how intensity changes through matter.::True. Emission and absorption.
+True or false: Bremsstrahlung produces a continuous spectrum.::True. No lines.
 
 ## Quick questions
 #flashcards/oc/ch17/mcq
@@ -229,6 +245,14 @@ The radio spectrum of a compact H II region at low frequency is::$\propto\nu^2$ 
 Ionisation loss is independent of the fast particle's::Mass, at fixed speed (Depends on $z$ and $v$.)
 The radiation length in air is about::370 kg m⁻² (About 300 m at sea level.)
 Dynamical friction is the gravitational analogue of::Ionisation losses (Similar logarithm.)
+The Larmor formula says the power radiated by an accelerated charge is proportional to::$q^2a^2$ ($P = q^2a^2/6\pi\varepsilon_0c^3$.)
+Bremsstrahlung means::Braking radiation from charges deflected by other charges (Free–free emission.)
+Thermal bremsstrahlung emission per unit volume scales with electron density as::$n_e^2$ (Two-body collisions.)
+The X-ray spectrum of hot cluster gas is mostly::Thermal bremsstrahlung ($10^7$–$10^8$ K plasma.)
+Electrons radiate far more than protons in the same field because::Their acceleration is much larger for their small mass ($a = F/m$.)
+Free–free absorption is most important at::Low radio frequencies in dense ionised gas (Absorption ∝ $\nu^{-2}$.)
+Ionisation losses describe a fast particle::Losing energy by knocking electrons out of atoms (Bethe–Bloch.)
+An electromagnetic shower is a cascade of::Bremsstrahlung and pair production (Halving energy each radiation length.)
 
 ## Cause and effect
 #flashcards/oc/ch17/cause
@@ -242,6 +266,10 @@ What does this lead to: Few electrons in the Maxwellian tail?::Exponential cut-o
 What does this lead to: Very low density cluster gas?::Cooling times longer than the age of the Universe
 What does this lead to: Free–free absorption $\propto\nu^{-2}$?::H II regions opaque at low frequency
 What does this lead to: Repeated bremsstrahlung and pair production?::An electromagnetic shower
+What does this lead to: Electron deflected by an ion?::Bremsstrahlung photon
+What does this lead to: Strong free–free absorption at low frequency?::Turnover in H II region radio spectra
+What does this lead to: Hot cluster gas?::X-ray bremsstrahlung
+What does this lead to: Repeated pair production and bremsstrahlung?::Electromagnetic shower
 
 ## Common mistakes
 #flashcards/oc/ch17/mistakes
@@ -253,6 +281,9 @@ What is wrong with: "Bremsstrahlung power is proportional to density."::It is pr
 What is wrong with: "Thermal bremsstrahlung peaks sharply at one frequency."::It is flat with an exponential cut-off.
 What is wrong with: "Cluster gas cools quickly because it is hot."::It is so dilute that cooling takes $\sim10^{11}$ yr.
 What is wrong with: "Free–free absorption matters most at X-ray energies."::It matters most at low radio frequencies.
+What is wrong with: "Any moving charge radiates."::Only accelerating charges radiate.
+What is wrong with: "Bremsstrahlung gives emission lines."::It gives a continuum.
+What is wrong with: "Protons are the main bremsstrahlung emitters."::Electrons, being far lighter, dominate.
 
 ## Sequences
 #flashcards/oc/ch17/order

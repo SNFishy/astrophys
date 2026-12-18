@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 13 · Flashcards
 
 > [!lede]
-> 196 flashcards for chapter 13. Rate each card and it comes back when it is due.
+> 227 flashcards for chapter 13. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -177,6 +177,12 @@ Explain how the simple model leads to $L \propto M^3$.::The radiation energy ins
 Explain why a contracting star heats up rather than cools.::The virial theorem says $2K + U = 0$. As the star contracts, $U$ becomes more negative, releasing energy; half is radiated away and half goes into thermal energy $K$. So contraction raises the temperature, which is how protostars reach ignition.
 Explain why massive stars have convective cores while the Sun has a convective envelope.::In massive stars the CNO cycle is so temperature-sensitive that energy release is concentrated in a tiny core, demanding a steep temperature gradient that radiation cannot carry, so the core convects. In the Sun the outer layers are cool and very opaque, which makes the radiative gradient too steep there, so the envelope convects.
 Explain why the free-fall time shows that stars must be in equilibrium.::Without pressure the Sun would collapse in about half an hour. Yet the Sun has shone steadily for billions of years. So gravity must be almost exactly balanced by pressure at every radius: the Sun is in hydrostatic equilibrium.
+Explain why the Sun does not collapse under its own gravity.::Pressure from hot gas increases towards the centre. At each radius the outward push from the pressure difference balances the inward pull of gravity on the gas above, which is hydrostatic equilibrium.
+Explain why photons take thousands of years to leave the Sun.::Inside the Sun the gas is very opaque, so a photon travels only about a millimetre or less before being absorbed and re-emitted in a random direction. It random-walks outwards, and the number of steps needed grows as $(R/\ell)^2$, giving a diffusion time of tens of thousands of years.
+Explain the virial estimate of a star's central temperature.::For a star in equilibrium the thermal energy is about half the magnitude of the gravitational energy, so $kT \sim GMm_p/R$. Putting in the Sun's mass and radius gives a central temperature of order $10^7$ K.
+Explain why there is an upper limit to stellar masses.::In very massive stars radiation pressure becomes comparable to gravity, approaching the Eddington limit. Their outer layers are only loosely bound and are driven away in strong winds and eruptions, so stars much above about 150 $M_\odot$ cannot form or survive.
+Explain why a lower limit to stellar mass exists.::A low-mass protostar contracts and heats, but its core becomes electron-degenerate before reaching the temperature for hydrogen fusion. Degeneracy pressure halts the contraction, so below about $0.08\,M_\odot$ it never ignites hydrogen and becomes a brown dwarf.
+Explain why massive main-sequence stars have convective cores.::Their CNO-cycle energy generation is very concentrated near the centre because it is so temperature-sensitive. The huge energy flux makes the temperature gradient too steep for radiation alone, so the core convects.
 
 ## True or false
 #flashcards/oc/ch13/truefalse
@@ -200,6 +206,16 @@ True or false: The lowest-mass red dwarfs are fully convective.::True. Convectio
 True or false: Radiation pressure limits the maximum stellar mass.::True. Around 100 $M_\odot$.
 True or false: Betelgeuse is about 10 times the Sun's radius.::False. About 1000 times.
 True or false: The true central pressure of the Sun is lower than the simple estimate.::False. Higher, about $2\times10^{16}$ Pa.
+True or false: Stars are in hydrostatic equilibrium for most of their lives.::True. Otherwise they would change in hours.
+True or false: The Sun's free-fall time is about 30 minutes.::True. $1/\sqrt{G\rho}$ for $\rho \approx 1400$ kg m⁻³.
+True or false: Photons escape from the Sun's core in about 8 minutes.::False. 8 minutes is the Sun–Earth trip.
+True or false: The Sun has a convective outer envelope.::True. The outer ~30% of radius.
+True or false: Brown dwarfs fuse hydrogen steadily.::False. They never sustain hydrogen fusion.
+True or false: More massive main-sequence stars have shorter lives.::True. $t \propto M/L \propto M^{-2.5}$.
+True or false: Main-sequence radius increases with mass.::True. Roughly $R \propto M$.
+True or false: Convection carries energy by moving hot gas.::True. Bulk motion of matter.
+True or false: Opacity measures how easily radiation passes through gas.::False. It measures how strongly the gas blocks radiation.
+True or false: The Sun's central temperature is about 15 million K.::True. Enough for the pp chain.
 
 ## Quick questions
 #flashcards/oc/ch13/mcq
@@ -223,6 +239,14 @@ Massive stars have convective cores because::The CNO cycle concentrates energy r
 The ratio $T_\text{eff}/T_c$ for the Sun is about::$10^{-3}$ ($(\ell/R)^{1/4}$.)
 The mean free path in a star scales as::$R^3/M$ ($1/n\sigma$ with $n \propto M/R^3$.)
 Which is NOT one of the four equations of stellar structure?::Kepler's third law (Kepler is for orbits.)
+The free-fall time of a self-gravitating cloud scales as::$1/\sqrt{G\rho}$ (Denser clouds collapse faster.)
+Hydrostatic equilibrium balances::The pressure gradient against gravity ($dP/dr = -GM\rho/r^2$.)
+Estimating central pressure as $GM^2/R^4$ gives the Sun a value of about::$10^{15}$ Pa (About $10^{15}$ Pa; the real value is ~$2\times10^{16}$.)
+The radiative diffusion time for the Sun is roughly::$10^4$ to $10^5$ years (Photons random-walk out.)
+Convection occurs when::The temperature gradient is too steep for radiation to carry the energy (Schwarzschild criterion.)
+The mass–luminosity relation for main-sequence stars arises mainly because::More massive stars have hotter cores and leak radiation faster ($L \propto M^3$ from diffusion.)
+Stars below about $0.08\,M_\odot$::Never get hot enough to fuse hydrogen (They become brown dwarfs.)
+The central temperature of a main-sequence star scales roughly as::$M/R$ (From the virial theorem.)
 
 ## Cause and effect
 #flashcards/oc/ch13/cause
@@ -236,6 +260,10 @@ What does this lead to: Short mean free path?::Photon diffusion times of tens of
 What does this lead to: Concentrated CNO energy release?::Convective core
 What does this lead to: High opacity in cool outer layers?::Convective envelope
 What does this lead to: Very large stellar mass?::Radiation-pressure instability
+What does this lead to: Pressure gradient in a star?::Support against gravity
+What does this lead to: High opacity of stellar gas?::Slow photon diffusion
+What does this lead to: Steep temperature gradient?::Convection
+What does this lead to: Electron degeneracy in a low-mass protostar?::Brown dwarf that never ignites
 
 ## Common mistakes
 #flashcards/oc/ch13/mistakes
@@ -247,6 +275,9 @@ What is wrong with: "More massive main-sequence stars have hotter cores by large
 What is wrong with: "Random walk distance grows as $N\ell$."::It grows as $\sqrt N\ell$.
 What is wrong with: "The Sun is convective throughout."::Only its outer 30% is.
 What is wrong with: "Mean molecular weight of ionised hydrogen is 1."::It is 0.5.
+What is wrong with: "Light from the Sun's core reaches us in 8 minutes."::It takes thousands of years to diffuse out, then 8 minutes to reach Earth.
+What is wrong with: "More massive stars live longer because they have more fuel."::They burn it far faster and die sooner.
+What is wrong with: "Stars are held up by fusion pushing outwards."::They are held up by gas pressure; fusion keeps the gas hot.
 
 ## Sequences
 #flashcards/oc/ch13/order

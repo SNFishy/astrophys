@@ -20,41 +20,40 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Past 
 ```
 
 > [!ms] PP03 Mark Scheme · Past Paper 3 · whole course
-> Maximum mark **83**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis, interpretation and evaluation.
+> Maximum mark **80**. AO1 = knowledge and understanding, AO2 = application, AO3 = analysis, interpretation and evaluation.
 > **ALLOW** = accept this alternative · **DO NOT ALLOW** = reject · **IGNORE** = neither credit nor penalise · **ecf** = error carried forward · **ORA** = or reverse argument · **/** = alternative wording · **()** = words not needed for the mark.
 
 ## Section A
 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 | B | 1 | AO1.1 | Selection effect. |
-| 2 | A | 1 | AO1.1 | $\sqrt{25}$. |
+| 1 | B | 1 | AO1.1 | A short extra brightening. |
+| 2 | A | 1 | AO1.1 | Area ratio. |
 | 3 | C | 1 | AO1.1 | M_1 + M_2 = a³/P² (AU, yr); = 13³/38²; = 1.52 M_☉ |
-| 4 | A | 1 | AO1.1 | Peak binding energy. |
-| 5 | D | 1 | AO1.1 | $\theta \sim \lambda/B$. |
+| 4 | A | 1 | AO1.1 | No expansion on heating. |
+| 5 | D | 1 | AO1.1 | Multi-messenger astronomy. |
 | 6 | B | 1 | AO1.1 | θ_E = sqrt(4GM/c²)D_LS/D_LD_S; 4GM/c² = 5.91×10¹⁷ m; D_LS/D_LD_S = 3.24×10⁻²⁶ m⁻¹; θ_E = 1.38×10⁻⁴ rad = 28.5″ |
-| 7 | C | 1 | AO1.1 | Lower atmospheric density. |
-| 8 | D | 1 | AO1.1 | Supported by the CMB. |
+| 7 | C | 1 | AO1.1 | Where light escapes. |
+| 8 | D | 1 | AO1.1 | Expansion rate. |
 | 9 | A | 1 | AO1.1 | T = E/k; = 9.4×10³×1.60×10⁻¹⁹/1.38×10⁻²³; T = 1.09×10⁸ K |
-| 10 | A | 1 | AO1.1 | SSC. |
+| 10 | A | 1 | AO1.1 | Same form of loss. |
 
 ### Question 11
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 11 (a) | The uncertainty $\sqrt N$ in a count of $N$ randomly arriving events. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
+| 11 (a) | The mass of the Sun, $M_\odot = 1.99\times10^{30}$ kg, ✓ <br> used as the unit of mass for stars and galaxies. ✓ | 2 | AO1.1 | ALLOW equivalent wording. |
 | 11 (b) | Δ p ≥q hbar/2Δ x ✓ <br> Δ p = 1.05×10⁻³⁴/(2×5.00×10⁻¹¹) = 1.05×10⁻²⁴ kg m s⁻¹ ✓ <br> answer = 1.16 × 10⁶ m s⁻¹ ✓ | 3 | AO2.1 | Accept 1.16 × 10⁶ m s⁻¹ ± 3 %. ecf from earlier parts. |
-| 11 (c) | When a neutron decays into a proton and an electron, the two do not fly apart exactly back to back and do not share a fixed energy. ✓ <br> Which seemed to break conservation of momentum and energy. ✓ <br> An unseen neutral particle carrying the missing momentum and energy restores the conservation laws: the neutrino. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
+| 11 (c) | Between two protons the electric force is about $10^{36}$ times stronger than gravity, but charges come in both signs and pull together into neutral atoms so large bodies carry almost no net charge. ✓ <br> Mass is always positive so gravity from every particle adds up and is never cancelled. ✓ <br> On large scales it is the only force left. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
 | 11 (d) | answer = 7.78 × 10¹¹ m ✓ | 1 | AO2.1 | Accept 7.78 × 10¹¹ m ± 3 %. |
 | 11 (e) | F = GMm/r²; F = 6.67×10⁻¹¹×1.99×10³⁰×1.90×10²⁷/(7.78×10¹¹)² ✓ <br> answer = 4.16 × 10²³ N ✓ | 2 | AO2.1 | Accept 4.16 × 10²³ N ± 3 %. |
-| 11 (f) | If density is roughly constant, $M = \tfrac43\pi R^3\rho$ so $R^3 \propto M$ and $R \propto M^{1/3}$. ✓ <br> Small rocky bodies are not compressed much by their own gravity so their density stays roughly fixed. ✓ | 2 | AO3.1 | Credit equivalent physics. |
-| 11 (g) | F = GMm/r²; F = 6.67×10⁻¹¹×5.97×10²⁴×7.35×10²²/(3.84×10⁸)² ✓ <br> answer = 1.99 × 10²⁰ N ✓ | 2 | AO2.1 | Accept 1.99 × 10²⁰ N ± 3 %. |
+| 11 (f) | Adding mass increases the gravitational squeeze, compressing the interior to higher density. ✓ <br> Degeneracy pressure resists, but the extra compression roughly cancels the extra material. ✓ <br> So the radius stays near a Jupiter radius over a factor of 100 in mass. ✓ | 3 | AO3.1 | Credit equivalent physics. |
 
 ### Question 12
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 12 (a) | Having optical depth much less than 1 ✓ <br> so most light passes through. ✓ | 2 | AO1.1 | ALLOW equivalent wording. |
+| 12 (a) | Emission at all wavelengths, from a hot dense body. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 12 (b) | L = 4π R²σ T⁴ ✓ <br> R = 4.04×10⁹ m; L = 4π(4.04×10⁹)²×5.67×10⁻⁸×2.20×10⁴⁴ ✓ <br> answer = 2.72 × 10³⁰ W ✓ | 3 | AO2.1 | Accept 2.72 × 10³⁰ W ± 3 %. ecf from earlier parts. |
-| 12 (c) | $\Delta E = 13.6(1/4 - 1/16) = 2.55$ eV ✓ <br> $\lambda = 1240/2.55 = 486$ nm ✓ <br> Balmer series (Hβ) ✓ | 3 | AO1.2 | Credit equivalent wording. |
+| 12 (c) | photons are repeatedly absorbed and re-emitted / scattered with a very short mean free path ✓ <br> each step is in a random direction so distance grows only as $\sqrt N\ell$ ✓ <br> escaping $R$ needs $(R/\ell)^2$ steps, giving $t \sim R^2/\ell c \approx 10^4$–$10^5$ yr ✓ | 3 | AO1.2 | Credit equivalent wording. |
 | 12 (d) | E = hc/λ; E = 6.63×10⁻³⁴×3.00×10⁸/7.70×10⁻⁷ = 2.58×10⁻¹⁹ J ✓ <br> answer = 1.61 eV ✓ | 2 | AO2.1 | Accept 1.61 eV ± 3 %. |
 | 12 (e) | P_rad = tfrac13aT⁴; P = 7.57×10⁻¹⁶×(1.10×10⁶)⁴/3 ✓ <br> answer = 3.69 × 10⁸ Pa ✓ | 2 | AO2.1 | Accept 3.69 × 10⁸ Pa ± 3 %. |
 | 12 (f) | E = hc/λ; E = 6.63×10⁻³⁴×3.00×10⁸/2.20×10⁻¹⁰ = 9.03×10⁻¹⁶ J ✓ <br> answer = 5640 eV ✓ | 2 | AO2.1 | Accept 5640 eV ± 3 %. |
@@ -72,10 +71,10 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Past 
 ### Question 14
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 14 (a) | The four coupled equations (hydrostatic equilibrium, mass continuity, energy ✓ <br> generation and energy transport) that determine a star's interior. ✓ | 2 | AO1.1 | ALLOW equivalent wording. |
+| 14 (a) | The temperature at the centre of a star, of order $GM\bar m/kR$. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 14 (b) | t ≈ R²/ell c; = (1.39×10⁹)²/(0.0100×3.00×10⁸) ✓ <br> answer = 2.05 × 10⁴ yr ✓ | 2 | AO2.1 | Accept 2.05 × 10⁴ yr ± 3 %. ecf from earlier parts. |
-| 14 (c) | The core temperature is fixed near $10^7$ K by fusion. ✓ <br> Heat diffuses out slowly, and the surface flux and temperature are set by how much leaks through the opaque interior. ✓ <br> The ratio of temperatures scales as $(\ell/R)^{1/4} \approx (10^{-12})^{1/4} = 10^{-3}$. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
-| 14 (d) | Fusion rates rise steeply with temperature. ✓ <br> If the core were cooler, fusion would slow, the star would contract and heat up. ✓ <br> If hotter, fusion would surge, the star would expand and cool. ✓ <br> So the core settles just above the hydrogen ignition temperature, about $10^7$ K. ✓ | 4 | AO3.1 | Credit equivalent physics. |
+| 14 (c) | Fusion self-regulates: if it produced more energy than leaked out, the core would expand, cool and slow the reactions. ✓ <br> So in a steady state the fusion rate adjusts to match the rate at which radiation diffuses out. ✓ <br> Which depends on the star's mass, size and opacity. ✓ | 3 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
+| 14 (d) | For a star in equilibrium the thermal energy is about half the magnitude of the gravitational energy. ✓ <br> So $kT \sim GMm_p/R$. ✓ <br> Putting in the Sun's mass and radius gives a central temperature of order $10^7$ K. ✓ | 3 | AO3.1 | Credit equivalent physics. |
 | 14 (e) | barρ = 3M/4π R³ = 79.1 kg m⁻³ ✓ <br> P_c ≈ 2GMbarρ/R ✓ <br> answer = 3.90 × 10¹³ Pa ✓ | 3 | AO2.1 | Accept 3.90 × 10¹³ Pa ± 3 %. |
 
 ### Question 15
@@ -83,8 +82,8 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Past 
 |---|---|---|---|---|
 | 15 (a) | A disc in which gas orbits at the circular speed $(GM/R)^{1/2}$. ✓ | 1 | AO1.1 | ALLOW equivalent wording. |
 | 15 (b) | r_L/a ≈ 0.46[q/(1+q)]^(1/3); = 0.46×(0.5/1.5)^(1/3) = 0.319 ✓ <br> answer = 2.26 R_☉ ✓ | 2 | AO2.1 | Accept 2.26 R_☉ ± 3 %. ecf from earlier parts. |
-| 15 (c) | Each star is surrounded by a Roche lobe, the region in which material is gravitationally bound to it in the rotating frame. ✓ <br> When one star expands as it evolves (or the orbit shrinks), it fills its Roche lobe and gas flows through the inner Lagrangian point $L_1$ onto the companion. ✓ | 2 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
-| 15 (d) | $f(M) = M_1^3\sin^3i/(M_1 + M_2)^2$. ✓ <br> Since $\sin i \leq 1$ and $M_2 \geq 0$, $M_1 \geq f(M)$. ✓ <br> The actual mass is larger unless the orbit is edge-on and the companion massless. ✓ | 3 | AO3.1 | Credit equivalent physics. |
+| 15 (c) | Accreted hydrogen and helium accumulate on the surface until the base ignites in a thermonuclear flash, releasing energy in about 10 s. ✓ <br> The ratio of the persistent accretion energy to burst energy (about 100) matches the ratio of gravitational energy per nucleon on a neutron star (200 MeV) to nuclear energy (a few MeV). ✓ | 2 | AO2.2 | Each point needs a clear statement; IGNORE irrelevant material. |
+| 15 (d) | Gas in a Keplerian orbit can only move inwards to a smaller orbit if it loses angular momentum. ✓ <br> Viscous (turbulent) stresses between neighbouring rings transfer angular momentum outwards, letting most of the mass drift inward. ✓ <br> While friction converts orbital energy into heat that is radiated. ✓ | 3 | AO3.1 | Credit equivalent physics. |
 | 15 (e) | r_ISCO = 6GM/c²; = 6×6.67×10⁻¹¹×1.99×10³⁹/9.0×10¹⁶ ✓ <br> answer = 8.86 × 10⁹ km ✓ | 2 | AO2.1 | Accept 8.86 × 10⁹ km ± 3 %. |
 | 15 (f) | The energy released by gas moving from $R$ to $R - dR$ is $\sim GM\dot m\,dR/R^2$, radiated from an area $\sim 4\pi R\,dR$. ✓ <br> The flux per unit area is therefore $\propto GM\dot m/R^3$. ✓ <br> Setting this equal to $\sigma T^4$ gives $T \propto R^{-3/4}$. ✓ | 3 | AO3.1 | Credit equivalent physics. |
 | 15 (g) | r_ISCO = 6GM/c²; = 6×6.67×10⁻¹¹×1.99×10³⁹/9.0×10¹⁶ ✓ <br> answer = 8.86 × 10⁹ km ✓ | 2 | AO2.1 | Accept 8.86 × 10⁹ km ± 3 %. |

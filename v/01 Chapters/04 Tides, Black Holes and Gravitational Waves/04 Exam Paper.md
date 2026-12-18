@@ -41,7 +41,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Tides, Black Holes a
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Exam Paper.md", "code": "CH04", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 12], [13, 13], [14, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/04 Tides, Black Holes and Gravitational Waves/04 Exam Paper.md", "code": "CH04", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 12], [12, 13], [13, 14], [14, 12]]})
 ```
 
 ```dataviewjs
@@ -53,23 +53,23 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/04 Tides, Black Holes and
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> What is the Roche limit for a moon with the same density as its planet?
+<span class="xq">1</span> What heavy elements were seen in the kilonova after GW170817?
 
-> [!mcq|c4]
-> - **A** 2.44 planetary radii
-> - **B** 0.5 planetary radii
-> - **C** 10 planetary radii
-> - **D** 1 planetary radius
+> [!mcq|c2]
+> - **A** r-process elements such as gold and platinum
+> - **B** Iron-peak elements only
+> - **C** Carbon and oxygen only
+> - **D** Only hydrogen and helium
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> How does the tidal force on a body depend on its distance $r$ from the attracting mass?
+<span class="xq">2</span> S0-2 has $a = 1000$ AU and $P = 16$ yr. What central mass does Kepler's third law give?
 
 > [!mcq|c4]
-> - **A** $\propto 1/r^2$
-> - **B** $\propto 1/r^3$
-> - **C** $\propto 1/r$
-> - **D** $\propto r$
+> - **A** About $6\times10^4\,M_\odot$
+> - **B** About $4\times10^6\,M_\odot$
+> - **C** About $1\times10^9\,M_\odot$
+> - **D** About $6\times10^7\,M_\odot$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,23 +83,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> What is the approximate mass of Sagittarius A*?
+<span class="xq">4</span> In a binary, the gravitational-wave frequency is:
 
-> [!mcq|c4]
-> - **A** 4 million solar masses
-> - **B** 4000 solar masses
-> - **C** 4 solar masses
-> - **D** 4 billion solar masses
+> [!mcq|c2]
+> - **A** Twice the orbital frequency
+> - **B** Unrelated to the orbit
+> - **C** Equal to the orbital frequency
+> - **D** Half the orbital frequency
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> S0-2 has $a = 1000$ AU and $P = 16$ yr. What central mass does Kepler's third law give?
+<span class="xq">5</span> The tidal acceleration across a body of size $\Delta r$ at distance $r$ from mass $M$ scales as
 
 > [!mcq|c4]
-> - **A** About $1\times10^9\,M_\odot$
-> - **B** About $6\times10^4\,M_\odot$
-> - **C** About $6\times10^7\,M_\odot$
-> - **D** About $4\times10^6\,M_\odot$
+> - **A** $GM\Delta r/r^2$
+> - **B** $GM/r^2$
+> - **C** $GM/r$
+> - **D** $2GM\Delta r/r^3$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Above roughly what size are rocky bodies spherical?
+<span class="xq">7</span> Why can small moons exist inside the Roche limit?
 
-> [!mcq|c4]
-> - **A** A few metres
-> - **B** A few thousand kilometres
-> - **C** A few kilometres
-> - **D** A few hundred kilometres
+> [!mcq|c2]
+> - **A** They orbit backwards
+> - **B** Tidal forces are zero for them
+> - **C** They are denser than the planet
+> - **D** Material forces hold them together
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> What is the Schwarzschild radius of a 10 solar-mass black hole?
+<span class="xq">8</span> Earth has two high tides a day mainly because
 
-> [!mcq|c4]
-> - **A** 300 km
-> - **B** 30 km
-> - **C** 3000 km
-> - **D** 3 km
+> [!mcq|c2]
+> - **A** Earth's rotation sloshes the oceans
+> - **B** The Moon stretches Earth along the Earth–Moon line
+> - **C** Of winds
+> - **D** The Sun and Moon pull on opposite sides
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about tides, black holes and gravitational waves.
 
-<span class="xp">(a)</span> Define the term *black hole*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *schwarzschild radius*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,24 +167,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how tidal friction makes the Moon recede. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the neutron-star merger GW170817 was so important. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why there is an innermost stable circular orbit around a black hole. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain how stellar orbits prove there is a supermassive black hole at the Galactic centre. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why gravitational-wave strain falls as $1/d$ rather than $1/d^2$. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Explain why large bodies are spherical but small ones are not. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about tides, black holes and gravitational waves.
 
-<span class="xp">(a)</span> Define the term *roche limit*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *kilonova*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -194,12 +194,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the ratio of solar to lunar tides equals the ratio of their densities. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why gravitational-wave strain falls as $1/d$ rather than $1/d^2$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why there are two tidal bulges on Earth. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the Roche limit exists. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -211,7 +211,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about tides, black holes and gravitational waves.
 
-<span class="xp">(a)</span> Define the term *tidal force*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *binary pulsar*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -221,7 +221,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why large bodies are spherical but small ones are not. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why Sgr A* must be a black hole. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -231,14 +231,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how the mass of Sgr A* is measured. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why a black hole's tidal forces are gentler at the horizon of a very massive black hole. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about tides, black holes and gravitational waves.
 
-<span class="xp">(a)</span> Define the term *schwarzschild radius*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *apsidal precession*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -248,7 +248,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why Sgr A* must be a black hole. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Explain why the Moon dominates Earth's tides despite the Sun's stronger pull. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -258,9 +258,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why the neutron-star merger GW170817 was so important. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why tides are caused by differences in gravity rather than gravity itself. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 > [!pagefoot]

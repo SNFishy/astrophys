@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Cause and Effect
 
 > [!lede]
-> What does this lead to? · 240 in the pool · Understanding
+> What does this lead to? · 336 in the pool · Understanding
 
 > [!about]- How this page works
 > Match each cause to what it leads to. The wrong options are real effects from the same chapter.

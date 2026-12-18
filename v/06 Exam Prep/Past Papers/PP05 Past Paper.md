@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP05"
-marks: 84
+marks: 83
 type: "paper"
 markscheme: "PP05 Mark Scheme"
 chapters: [1, 2, 6, 8, 13, 17, 19, 21, 22, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP05 Mark 
 
 > [!paper] PP05 · Introduction to Astrophysics practice paper
 > **Past Paper 5 · whole course**
-> Time allowed: **2 hours** · Total: **84 marks**
+> Time allowed: **2 hours** · Total: **83 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (74 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP05 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "code": "PP05", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 14], [14, 15], [15, 16]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "code": "PP05", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 15], [12, 14], [13, 14], [14, 15], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP05 Mark Scheme.md", "code": "PP05", "marks": 84})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP05 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP05 Mark Scheme.md", "code": "PP05", "marks": 83})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> A grating with 500 lines per mm sends 600 nm light (first order) at
+<span class="xq">1</span> Adding sky background to a measurement
 
 > [!mcq|c4]
-> - **A** 11.5°
-> - **B** 17.5°
-> - **C** 36.9°
-> - **D** 0.3°
+> - **A** Raises the S/N
+> - **B** Lowers the S/N
+> - **C** Leaves the S/N unchanged
+> - **D** Removes Poisson noise
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> Which wavelength–diameter combination gives the finest resolution?
+<span class="xq">2</span> What does interstellar dust do to starlight?
 
-> [!mcq|c4]
-> - **A** 500 nm with a 1 m mirror
-> - **B** 21 cm with a 100 m dish
-> - **C** 500 nm with a 10 m mirror
-> - **D** 1 mm with a 10 m dish
+> [!mcq|c2]
+> - **A** Brightens and blues it
+> - **B** Only dims it equally at all wavelengths
+> - **C** Dims and reddens it
+> - **D** Has no effect in the visible
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> A contracting protostar
+<span class="xq">4</span> The mean free path in a star scales as
 
-> [!mcq|c2]
-> - **A** Heats up
-> - **B** Cools down
-> - **C** Stays at constant temperature
-> - **D** Loses all its thermal energy
+> [!mcq|c4]
+> - **A** $R^3/M$
+> - **B** $M/R^3$
+> - **C** $R/M$
+> - **D** $M^2$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> Thermal bremsstrahlung power scales with temperature as
+<span class="xq">5</span> The radiation pattern of a slowly moving accelerated charge is
 
 > [!mcq|c4]
-> - **A** $T^{1/2}$
-> - **B** $T^{-1/2}$
-> - **C** $T$
-> - **D** $T^4$
+> - **A** $\sin^2\theta$
+> - **B** Isotropic
+> - **C** $1/\theta$
+> - **D** $\cos^2\theta$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Which force binds protons and neutrons into nuclei?
+<span class="xq">7</span> Which force holds quarks together inside a proton?
 
 > [!mcq|c4]
-> - **A** Electromagnetism
-> - **B** The strong nuclear force
-> - **C** The weak nuclear force
-> - **D** Gravity
+> - **A** Gravity
+> - **B** The strong force
+> - **C** The weak force
+> - **D** Electromagnetism
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> Elliptical galaxies are described as dynamically
+<span class="xq">8</span> The Sun orbits the Galactic centre in about
 
 > [!mcq|c4]
-> - **A** Collisional
-> - **B** Frozen
-> - **C** Hot
-> - **D** Cold
+> - **A** 2 million years
+> - **B** 10 billion years
+> - **C** 230 million years
+> - **D** 1 year
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> For a flat universe, the luminosity distance is
+<span class="xq">10</span> The first acoustic peak in the CMB indicates the Universe is
 
 > [!mcq|c4]
-> - **A** $D_C/(1 + z)$
-> - **B** $D_C$
-> - **C** $(1 + z)^2D_C$
-> - **D** $(1 + z)D_C$
+> - **A** Closed
+> - **B** Open
+> - **C** Rotating
+> - **D** Flat
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *right ascension*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *flux*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Two stars have the same luminosity. Star A has apparent magnitude 3 and star B has apparent magnitude 8. Find the ratio of their distances. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A Cepheid in a distant galaxy has apparent magnitude 24.0. Its period implies absolute magnitude −4.0. Find the distance, ignoring extinction. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -173,9 +173,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain how parallax gives a star's distance. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why we need several different distance methods. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xp">(f)</span> A star at 2.6 pc has proper motion 2.4″ per year and radial velocity -58 km s⁻¹. Find its space velocity. <span class="xm">[3]</span>
@@ -183,9 +183,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
+<span class="xp">(g)</span> A star of absolute magnitude 1.9 has apparent magnitude 7.0. Ignoring extinction, how far away is it? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
 <span class="xq">12</span> This question is about planets of the solar system.
 
-<span class="xp">(a)</span> Define the term *zonal winds*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *adiabatic lapse rate*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -195,12 +200,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Calculate the thermal speed of N₂ at 288 K and comment on whether Earth can retain it. ($m_{N_2} = 28m_p$, $m_p = 1.67\times10^{-27}$ kg, $v_\text{esc} = 11.2$ km s⁻¹.) <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the inner planets of the Solar System are rocky while the outer planets are giants. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why the Moon is geologically dead but Earth is active. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why giant planets have strong magnetic fields. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -212,7 +217,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">13</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *energy generation equation*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *brown dwarf*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -222,7 +227,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how the simple model leads to $L \propto M^3$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why massive main-sequence stars have convective cores. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -244,7 +249,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about radiation from accelerated charges.
 
-<span class="xp">(a)</span> Define the term *radiation field*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *einstein coefficients*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -254,7 +259,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why radiation from an accelerated charge is zero along the direction of acceleration. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a thermal bremsstrahlung spectrum is flat at low frequencies and cuts off at $h\nu \approx kT$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -264,9 +269,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Explain why hot gas in galaxy clusters stays hot. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain how X-ray observations of thermal bremsstrahlung reveal the properties of hot cluster gas. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(f)</span> An electron is accelerated at 2.10 × 10²¹ m s⁻². Find the power it radiates (Larmor formula). <span class="xm">[2]</span>
@@ -274,14 +279,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(g)</span> An electron is accelerated at 2.10 × 10²⁰ m s⁻². Find the power it radiates (Larmor formula). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
 <span class="xq">15</span> This question is about galaxies, clusters and dark matter.
 
-<span class="xp">(a)</span> Define the term *lenticular galaxy*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *microlensing*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -291,12 +291,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the Bullet Cluster is regarded as strong evidence for dark matter. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A galaxy has redshift $z = 0.03$. Find its recession velocity, distance and the Hubble time ($H_0 = 70$ km s⁻¹ Mpc⁻¹). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain how the distance ladder works. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why dark matter is thought to be non-baryonic. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -306,9 +306,9 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(f)</span> Explain how we know galaxies are arranged in a cosmic web. <span class="xm">[3]</span>
+<span class="xp">(f)</span> Explain why galaxy clusters show that dark matter dominates. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 > [!pagefoot]

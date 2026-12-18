@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 5 · Flashcards
 
 > [!lede]
-> 215 flashcards for chapter 5. Rate each card and it comes back when it is due.
+> 246 flashcards for chapter 5. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -196,6 +196,12 @@ Explain how the Stefan–Boltzmann law lets you find a star's radius.::Luminosit
 Explain why radiation pressure matters in the most massive stars.::Radiation pressure rises as $T^4$, while gas pressure rises only as $nT$. In very hot, massive stars the radiation pressure becomes comparable to or larger than gas pressure, so it helps support the star and can drive strong winds, limiting how massive stars can be.
 Explain why the boundaries between parts of the electromagnetic spectrum are arbitrary.::All the bands are the same kind of wave differing only in wavelength. The names radio, infrared, X-ray and so on reflect the different technologies and detectors humans use, not any sharp physical change.
 Explain how a photon can be absorbed by an atom only at certain wavelengths but by a hot dense gas at all wavelengths.::An isolated atom can only absorb photons whose energy matches a jump between two of its discrete levels. In a dense, hot gas, atoms are ionised and collide constantly, so free electrons and broadened levels can absorb and emit at any energy, giving a continuous spectrum.
+Explain why hotter stars look bluer.::By Wien's law the peak of the blackbody spectrum moves to shorter wavelengths as temperature rises. A hot star emits relatively more blue light than red, so it looks blue, while a cool star peaks in the red or infrared.
+Explain how emission lines are produced.::Electrons in atoms can only have certain energy levels. When an electron drops from a higher level to a lower one it emits a photon whose energy equals the difference, so a hot, thin gas emits light only at particular wavelengths.
+Explain why absorption lines appear in a star's spectrum.::The cooler outer layers of the star lie in front of the hotter, denser layers that emit a continuous spectrum. Atoms in the outer layers absorb photons with exactly the energies of their transitions, removing light at those wavelengths.
+Explain what optical depth measures.::Optical depth $\tau$ measures how opaque a layer is: the intensity of a beam falls as $e^{-\tau}$. When $\tau \ll 1$ the gas is transparent; when $\tau \gg 1$ it is opaque, and we see only to a depth where $\tau \approx 1$.
+Explain why a star's luminosity rises steeply with temperature.::Each square metre of a blackbody emits $\sigma T^4$, so luminosity $L = 4\pi R^2\sigma T^4$. A modest rise in temperature gives a large rise in power: doubling $T$ multiplies $L$ by 16 for the same radius.
+Explain why light is described as both a wave and a particle.::Interference and diffraction show light behaves as a wave with a wavelength. The photoelectric effect and photon counting show it arrives in packets of energy $hf$. Both descriptions are needed to explain all its behaviour.
 
 ## True or false
 #flashcards/oc/ch05/truefalse
@@ -219,6 +225,16 @@ True or false: A visible photon has an energy of a few eV.::True. 1.8–3.1 eV.
 True or false: Planck curves for different temperatures cross each other.::False. Hotter is higher at every wavelength.
 True or false: Accelerating charges radiate electromagnetic waves.::True. From Maxwell's equations.
 True or false: Each degree of freedom holds $\tfrac12kT$ on average.::True. Equipartition.
+True or false: A blackbody absorbs all radiation falling on it.::True. That is the definition.
+True or false: The Sun is a perfect blackbody.::False. It is close, but absorption lines change its spectrum.
+True or false: Photons of higher frequency carry more energy.::True. $E = hf$.
+True or false: Wien's law gives the total power of a blackbody.::False. It gives the peak wavelength.
+True or false: A thin hot gas gives an emission-line spectrum.::True. Kirchhoff's second law.
+True or false: Opaque gas has optical depth much less than 1.::False. Opaque means $\tau \gg 1$.
+True or false: The speed of light in a vacuum depends on its wavelength.::False. All wavelengths travel at $c$.
+True or false: Radio waves are photons too.::True. With very low energies.
+True or false: A gas in thermal equilibrium has a Maxwell–Boltzmann speed distribution.::True. Mean energy $\tfrac32kT$.
+True or false: The number of photons per cubic metre in blackbody radiation rises as $T^3$.::True. About $2\times10^7 T^3$ m⁻³.
 
 ## Quick questions
 #flashcards/oc/ch05/mcq
@@ -242,6 +258,14 @@ Why is the cosmic microwave background in the microwave band?::Its temperature i
 What does a hot, dense body emit?::A continuous spectrum (Kirchhoff's first law.)
 What happens to a blackbody's spectrum at every wavelength when its temperature rises?::It increases (Planck curves never cross.)
 What is the momentum of a photon of energy $E$?::$E/c$ (Massless but with momentum.)
+Wien's law says the peak wavelength of a blackbody is::Inversely proportional to temperature ($\lambda_{max}T = 2.9\times10^{-3}$ m K.)
+Doubling a blackbody's temperature multiplies its power per unit area by::16 (Stefan–Boltzmann: $\sigma T^4$.)
+The energy of a photon of wavelength 500 nm is about::2.5 eV ($E = hc/\lambda = 1240$ eV nm / 500 nm.)
+A hot, dense, opaque body produces::A continuous spectrum (Kirchhoff's first law.)
+A cool gas in front of a hotter continuous source produces::Absorption lines (Kirchhoff's third law.)
+An optical depth of 1 means the light is reduced by a factor of::$e \approx 2.7$ ($I = I_0 e^{-\tau}$.)
+The Sun's spectrum peaks near 500 nm. A star peaking at 250 nm has a surface temperature of about::11 600 K (Half the wavelength, twice the temperature.)
+Which property of a photon gas is proportional to $T^4$?::Its energy density ($u = aT^4$; number density ∝ $T^3$.)
 
 ## Cause and effect
 #flashcards/oc/ch05/cause
@@ -255,6 +279,10 @@ What does this lead to: A very short mean free path?::Photons random-walk for th
 What does this lead to: Optical depth much greater than 1?::The medium is opaque
 What does this lead to: The Boltzmann factor?::High-energy states are rare at low temperature
 What does this lead to: Heating a box of radiation?::More photons are created ($n \propto T^3$)
+What does this lead to: Electrons dropping between levels?::Emission lines
+What does this lead to: Cool gas in front of a hot source?::Absorption lines
+What does this lead to: Raising temperature?::Peak shifts to shorter wavelength
+What does this lead to: Large optical depth?::Gas is opaque
 
 ## Common mistakes
 #flashcards/oc/ch05/mistakes
@@ -266,6 +294,9 @@ What is wrong with: "Wien's law gives the luminosity."::It gives the peak wavele
 What is wrong with: "Optical depth is a physical depth in metres."::It is a dimensionless count of mean free paths.
 What is wrong with: "The number of photons in a cavity stays fixed when heated."::It rises as $T^3$.
 What is wrong with: "Lyman lines are visible."::They are ultraviolet; the Balmer lines are visible.
+What is wrong with: "Red stars are hotter than blue stars."::Blue stars are hotter.
+What is wrong with: "All photons have the same energy."::$E = hf$ depends on frequency.
+What is wrong with: "Emission lines come from dense, opaque gas."::Thin, hot gas gives emission lines.
 
 ## Sequences
 #flashcards/oc/ch05/order

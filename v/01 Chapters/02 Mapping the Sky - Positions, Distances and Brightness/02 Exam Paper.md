@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 2
 page: "paper"
 paper: "CH02"
-marks: 60
+marks: 62
 type: "paper"
 markscheme: "02 Mark Scheme"
 chapters: [2]
@@ -28,11 +28,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Mapping the Sky - Po
 
 > [!paper] CH02 · Introduction to Astrophysics practice paper
 > **Chapter 2: Mapping the Sky: Positions, Distances and Brightness**
-> Time allowed: **1 hour 15 minutes** · Total: **60 marks**
+> Time allowed: **1 hour 15 minutes** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (50 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (52 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -41,35 +41,35 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Mapping the Sky - Po
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "code": "CH02", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 13], [12, 12], [13, 12], [14, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "code": "CH02", "mins": 75, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 13], [13, 13], [14, 12]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "ms": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Mark Scheme.md", "code": "CH02", "marks": 60})
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Exam Paper.md", "ms": "01 Chapters/02 Mapping the Sky - Positions, Distances and Brightness/02 Mark Scheme.md", "code": "CH02", "marks": 62})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Who discovered the Cepheid period–luminosity relation?
+<span class="xq">1</span> What is the transverse velocity of a star at 10 pc with proper motion 1″/yr?
 
 > [!mcq|c4]
-> - **A** Cecilia Payne
-> - **B** Annie Jump Cannon
-> - **C** Henrietta Leavitt
-> - **D** Edwin Hubble
+> - **A** 10 km s⁻¹
+> - **B** 474 km s⁻¹
+> - **C** 47 km s⁻¹
+> - **D** 4.7 km s⁻¹
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> What is the angular size of an object 1 AU across seen from 1 pc?
+<span class="xq">2</span> The distance modulus of a star is 15 (no extinction). What is its distance?
 
 > [!mcq|c4]
-> - **A** 1 arcsecond
-> - **B** 1 degree
-> - **C** 1 arcminute
-> - **D** 1 radian
+> - **A** 10 kpc
+> - **B** 1 kpc
+> - **C** 100 pc
+> - **D** 100 kpc
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -83,13 +83,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> What is the absolute magnitude of a star of apparent magnitude 10 at 100 pc (no dust)?
+<span class="xq">4</span> Who discovered the Cepheid period–luminosity relation?
 
 > [!mcq|c4]
-> - **A** 5
-> - **B** 15
-> - **C** 0
-> - **D** 10
+> - **A** Henrietta Leavitt
+> - **B** Edwin Hubble
+> - **C** Cecilia Payne
+> - **D** Annie Jump Cannon
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -113,23 +113,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> How many arcseconds are in one radian?
+<span class="xq">7</span> Which wavelength–diameter combination gives the finest resolution?
 
 > [!mcq|c4]
-> - **A** 3600
-> - **B** 60
-> - **C** 57.3
-> - **D** 206 265
+> - **A** 500 nm with a 1 m mirror
+> - **B** 21 cm with a 100 m dish
+> - **C** 1 mm with a 10 m dish
+> - **D** 500 nm with a 10 m mirror
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> What does the distance modulus measure?
+<span class="xq">8</span> Star A is magnitude 1 and star B is magnitude 6. Which is true?
 
-> [!mcq|c4]
-> - **A** Radius
-> - **B** Temperature
-> - **C** Distance
-> - **D** Mass
+> [!mcq|c2]
+> - **A** A is 5 times brighter than B
+> - **B** B is 100 times brighter than A
+> - **C** A is 100 times brighter than B
+> - **D** They have the same luminosity
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -143,13 +143,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Why is radar ranging limited to the Solar System?
+<span class="xq">10</span> A star's parallax angle is 0.05 arcseconds. Its distance is
 
-> [!mcq|c2]
-> - **A** Stars absorb radio waves
-> - **B** The echo strength falls as $1/d^4$
-> - **C** Radio waves cannot travel through space
-> - **D** Radar measures only angles
+> [!mcq|c4]
+> - **A** 200 pc
+> - **B** 20 pc
+> - **C** 0.05 pc
+> - **D** 5 pc
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -157,7 +157,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *extinction*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *radial velocity*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -167,12 +167,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how trigonometric parallax is used to measure the distance to a nearby star, and why the method has a maximum range. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Two stars have a flux ratio of 40. Calculate their magnitude difference. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why parallax can only measure distances to relatively nearby stars. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -182,9 +182,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
+<span class="xp">(f)</span> Explain why the distance ladder needs several rungs. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
 <span class="xq">12</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *bolometric magnitude*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *inverse-square law*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -194,24 +199,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how parallax gives a star's distance. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why Type Ia supernovae can measure distances to gigaparsecs. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why distance and luminosity cannot both be found from flux alone. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why a star's space velocity needs two different measurements. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why the magnitude scale is logarithmic. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Explain why the colour index measures temperature independently of distance. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
 <span class="xq">13</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *colour index*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *standard candle*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -221,24 +226,24 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> A Cepheid in a distant galaxy has apparent magnitude 24.0. Its period implies absolute magnitude −4.0. Find the distance, ignoring extinction. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain how interstellar dust affects the apparent magnitude and colour of a star, and how this is corrected. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why Type Ia supernovae can measure distances to gigaparsecs. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why the magnitude scale runs "backwards". <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Explain why parallax only works out to about 10 kpc. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Explain why the magnitude scale runs backwards. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">14</span> This question is about mapping the sky: positions, distances and brightness.
 
-<span class="xp">(a)</span> Define the term *distance ladder*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *extinction*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -248,22 +253,17 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain how interstellar dust affects distance measurements. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why the diffraction limit improves with telescope diameter. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why we need several different distance methods. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Explain why Cepheid variables are useful standard candles. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xp">(e)</span> A star of absolute magnitude 1.9 has apparent magnitude 8.8. Ignoring extinction, how far away is it? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(f)</span> What angle, in arcminutes, does the Sun subtend? (diameter 1.39 × 10⁹ m, distance 1.50 × 10¹¹ m) <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >

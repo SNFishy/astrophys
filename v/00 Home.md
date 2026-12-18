@@ -41,5 +41,5 @@ await dv.view("_Scripts/home", {"target": 40})
 ## Sections
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Chapters", "📚", "24 chapters"], ["Trainers", "🎯", "40 trainers + question banks"], ["Look Up", "🔎", "Data sheets, Data Book, spec"], ["3D Models", "🧊", "Orbits, stars, black holes and galaxies in 3D"], ["Explore", "🔭", "Labs, scale models, mind maps"], ["Exam Prep", "📝", "40 past papers, 50 mini papers"], ["Progress", "🏆", "Level, badges, quests"]]})
+await dv.view("_Scripts/cards", {"items": [["Chapters", "📚", "24 chapters"], ["Trainers", "🎯", "40 trainers + question banks"], ["Look Up", "🔎", "Data sheets, Data Book, spec"], ["3D Models", "🧊", "Orbits, stars, black holes and galaxies in 3D"], ["Explore", "🔭", "Labs, scale models, mind maps"], ["Exam Prep", "📝", "82 past papers, 50 mini papers"], ["Progress", "🏆", "Level, badges, quests"]]})
 ```

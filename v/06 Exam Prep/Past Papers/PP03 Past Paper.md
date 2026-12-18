@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "PP03"
-marks: 83
+marks: 80
 type: "paper"
 markscheme: "PP03 Mark Scheme"
 chapters: [1, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 18, 19, 22, 24]
@@ -24,11 +24,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Mark 
 
 > [!paper] PP03 · Introduction to Astrophysics practice paper
 > **Past Paper 3 · whole course**
-> Time allowed: **2 hours** · Total: **83 marks**
+> Time allowed: **2 hours** · Total: **80 marks**
 >
 > **Instructions**
 > - Answer **all** the questions.
-> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (73 marks).
+> - Section A: write the letter of the correct answer (10 marks). Section B: answer in the spaces provided (70 marks).
 > - The number of marks for each question is shown in brackets [ ].
 > - Show your working in calculations and give units.
 > - You may use a calculator and the [[Physics Data Sheet]] and [[Astrophysics Data Sheet]].
@@ -37,35 +37,35 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Past Papers/PP03 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "code": "PP03", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 14], [13, 16], [14, 14], [15, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "code": "PP03", "mins": 120, "qs": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 14], [12, 13], [13, 16], [14, 12], [15, 15]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP03 Mark Scheme.md", "code": "PP03", "marks": 83})
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Past Papers/PP03 Past Paper.md", "ms": "06 Exam Prep/Past Papers/PP03 Mark Scheme.md", "code": "PP03", "marks": 80})
 ```
 
 
 ## Section A
 You should spend a maximum of 20 minutes on this section.
 
-<span class="xq">1</span> Why were hot Jupiters among the first exoplanets found?
+<span class="xq">1</span> Microlensing detects planets by
 
 > [!mcq|c2]
-> - **A** They are the most common planets
-> - **B** They give the largest, most frequent signals
-> - **C** They are visible to the naked eye
-> - **D** They emit radio waves
+> - **A** Blocking light from their star
+> - **B** Their gravity briefly brightening a background star
+> - **C** Reflecting starlight
+> - **D** Radio emission
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">2</span> A Poisson count with mean 25 has standard deviation
+<span class="xq">2</span> The ratio of light-gathering power of a 5 m and a 1 m telescope is
 
 > [!mcq|c4]
-> - **A** 5
-> - **B** 12.5
-> - **C** 0.2
-> - **D** 25
+> - **A** 25
+> - **B** 125
+> - **C** 2.2
+> - **D** 5
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -79,23 +79,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">4</span> Fusion in a massive star stops at
+<span class="xq">4</span> The helium flash occurs because the core is
 
 > [!mcq|c4]
-> - **A** Iron
-> - **B** Helium
-> - **C** Uranium
-> - **D** Carbon
+> - **A** Nearly degenerate
+> - **B** Too cold
+> - **C** Made of iron
+> - **D** Rotating rapidly
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">5</span> An interferometer's resolution depends on
+<span class="xq">5</span> Which messengers besides light carry astrophysical information?
 
-> [!mcq|c4]
-> - **A** The diameter of one dish
-> - **B** The correlator speed
-> - **C** The number of photons
-> - **D** The baseline length
+> [!mcq|c2]
+> - **A** Sound waves
+> - **B** Radio only
+> - **C** Magnetic monopoles only
+> - **D** Neutrinos, cosmic rays and gravitational waves
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -109,23 +109,23 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">7</span> Giants have narrower lines than dwarfs mainly because of
+<span class="xq">7</span> The photosphere is the layer where
 
-> [!mcq|c4]
-> - **A** Lower temperature
-> - **B** Weaker magnetic fields
-> - **C** Less pressure broadening
-> - **D** More rotation
+> [!mcq|c2]
+> - **A** Fusion happens
+> - **B** Neutrinos are made
+> - **C** Optical depth to the outside is about 1
+> - **D** The temperature is highest
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">8</span> The cosmological principle says the Universe is on large scales
+<span class="xq">8</span> The Hubble parameter is defined as
 
 > [!mcq|c4]
-> - **A** Infinite in age
-> - **B** Centred on the Milky Way
-> - **C** Static and eternal
-> - **D** Homogeneous and isotropic
+> - **A** $\dot a$
+> - **B** $\ddot a/a$
+> - **C** $a/\dot a$
+> - **D** $\dot a/a$
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -139,13 +139,13 @@ You should spend a maximum of 20 minutes on this section.
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
-<span class="xq">10</span> Synchrotron self-Compton emission comes from
+<span class="xq">10</span> The ratio of inverse Compton to synchrotron power is
 
-> [!mcq|c2]
-> - **A** Electrons scattering their own synchrotron photons
-> - **B** Ions in hot gas
-> - **C** Protons scattering CMB photons
-> - **D** Neutral hydrogen
+> [!mcq|c4]
+> - **A** $u_\text{rad}/u_\text{mag}$
+> - **B** $\gamma^2$
+> - **C** $u_\text{mag}/u_\text{rad}$
+> - **D** 1 always
 
 <div class="xans">Your answer <span class="xbox"></span><span class="xm">[1]</span></div>
 
@@ -153,7 +153,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">11</span> This question is about scales, units and the forces of nature.
 
-<span class="xp">(a)</span> Define the term *counting uncertainty*. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Define the term *solar mass*. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -163,7 +163,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Explain why the neutrino was predicted from beta decay. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why gravity dominates the structure of the Universe even though it is by far the weakest force. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -178,19 +178,14 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(f)</span> Explain why rocky bodies follow $R \propto M^{1/3}$. <span class="xm">[2]</span>
+<span class="xp">(f)</span> Explain why the radii of giant planets and brown dwarfs hardly change with mass. <span class="xm">[3]</span>
 
-> [!answerlines|2]
->
-
-<span class="xp">(g)</span> Calculate the gravitational force between the Earth (mass 5.97 × 10²⁴ kg) and the Moon (mass 7.35 × 10²² kg), separated by 3.84 × 10⁸ m. <span class="xm">[2]</span>
-
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
 <span class="xq">12</span> This question is about light, photons and thermal radiation.
 
-<span class="xp">(a)</span> Define the term *optically thin*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *continuous spectrum*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -200,7 +195,7 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Calculate the wavelength of the photon emitted when hydrogen drops from $n = 4$ to $n = 2$, and name the series. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why photons take thousands of years to escape the Sun even though they travel at the speed of light. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -254,7 +249,7 @@ You should spend a maximum of 20 minutes on this section.
 
 <span class="xq">14</span> This question is about simple models of stars.
 
-<span class="xp">(a)</span> Define the term *equations of stellar structure*. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Define the term *central temperature*. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -264,12 +259,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain why the Sun's surface is about 1000 times cooler than its core. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Explain why a star's luminosity is set by radiative diffusion rather than by its fusion rate. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Explain why main-sequence stars all have similar central temperatures. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Explain the virial estimate of a star's central temperature. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -291,12 +286,12 @@ You should spend a maximum of 20 minutes on this section.
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Explain how mass transfer starts in a close binary. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Explain how type I X-ray bursts reveal neutron stars. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Explain why the mass function gives a lower limit on the mass of a compact object. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Explain why disc gas needs viscosity to accrete. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >

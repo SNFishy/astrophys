@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 3 · Flashcards
 
 > [!lede]
-> 205 flashcards for chapter 3. Rate each card and it comes back when it is due.
+> 236 flashcards for chapter 3. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -186,6 +186,12 @@ Explain why the escape speed is $\sqrt2$ times the circular speed.::Escape needs
 Explain how the effective potential classifies orbits.::Radial motion is like a marble in a bowl of shape $U_\text{eff}(r)$. If $E$ equals the minimum the radius never changes (a circle). If $E$ is negative but above the minimum, $r$ oscillates between two turning points (an ellipse). If $E \ge 0$ there is only one turning point and the body escapes (parabola or hyperbola).
 Explain why in a binary the more massive star moves less.::Both stars orbit their common centre of mass with the same period, and $M_1a_1 = M_2a_2$. The heavier star is closer to the centre of mass, so it moves on a smaller orbit at a lower speed.
 Explain why Kepler's laws led Newton to an inverse-square law of gravity.::Calculating the acceleration of a body that moves on an ellipse with Kepler's timing shows that it always points at the Sun and is proportional to $1/r^2$, with a strength set by the constant in the third law. So Kepler's empirical laws require exactly an inverse-square central force, $GM/r^2$.
+Explain why planets move fastest when closest to the Sun.::Gravity is a central force so it exerts no torque about the Sun and angular momentum $L = mvr$ (at the ends of the orbit) is conserved. When $r$ is smallest, $v$ must be largest. Equivalently, potential energy falls as the planet approaches, so kinetic energy rises.
+Explain why an object in orbit is in free fall.::The only force on it is gravity, so it is continually accelerating towards the central body. Its sideways speed means it keeps missing, so it falls around the body rather than into it.
+Explain why the total energy of a bound orbit is negative.::Potential energy is defined as zero at infinite separation, so a bound object has negative potential energy. In a bound orbit the kinetic energy is too small to reach infinity, so kinetic plus potential energy is less than zero.
+Explain how the mass of the Sun can be found from Earth's orbit.::Gravity provides the centripetal force: $GMm/r^2 = mv^2/r$ with $v = 2\pi r/P$. This gives $M = 4\pi^2 r^3/(GP^2)$, so measuring 1 AU and one year gives the Sun's mass, about $2\times10^{30}$ kg.
+Explain why satellites lose energy but speed up when they experience atmospheric drag.::Drag removes energy, so the satellite drops to a lower orbit with more negative total energy. In a lower circular orbit the speed $\sqrt{GM/r}$ is higher: potential energy falls by twice as much as kinetic energy rises.
+Explain what the effective potential tells you about an orbit.::It adds a centrifugal term $L^2/2mr^2$ to the gravitational potential energy. Comparing the total energy with this curve shows the range of radii the object can reach: energy at the minimum gives a circular orbit, slightly above gives an ellipse, and zero or positive energy is unbound.
 
 ## True or false
 #flashcards/oc/ch03/truefalse
@@ -209,6 +215,16 @@ True or false: A body with zero angular momentum falls straight into the central
 True or false: Circular orbital speed increases with radius.::False. It falls as $r^{-1/2}$.
 True or false: Jupiter's moons obey $P \propto a^{3/2}$.::True. With a different constant set by Jupiter's mass.
 True or false: The velocity vector of a planet traces an ellipse.::False. It traces a circle.
+True or false: Kepler's laws apply only to the Solar System.::False. They apply to any two-body orbit under gravity.
+True or false: The Sun sits at the centre of a planet's elliptical orbit.::False. It sits at one focus.
+True or false: Astronauts in orbit are weightless because there is no gravity there.::False. Gravity is about 90% of surface value; they are in free fall.
+True or false: Escape speed does not depend on the mass of the escaping object.::True. $v_{esc} = \sqrt{2GM/r}$.
+True or false: An orbit with zero total energy is a parabola.::True. The boundary between bound and unbound.
+True or false: Kepler's third law in solar units is $P^2 = a^3/M$.::True. P in years, a in AU, M in solar masses.
+True or false: Both stars in a binary orbit their common centre of mass.::True. The heavier star moves less.
+True or false: A higher circular orbit has a higher orbital speed.::False. $v \propto r^{-1/2}$.
+True or false: Gravity obeys an inverse-square law.::True. $F = GMm/r^2$.
+True or false: The semi-major axis is half the longest diameter of an ellipse.::True. That defines $a$.
 
 ## Quick questions
 #flashcards/oc/ch03/mcq
@@ -232,6 +248,14 @@ At perihelion a comet with $e = 0.6$ moves how much faster than at aphelion?::4 
 The vis-viva equation gives:::The speed at any point on an orbit ($v^2 = GM(2/r - 1/a)$.)
 For a circular orbit, the kinetic energy equals:::Minus half the potential energy (Virial theorem.)
 What do the Doppler velocities of a spectroscopic binary actually measure?::$v\sin i$ (Line of sight only.)
+A planet at 4 AU from the Sun has an orbital period of::8 years ($P^2 = a^3$: $P = 4^{1.5} = 8$ yr.)
+Kepler's second law is a consequence of conservation of::Angular momentum (Central force, no torque.)
+An ellipse with eccentricity 0 is::A circle (Both foci coincide.)
+The total energy of a bound orbit is::Negative ($E = -GMm/2a$.)
+Escape speed from a body is larger than circular orbital speed at the same radius by a factor of::$\sqrt{2}$ ($\sqrt{2GM/r}$ against $\sqrt{GM/r}$.)
+In a circular orbit, the kinetic energy is::Half the magnitude of the potential energy (Virial theorem: $K = -U/2$.)
+Measuring a binary's period and separation gives::The sum of the two masses (Kepler III gives $M_1 + M_2$.)
+Where is a planet's speed greatest?::At perihelion (Closest point, fastest.)
 
 ## Cause and effect
 #flashcards/oc/ch03/cause
@@ -245,6 +269,10 @@ What does this lead to: Energy loss at fixed angular momentum?::Orbits become ci
 What does this lead to: Edge-on orbital inclination?::Eclipses, and true stellar masses
 What does this lead to: Unknown inclination?::Spectroscopic binaries give only $M\sin^3i$
 What does this lead to: A contracting, spinning body?::It spins faster
+What does this lead to: No torque from a central force?::Equal areas swept in equal times
+What does this lead to: Atmospheric drag on a satellite?::Lower orbit and higher speed
+What does this lead to: Positive total orbital energy?::Hyperbolic escape
+What does this lead to: Measuring a binary's period and separation?::Total mass of the pair
 
 ## Common mistakes
 #flashcards/oc/ch03/mistakes
@@ -256,6 +284,9 @@ What is wrong with: "Kepler's third law gives the planet's mass."::It gives the 
 What is wrong with: "Outer planets move faster because they have farther to go."::They move more slowly; $v \propto r^{-1/2}$.
 What is wrong with: "A spectroscopic binary gives exact masses."::It gives $M\sin^3i$ unless the inclination is known.
 What is wrong with: "Any orbiting body will eventually spiral into the Sun."::With angular momentum conserved and no drag, the orbit stays the same.
+What is wrong with: "Orbiting astronauts feel no gravity."::Gravity is strong there; they are in free fall.
+What is wrong with: "The Sun is at the centre of each ellipse."::It is at one focus.
+What is wrong with: "Heavier planets orbit more slowly at the same distance."::Orbital speed does not depend on the planet's mass.
 
 ## Sequences
 #flashcards/oc/ch03/order
