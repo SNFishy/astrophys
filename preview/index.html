@@ -6,7 +6,7 @@
 <title>AstroPhys · new design preview</title>
 <meta name="theme-color" content="#ece9fb">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
 :root {
   --bg: #ece9fb; --card: #ffffff; --card2: #f4f2ff; --line: rgba(80,70,160,.08); --line2: rgba(108,92,231,.28);
@@ -15,9 +15,10 @@
 }
 * { box-sizing: border-box; }
 html { background: #ece9fb; }
-html, body { margin: 0; color: var(--text); font: 15px/1.55 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+html, body { margin: 0; letter-spacing: .003em; color: var(--text); font: 15.5px/1.6 "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif; font-feature-settings: "ss01", "cv11"; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
 body { min-height: 100vh; background: radial-gradient(900px 500px at 85% -5%, #d9d2ff, transparent 60%), radial-gradient(800px 500px at -10% 100%, #dfe8ff, transparent 60%), linear-gradient(180deg, #f1eeff, #e8e5f8); background-attachment: fixed; }
-h1, h2, h3, .num { font-family: Inter, sans-serif; letter-spacing: -.02em; margin: 0; }
+h1, h2, h3, .num { font-family: inherit; letter-spacing: -.012em; margin: 0; }
+b, .big, .tot b, .trt .num { font-variant-numeric: tabular-nums; }
 button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
 a { color: inherit; text-decoration: none; cursor: pointer; }
 svg { display: block; }
@@ -32,7 +33,7 @@ svg { display: block; }
 main { margin-left: 124px; padding: 28px 40px 60px; max-width: 1340px; }
 .top { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; }
 .search { flex: 1; max-width: 460px; display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 18px; border-radius: 999px; background: #fff; box-shadow: var(--shadow); color: var(--faint); font-size: 14px; }
-.search kbd { margin-left: auto; font: 600 11px Inter; padding: 3px 8px; border-radius: 8px; background: var(--card2); color: var(--muted); }
+.search kbd { margin-left: auto; font: 600 11px "Plus Jakarta Sans", sans-serif; padding: 3px 8px; border-radius: 8px; background: var(--card2); color: var(--muted); }
 .iconbtn { width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; background: #fff; box-shadow: var(--shadow); color: var(--text); position: relative; }
 .iconbtn::after { content: ""; position: absolute; top: 13px; right: 14px; width: 8px; height: 8px; border-radius: 50%; background: #ff4d6d; border: 2px solid #fff; }
 .top .grow { flex: 1; }
@@ -173,7 +174,7 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
 .tot { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 22px; }
 .tot .card { padding: 20px 22px; transition: transform .3s var(--ease); }
 .tot .card:hover { transform: translateY(-3px); }
-.tot b { display: block; font-family: Sora, sans-serif; font-weight: 400; font-size: 26px; color: var(--text); }
+.tot b { display: block; font-weight: 700; font-size: 26px; color: var(--text); }
 .tot span { font-size: 12.5px; color: var(--muted); }
 .bars span { font-size: 12px; color: var(--muted); }
 .heat { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; margin-top: 16px; }
@@ -228,6 +229,51 @@ a.card:hover, button.card:hover, .card.hov:hover { transform: translateY(-3px); 
 .trt .sumrow div b { font-size: 22px; font-weight: 600; display: block; } .trt .sumrow div span { font-size: 12.5px; color: var(--muted); }
 @media (max-width: 760px) { .trt .head { display: none; } .trt .row { grid-template-columns: 30px 1fr 70px; } .trt .row .bar, .trt .row .last { display: none; } .trt .row .acc { grid-column: 3; } .trt .row .num { grid-column: 3; grid-row: 1; } .trt .row { row-gap: 2px; } }
 
+
+/* ---------- compact + own icons ---------- */
+.em.gi { color: #fff; background-clip: padding-box; box-shadow: 0 6px 14px -8px rgba(60,40,160,.6); }
+.em.gi svg { display: block; }
+.trt .em.gi.sm { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; }
+.tr { padding: 13px 14px; gap: 12px; border-radius: 20px; }
+.tr .em { width: 42px; height: 42px; border-radius: 14px; }
+.tgrid { gap: 12px; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); }
+.tr span { font-size: 12px; } .tr b { font-size: 14px; }
+.tot { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 10px; margin-top: 16px; }
+.tot .card { padding: 13px 16px; border-radius: 18px; }
+.tot b { font-size: 19px; line-height: 1.25; } .tot span { font-size: 11.5px; line-height: 1.35; display: block; margin-top: 2px; }
+.trt { padding: 6px 6px 10px; margin-top: 16px; }
+.trt .top2 { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 12px 14px 4px; }
+.trt .top2 h2 { font-size: 19px; font-weight: 700; }
+.trt .seg { box-shadow: none; background: var(--card2); }
+.trt .seg button { padding: 7px 14px; font-size: 13px; }
+.trt .head, .trt .row { grid-template-columns: 30px minmax(150px, 1.6fr) 80px minmax(120px, 1.4fr) 64px 84px; padding: 6px 14px; }
+.trt .row { min-height: 42px; }
+.trt .nm b { font-size: 13.5px; } .trt .nm span { display: none; }
+.trt .sumrow { padding: 6px 14px 2px; gap: 30px; } .trt .sumrow div b { font-size: 19px; }
+.bars { height: 140px; margin-top: 16px; }
+.badges { gap: 12px; } .badge { padding: 14px 10px; gap: 6px; } .medal { width: 50px; height: 50px; }
+.sec-h { margin: 26px 0 12px; }
+.grp-h { margin-top: 20px; }
+.page-h h1 { font-size: 30px; font-weight: 800; letter-spacing: -.018em; }
+.sec-h h2 { font-size: 20px; font-weight: 700; }
+
+.trt .row > div:nth-child(4) { display: flex; align-items: center; gap: 10px; } .trt .row > div:nth-child(4) .bar { flex: 1; } .trt .row > div:nth-child(4) .last { flex: none; min-width: 74px; font-size: 12px; }
+@media (min-width: 1200px) { .tot { grid-template-columns: repeat(8, 1fr); } }
+@media (max-width: 760px) {
+  main { padding: 14px 16px 110px; }
+  .top { margin-bottom: 14px; } .top .iconbtn, .top .avatar { width: 42px; height: 42px; }
+  .hello .avatar { display: none; } .hello h1 { font-size: 24px; }
+  .home-top { margin-top: 14px; gap: 14px; }
+  .hero { min-height: 0; padding: 20px; border-radius: 24px; } .hero h2 { font-size: 22px; } .hero p { font-size: 13.5px; }
+  .hero .row, .hero .bar { gap: 10px; } .play { padding: 10px 18px; font-size: 14px; }
+  .stats { gap: 10px; } .stat { padding: 14px; border-radius: 18px; } .stat .ic { width: 32px; height: 32px; margin-bottom: 4px; } .stat .ic svg { width: 16px; height: 16px; }
+  .stat .num { font-size: 22px; } .stat .sub { font-size: 12px; } .stat .ic { display: none; } .stat { min-height: 0 !important; justify-content: center; }
+  .sec-h { margin: 20px 0 10px; } .page-h h1 { font-size: 24px; }
+  .trt .row > div:nth-child(4), .trt .row > .last { display: none; }
+  .tgrid { grid-template-columns: 1fr 1fr; gap: 10px; } .tr { flex-direction: column; gap: 8px; padding: 12px; } .tr .em { width: 36px; height: 36px; }
+  .tot { grid-template-columns: repeat(3, 1fr); gap: 8px; } .tot .card { padding: 10px 12px; } .tot b { font-size: 16px; }
+  .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; } .seg button { white-space: nowrap; padding: 8px 14px; }
+}
 /* ---------- dark mode ---------- */
 .iconbtn.theme::after { display: none; }
 html, body, .rail, .search, .iconbtn, .card, .field, .fcard, .seg, .tabbar, .side-l a, .opt, .ch, .stat { transition: background-color .45s var(--ease), color .45s var(--ease), border-color .45s var(--ease), box-shadow .45s var(--ease); }
@@ -273,6 +319,72 @@ html.dark .heat i { filter: brightness(1.15); }
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-set" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="n-home" viewBox="0 0 24 24"><path d="M4 11 12 4.5l8 6.5v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z" fill="currentColor" opacity=".22"/><path d="M4 11 12 4.5l8 6.5v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="14" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.6 15.4c1.2.4 7.6-1.4 8.8-2.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="n-learn" viewBox="0 0 24 24"><path d="M3 6c3-1.6 6-1.4 9 .6 3-2 6-2.2 9-.6v12.5c-3-1.6-6-1.4-9 .6-3-2-6-2.2-9-.6z" fill="currentColor" opacity=".22"/><path d="M3 6c3-1.6 6-1.4 9 .6 3-2 6-2.2 9-.6v12.5c-3-1.6-6-1.4-9 .6-3-2-6-2.2-9-.6zM12 6.6V19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 1.8v2.4M15.8 3h2.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="n-prac" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8" fill="currentColor" opacity=".22"/><circle cx="11" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m11 13 8.5-8.5M16.5 4.5h3v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="n-look" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="currentColor" opacity=".22"/><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m10.5 7.6.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z" fill="currentColor"/></symbol>
+<symbol id="n-3d" viewBox="0 0 24 24"><path d="M12 4 18.5 7.7v7.6L12 19l-6.5-3.7V7.7z" fill="currentColor" opacity=".22"/><path d="M12 4 18.5 7.7v7.6L12 19l-6.5-3.7V7.7zM12 11.5l6.5-3.8M12 11.5V19M12 11.5 5.5 7.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="12" cy="11.5" rx="10.5" ry="3.6" transform="rotate(-20 12 11.5)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 3"/></symbol>
+<symbol id="n-explore" viewBox="0 0 24 24"><path d="m3.5 11.5 12-6 2 4-12 6z" fill="currentColor" opacity=".22"/><path d="m3.5 11.5 12-6 2 4-12 6zM15.5 5.5l3-1.5 2 4-3 1.5M10 13.2 7 21M11.6 12.4 15 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="15" r=".9" fill="currentColor"/></symbol>
+<symbol id="n-exams" viewBox="0 0 24 24"><path d="M6 3h8.5L19 7.5V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="currentColor" opacity=".22"/><path d="M6 3h8.5L19 7.5V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5M8.5 14l2.2 2.2L15.5 11.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="n-prog" viewBox="0 0 24 24"><path d="M4 20V14h4v6zM10 20v-9h4v9zM16 20V8h4v12z" fill="currentColor" opacity=".22"/><path d="M4 20V14h4v6M10 20v-9h4v9M16 20V8h4v12M3 20h18M5 10l5-4 4 2 5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="n-chap" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor" opacity=".22"/><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m12 6.5.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z" fill="currentColor"/></symbol>
+<symbol id="n-set" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="n-more" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2.2" fill="currentColor" opacity=".22"/><rect x="4" y="4" width="7" height="7" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="13" y="4" width="7" height="7" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="13" width="7" height="7" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16.5" cy="16.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-cards" viewBox="0 0 24 24"><rect x="3" y="7" width="12" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 3h10a3 3 0 0 1 3 3v11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 11.5v5M6.5 14h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-aa" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="15.6" text-anchor="middle" font-size="9" font-weight="800" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif">Aa</text></symbol>
+<symbol id="g-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 7.5h6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-fx" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="15.6" text-anchor="middle" font-size="9" font-weight="800" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif">ƒx</text></symbol>
+<symbol id="g-omega" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="15.6" text-anchor="middle" font-size="10" font-weight="800" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif">Ω</text></symbol>
+<symbol id="g-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 9h18M3 14.5h18M10 9v11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-star" viewBox="0 0 24 24"><path d="m12 3 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.4l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 0 1 3 3L8 18.5zM13.5 7l3 3M4 20h7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-tf" viewBox="0 0 24 24"><path d="m3.5 12 3 3 5-6M14 9l6 6M20 9l-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-bolt" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-why" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 8.6a2 2 0 1 1 2.6 1.9c-.5.2-.6.6-.6 1.1M12 13.6v.1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-bulb" viewBox="0 0 24 24"><path d="M9 17h6M10 20.5h4M8.5 14.5a6 6 0 1 1 7 0c-.6.5-.8 1-.8 1.6V17H9.3v-.9c0-.6-.2-1.1-.8-1.6z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-odd" viewBox="0 0 24 24"><circle cx="6" cy="8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><rect x="9.4" y="14" width="5.2" height="5.2" rx="1" fill="currentColor"/><circle cx="6" cy="16.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="16.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-sort" viewBox="0 0 24 24"><path d="M3 7.5V18a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 21 18V9.5A1.5 1.5 0 0 0 19.5 8H12l-2-2.5H4.5A1.5 1.5 0 0 0 3 7z M8 13h8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-order" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><text x="5" y="8.4" text-anchor="middle" font-size="6.5" font-weight="800" fill="currentColor">1</text><text x="5" y="14.4" text-anchor="middle" font-size="6.5" font-weight="800" fill="currentColor">2</text><text x="5" y="20.4" text-anchor="middle" font-size="6.5" font-weight="800" fill="currentColor">3</text></symbol>
+<symbol id="g-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3A4.5 4.5 0 0 0 13 4.6l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3A4.5 4.5 0 0 0 11 19.4l1-1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-bug" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m15.5 15.5 5 5M8.3 8.3l4.4 4.4M12.7 8.3l-4.4 4.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-hilo" viewBox="0 0 24 24"><path d="M7 20V5M3.5 8.5 7 5l3.5 3.5M17 4v15M13.5 15.5 17 19l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-steps" viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5.5" cy="15.5" r="1" fill="currentColor"/><circle cx="10.5" cy="10.5" r="1" fill="currentColor"/><circle cx="15.5" cy="5.5" r="1" fill="currentColor"/></symbol>
+<symbol id="g-teach" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M14 4h7v6h-3l-2.5 2V10H14z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 7h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="currentColor"/><ellipse cx="12" cy="12" rx="9.5" ry="5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.6" cy="10" r="1.6" fill="currentColor"/></symbol>
+<symbol id="g-hole" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="3.4" transform="rotate(-18 12 12)" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="6.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 3"/></symbol>
+<symbol id="g-galaxy" viewBox="0 0 24 24"><path d="M12 12c0-2 1.6-3.2 3.3-2.6 2.6.9 2.7 5-.3 6.6-3.8 2-8.6-.6-8.8-5C6 6.2 10.6 3 15 4c4.2 1 6.4 5.5 5 9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></symbol>
+<symbol id="g-wave" viewBox="0 0 24 24"><path d="M2.5 12c1.5-5 3-5 4.5 0s3 5 4.5 0 3-5 4.5 0 3 5 5.5 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 20h18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/></symbol>
+<symbol id="g-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-burst" viewBox="0 0 24 24"><path d="m12 2.5 2 5.5 5.5-2-2 5.5 4 1.5-4.5 2.5 2 5-5.5-2L12 21.5 10.5 18.5 5 20.5l2-5L2.5 13l4-1.5-2-5.5 5.5 2z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-ruler" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 8v3M10.5 8v4M14.5 8v3M18.5 8v4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-swap" viewBox="0 0 24 24"><path d="M4 8h14M14.5 4.5 18 8l-3.5 3.5M20 16H6M9.5 12.5 6 16l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-trend" viewBox="0 0 24 24"><path d="M3 19 9.5 12.5l4 4L21 9M15.5 9H21v5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.4 9.4a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.7M12 17v.1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-doc" viewBox="0 0 24 24"><path d="M6 3h8.5L19 7.5V21H6zM14 3v5h5M9 12h7M9 16h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-day" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m12 12.6.8 1.6 1.7.3-1.2 1.2.3 1.7-1.6-.8-1.6.8.3-1.7-1.2-1.2 1.7-.3z" fill="currentColor"/></symbol>
+<symbol id="g-timer" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9.5v4l2.5 2.5M9.5 2.5h5M19 6.5l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-repeat" viewBox="0 0 24 24"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M17 3l3 3-3 3M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7 21l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-redo" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m9 12.5 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m11.2 11.8 8.3-8.3M16 7l2.5 2.5M13.8 9.2l2 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-pen" viewBox="0 0 24 24"><path d="M14 4.5 19.5 10 9 20.5H3.5V15zM12 6.5l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 20.5h6.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-flame" viewBox="0 0 24 24"><path d="M12 2.5c1 3.6 5.5 5.6 5.5 10.5a5.5 5.5 0 0 1-11 0c0-2.4 1.1-4 2.3-5 0 2 .8 3.3 2.2 3.9-.6-3.3.3-6.6 1-9.4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-cube" viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12 4 7.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-scope" viewBox="0 0 24 24"><path d="m3.5 11.5 12-6 2 4-12 6zM15.5 5.5l3-1.5 2 4-3 1.5M10 13.2 7 21M11.6 12.4 15 21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-check" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m8 12 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-planet" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 15.5C1.8 18 2.5 19.6 6 18.8c3.4-.8 8.6-3.8 11.6-6.8 3.5-3.4 3.8-5.6.4-4.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-map" viewBox="0 0 24 24"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20zM9 4v13.5M15 6.5V20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-medal" viewBox="0 0 24 24"><circle cx="12" cy="14.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 10 6 3h4l2 4.5L14 3h4l-2.5 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m12 12.2.8 1.6 1.7.3-1.2 1.2.3 1.7-1.6-.8-1.6.8.3-1.7-1.2-1.2 1.7-.3z" fill="currentColor"/></symbol>
+<symbol id="g-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m15.5 8.5-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="6" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="6" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m6.5 7 3.7 3.4M17.5 7l-3.7 3.4M6.5 17l3.7-3.4M17.5 17l-3.7-3.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 3v3M15.5 4.5h3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="g-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c1.4 0 1.8-1 1.3-2-.6-1.3.2-2.5 1.6-2.5H17a4 4 0 0 0 4-4C21 7 17 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10.5" cy="7" r="1.2" fill="currentColor"/><circle cx="15" cy="7.5" r="1.2" fill="currentColor"/></symbol>
+<symbol id="g-firework" viewBox="0 0 24 24"><path d="M12 12V3M12 12l6.4-6.4M12 12h9M12 12l6.4 6.4M12 12v9M12 12l-6.4 6.4M12 12H3M12 12 5.6 5.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.5 2.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+<symbol id="g-boom" viewBox="0 0 24 24"><path d="m12 2.5 1.8 4.7 4.9-1.4-2.4 4.4 4.4 2.3-4.8 1.3 1 5-4.5-2.6L9 21l-.4-5-5-.7L7.6 12 4.5 8l5 .4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></symbol>
+<symbol id="g-notebook" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 3v18M12 8h4M12 12h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
@@ -287,24 +399,24 @@ html.dark .heat i { filter: brightness(1.15); }
 
 <aside class="rail">
   <div class="logo"><svg width="34" height="34" viewBox="0 0 64 64"><circle cx="32" cy="32" r="12" fill="none" stroke="currentColor" stroke-width="4"/><ellipse cx="32" cy="32" rx="27" ry="9" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-24 32 32)"/></svg></div>
-  <a class="nav on" data-v="home"><svg width="22" height="22"><use href="#i-home"/></svg>Home</a>
-  <a class="nav" data-v="learn"><svg width="22" height="22"><use href="#i-learn"/></svg>Learn</a>
-  <a class="nav" data-v="practise"><svg width="22" height="22"><use href="#i-prac"/></svg>Practise</a>
-  <a class="nav" data-v="lookup"><svg width="22" height="22"><use href="#i-search"/></svg>Look Up</a>
-  <a class="nav" data-v="models"><svg width="22" height="22"><use href="#i-3d"/></svg>3D</a>
-  <a class="nav" data-v="explore"><svg width="22" height="22"><use href="#i-star"/></svg>Explore</a>
-  <a class="nav" data-v="exams"><svg width="22" height="22"><use href="#i-exam"/></svg>Exams</a>
-  <a class="nav" data-v="progress"><svg width="22" height="22"><use href="#i-prog"/></svg>Progress</a>
-  <a class="nav" data-v="chapter"><svg width="22" height="22"><use href="#i-book"/></svg>Chapter</a>
+  <a class="nav on" data-v="home"><svg width="22" height="22"><use href="#n-home"/></svg>Home</a>
+  <a class="nav" data-v="learn"><svg width="22" height="22"><use href="#n-learn"/></svg>Learn</a>
+  <a class="nav" data-v="practise"><svg width="22" height="22"><use href="#n-prac"/></svg>Practise</a>
+  <a class="nav" data-v="lookup"><svg width="22" height="22"><use href="#n-look"/></svg>Look Up</a>
+  <a class="nav" data-v="models"><svg width="22" height="22"><use href="#n-3d"/></svg>3D</a>
+  <a class="nav" data-v="explore"><svg width="22" height="22"><use href="#n-explore"/></svg>Explore</a>
+  <a class="nav" data-v="exams"><svg width="22" height="22"><use href="#n-exams"/></svg>Exams</a>
+  <a class="nav" data-v="progress"><svg width="22" height="22"><use href="#n-prog"/></svg>Progress</a>
+  <a class="nav" data-v="chapter"><svg width="22" height="22"><use href="#n-chap"/></svg>Chapter</a>
   <div class="spacer"></div>
-  <a class="nav"><svg width="22" height="22"><use href="#i-set"/></svg>Settings</a>
+  <a class="nav"><svg width="22" height="22"><use href="#n-set"/></svg>Settings</a>
 </aside>
 <nav class="tabbar">
-  <a class="nav on" data-v="home"><svg width="22" height="22"><use href="#i-home"/></svg>Home</a>
-  <a class="nav" data-v="learn"><svg width="22" height="22"><use href="#i-learn"/></svg>Learn</a>
-  <a class="fab" data-v="practise" aria-label="Quick practice"><svg width="24" height="24"><use href="#i-play"/></svg></a>
-  <a class="nav" data-v="progress"><svg width="22" height="22"><use href="#i-prog"/></svg>Progress</a>
-  <a class="nav" data-v="more"><svg width="22" height="22"><use href="#i-3d"/></svg>More</a>
+  <a class="nav on" data-v="home"><svg width="22" height="22"><use href="#n-home"/></svg>Home</a>
+  <a class="nav" data-v="learn"><svg width="22" height="22"><use href="#n-learn"/></svg>Learn</a>
+  <a class="fab" data-v="practise" aria-label="Quick practice"><svg width="26" height="26"><use href="#n-prac"/></svg></a>
+  <a class="nav" data-v="progress"><svg width="22" height="22"><use href="#n-prog"/></svg>Progress</a>
+  <a class="nav" data-v="more"><svg width="22" height="22"><use href="#n-more"/></svg>More</a>
 </nav>
 
 <main>
@@ -340,9 +452,9 @@ html.dark .heat i { filter: brightness(1.15); }
 
     <div class="sec-h"><h2>Today's plan</h2><a href="#">See all</a></div>
     <div class="plan">
-      <a class="card task" data-v="practise"><div class="ti" style="background:linear-gradient(135deg,#8b7cf6,#5b4bd8)"><svg width="22" height="22"><use href="#i-cards"/></svg></div><div><b>Spaced review</b><span>38 cards · 12 min</span></div><svg class="ring" width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="#efedff" stroke-width="4"/><circle cx="26" cy="26" r="21" fill="none" stroke="#6c5ce7" stroke-width="4" stroke-linecap="round" stroke-dasharray="79 132" transform="rotate(-90 26 26)"/><text x="26" y="30" text-anchor="middle" fill="#1d1a3a" font-size="11" font-family="Inter" font-weight="600">60%</text></svg></a>
-      <a class="card task" data-v="practise"><div class="ti" style="background:linear-gradient(135deg,#4fd1a5,#1f9c74)"><svg width="22" height="22"><use href="#i-prac"/></svg></div><div><b>Daily 10</b><span>Mixed questions · 8 min</span></div><svg class="ring" width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="#efedff" stroke-width="4"/><text x="26" y="30" text-anchor="middle" fill="#1d1a3a" font-size="11" font-family="Inter" font-weight="600">0%</text></svg></a>
-      <a class="card task"><div class="ti" style="background:linear-gradient(135deg,#fbbf6a,#e08a1e)"><svg width="22" height="22"><use href="#i-exam"/></svg></div><div><b>Mini paper 14</b><span>Stellar death · 30 min</span></div><svg class="ring" width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="#efedff" stroke-width="4"/><circle cx="26" cy="26" r="21" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-dasharray="40 132" transform="rotate(-90 26 26)"/><text x="26" y="30" text-anchor="middle" fill="#1d1a3a" font-size="11" font-family="Inter" font-weight="600">30%</text></svg></a>
+      <a class="card task" data-v="practise"><div class="ti" style="background:linear-gradient(135deg,#8b7cf6,#5b4bd8)"><svg width="22" height="22"><use href="#i-cards"/></svg></div><div><b>Spaced review</b><span>38 cards · 12 min</span></div><svg class="ring" width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="#efedff" stroke-width="4"/><circle cx="26" cy="26" r="21" fill="none" stroke="#6c5ce7" stroke-width="4" stroke-linecap="round" stroke-dasharray="79 132" transform="rotate(-90 26 26)"/><text x="26" y="30" text-anchor="middle" fill="#1d1a3a" font-size="11" font-family="Plus Jakarta Sans" font-weight="600">60%</text></svg></a>
+      <a class="card task" data-v="practise"><div class="ti" style="background:linear-gradient(135deg,#4fd1a5,#1f9c74)"><svg width="22" height="22"><use href="#i-prac"/></svg></div><div><b>Daily 10</b><span>Mixed questions · 8 min</span></div><svg class="ring" width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="#efedff" stroke-width="4"/><text x="26" y="30" text-anchor="middle" fill="#1d1a3a" font-size="11" font-family="Plus Jakarta Sans" font-weight="600">0%</text></svg></a>
+      <a class="card task"><div class="ti" style="background:linear-gradient(135deg,#fbbf6a,#e08a1e)"><svg width="22" height="22"><use href="#i-exam"/></svg></div><div><b>Mini paper 14</b><span>Stellar death · 30 min</span></div><svg class="ring" width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="21" fill="none" stroke="#efedff" stroke-width="4"/><circle cx="26" cy="26" r="21" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-dasharray="40 132" transform="rotate(-90 26 26)"/><text x="26" y="30" text-anchor="middle" fill="#1d1a3a" font-size="11" font-family="Plus Jakarta Sans" font-weight="600">30%</text></svg></a>
     </div>
 
     <div class="sec-h"><h2>Fields of astrophysics</h2><a data-v="learn" href="#">All fields</a></div>
@@ -440,7 +552,7 @@ html.dark .heat i { filter: brightness(1.15); }
       </div>
       <div class="grid" style="grid-template-columns:1fr 1fr">
         <div class="card" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">
-          <svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#efedff" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="230 314" transform="rotate(-90 60 60)"/><defs><linearGradient id="g"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#4fd1a5"/></linearGradient></defs><text x="60" y="66" text-anchor="middle" fill="#1d1a3a" font-size="30" font-family="Sora" font-weight="300">7</text></svg>
+          <svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#efedff" stroke-width="8"/><circle cx="60" cy="60" r="50" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="230 314" transform="rotate(-90 60 60)"/><defs><linearGradient id="g"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#4fd1a5"/></linearGradient></defs><text x="60" y="66" text-anchor="middle" fill="#1d1a3a" font-size="30" font-family="Plus Jakarta Sans" font-weight="700">7</text></svg>
           <div style="font-size:12.5px;color:var(--muted);text-align:center">day streak<br>best 12</div>
         </div>
         <div class="card"><div class="k" id="p-heat">Last 4 weeks</div><div class="heat" id="heat"></div></div>
@@ -451,11 +563,11 @@ html.dark .heat i { filter: brightness(1.15); }
     <div class="sec-h"><h2>More progress pages</h2></div><div class="tgrid"><a class="tr"><div class="em">📈</div><div><b>All-Time Stats</b><span>Everything, all time</span></div></a><a class="tr"><div class="em">🗺️</div><div><b>Quests and Records</b><span>Quests and bests</span></div></a><a class="tr"><div class="em">🏅</div><div><b>Badges</b><span>Bronze to diamond</span></div></a><a class="tr"><div class="em">🔥</div><div><b>Weak Spots</b><span>Where marks are lost</span></div></a><a class="tr"><div class="em">📊</div><div><b>Progress Report</b><span>This week vs last</span></div></a><a class="tr"><div class="em">⏱️</div><div><b>Focus Timer</b><span>Timed sessions</span></div></a><a class="tr"><div class="em">🧭</div><div><b>Study Plan</b><span>What to do next</span></div></a><a class="tr"><div class="em">🗓️</div><div><b>Revision Planner</b><span>Daily plan to a goal date</span></div></a></div>
     <div class="sec-h"><h2>Badges</h2><a href="#">All badges</a></div>
     <div class="badges">
-      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#ffe08a,#c9961f)">🔥</div><b>Best streak</b><span>Gold · 12 days</span></div>
-      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#e7ecf3,#8a97aa)">🃏</div><b>Flashcards</b><span>Silver · 312 learned</span></div>
-      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#fbc8a0,#a85d2f)">📝</div><b>Papers sat</b><span>Bronze · 2</span></div>
-      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#c9c6ff,#6a5ae6)">⭐</div><b>Stars field</b><span>Platinum · 4 of 5</span></div>
-      <div class="card badge"><div class="medal" style="background:rgba(255,255,255,.06);filter:grayscale(1)">🌌</div><b>Cosmologist</b><span>Locked</span></div>
+      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#ffe08a,#c9961f)"><svg width="30" height="30" style="color:#fff"><use href="#g-flame"/></svg></div><b>Best streak</b><span>Gold · 12 days</span></div>
+      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#e7ecf3,#8a97aa)"><svg width="30" height="30" style="color:#fff"><use href="#g-cards"/></svg></div><b>Flashcards</b><span>Silver · 312 learned</span></div>
+      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#fbc8a0,#a85d2f)"><svg width="30" height="30" style="color:#fff"><use href="#g-doc"/></svg></div><b>Papers sat</b><span>Bronze · 2</span></div>
+      <div class="card badge"><div class="medal" style="background:linear-gradient(135deg,#c9c6ff,#6a5ae6)"><svg width="30" height="30" style="color:#fff"><use href="#g-star"/></svg></div><b>Stars field</b><span>Platinum · 4 of 5</span></div>
+      <div class="card badge"><div class="medal" style="background:rgba(255,255,255,.06);filter:grayscale(1)"><svg width="30" height="30" style="color:var(--faint)"><use href="#g-galaxy"/></svg></div><b>Cosmologist</b><span>Locked</span></div>
     </div>
   </section>
 </main>
@@ -503,6 +615,14 @@ setTheme(localStorage.getItem("astro:theme") ? localStorage.getItem("astro:theme
 $("#theme").onclick = () => { const d = !document.documentElement.classList.contains("dark"); localStorage.setItem("astro:theme", d ? "dark" : "light"); setTheme(d); };
 
 
+
+// own icons: every emoji in the data is drawn with the app's own glyph set
+const EMG = {"🃏": "g-cards", "🔤": "g-aa", "📖": "g-book", "🧮": "g-fx", "🔣": "g-omega", "📋": "g-table", "✨": "g-star", "✏️": "g-pencil", "⚖️": "g-tf", "⚡": "g-bolt", "🧠": "g-why", "💡": "g-bulb", "🧩": "g-odd", "🗂️": "g-sort", "🔢": "g-order", "🔗": "g-link", "🔍": "g-bug", "📊": "g-hilo", "✍️": "g-steps", "🗣️": "g-teach", "🌀": "g-orbit", "🕳️": "g-hole", "🌌": "g-galaxy", "🌈": "g-wave", "☀️": "g-sun", "📏": "g-ruler", "🔀": "g-swap", "📈": "g-trend", "❓": "g-q", "📝": "g-doc", "🌟": "g-day", "⏱️": "g-timer", "🕐": "g-clock", "📄": "g-doc", "🔁": "g-repeat", "♻️": "g-redo", "🗝️": "g-key", "🖊️": "g-pen", "✅": "g-check", "📒": "g-notebook", "🔎": "g-search", "🪐": "g-planet", "🔭": "g-scope", "⭐": "g-star", "💥": "g-boom", "🎆": "g-firework", "🕸️": "g-web", "🌙": "g-moon", "🎨": "g-palette", "🗓️": "g-day", "🎯": "g-prac", "🧊": "g-cube", "📘": "g-book", "🗺️": "g-map", "🏅": "g-medal", "🔥": "g-flame", "🧭": "g-compass"};
+const PAL = [["#8b7cf6","#5b4bd8"],["#60a5fa","#3b6fd8"],["#fbbf6a","#e08a1e"],["#f49ac1","#c94f8a"],["#4fd1a5","#1f9c74"],["#67c7e8","#2b88b0"],["#fb9a6c","#e0592a"]];
+const GCOL = { "Recall": 0, "Understanding": 1, "Calculation": 2, "Exam Practice": 3 };
+const glyph = (e, ci) => { const id = EMG[e] || "g-star", [a, b] = PAL[ci % PAL.length]; return `<div class="em gi" style="background:linear-gradient(135deg,${a},${b})"><svg width="22" height="22"><use href="#${id === "g-prac" ? "n-prac" : id}"/></svg></div>`; };
+const iconify = root => root.querySelectorAll(".em:not(.gi)").forEach((el, i) => { el.outerHTML = glyph(el.textContent.trim(), Number(el.dataset.c != null ? el.dataset.c : i)); });
+
 // every trainer (real names and pool sizes from the app)
 const TR = [["t-flip", "🃏", "Flashcard Flip", "Every card, think then flip", "Recall", 5010], ["glossary", "🔤", "Glossary Quiz", "Definition → term, typed", "Recall", 754], ["t-define", "📖", "Define It", "Term → write the definition", "Recall", 754], ["t-eqrecall", "🧮", "Equation Recall", "Name → pick the equation", "Recall", 242], ["t-symbols", "🔣", "Symbols and Units", "What each symbol means", "Recall", 317], ["t-constants", "📋", "Constants and Data", "Values off the data sheet", "Recall", 112], ["t-bodies", "✨", "Object Facts", "Stars, galaxies, lines and bands", "Recall", 184], ["t-cloze", "✏️", "Fill the Gap", "Type the missing word", "Recall", 844], ["t-tf", "⚖️", "True or False", "Quick-fire statements", "Recall", 480], ["t-speed", "⚡", "Speed Round", "As many as you can in 60 s", "Recall", 480], ["t-why", "🧠", "Explain Why", "Written explanations, auto-marked", "Understanding", 289], ["t-concept", "💡", "Concept Check", "Multiple choice on the ideas", "Understanding", 480], ["t-oddone", "🧩", "Odd One Out", "Which doesn't belong, and why", "Understanding", 120], ["t-classify", "🗂️", "Sort It", "Put each item in its group", "Understanding", 48], ["t-order", "🔢", "Put It in Order", "Processes and sequences", "Understanding", 72], ["t-cause", "🔗", "Cause and Effect", "What does this lead to?", "Understanding", 240], ["t-mistake", "🔍", "Spot the Mistake", "Fix the wrong statement", "Understanding", 192], ["t-higher", "📊", "Higher or Lower", "Compare stars and galaxies", "Understanding", 309], ["t-derive", "✍️", "Build the Derivation", "Put each derivation's steps in order", "Understanding", 73], ["t-teach", "🗣️", "Teach It Back", "Explain a chapter in your own words", "Understanding", 79], ["t-numeric", "🔢", "Numeric Drill", "Every calculation, all chapters", "Calculation", 1000], ["t-kepler", "🌀", "Orbits and Masses", "Kepler, binaries, exoplanets", "Calculation", 84], ["t-gravity", "🕳️", "Gravity and Black Holes", "Escape, tides, R_S, Eddington", "Calculation", 105], ["t-tides", "🌌", "Galaxies and Cosmology", "Rotation curves, Hubble, early Universe", "Calculation", 117], ["t-radiation", "🌈", "Light and Spectra", "Photons, blackbodies, telescopes", "Calculation", 137], ["t-interior", "☀️", "Inside Stars", "Timescales, fusion, degeneracy, pulsars", "Calculation", 114], ["t-plasma", "⚡", "High-Energy Processes", "Synchrotron, Compton, accretion", "Calculation", 108], ["t-units", "📏", "Units and Distances", "AU, pc, ly and magnitudes", "Calculation", 279], ["t-rearrange", "🔀", "Rearrange It", "Make the variable the subject", "Calculation", 32], ["t-scaling", "📈", "Scaling Laws", "If this doubles, what happens?", "Calculation", 168], ["qbank", "❓", "Question Bank", "Exam questions, typed + auto-marked", "Exam Practice", 341], ["chq", "📝", "Chapter Questions", "Every chapter's practice questions", "Exam Practice", 1228], ["daily", "🌟", "Daily 10", "10 mixed questions a day", "Exam Practice", null], ["mini", "⏱️", "Mini Papers", "50 papers, 30 marks in 30 min", "Exam Practice", 50], ["mock", "🕐", "Mock Exams", "Timed, auto-marked, grade estimate", "Exam Practice", 341], ["paper", "📄", "Past Papers", "40 papers with mark schemes", "Exam Practice", 40], ["srs", "🔁", "Spaced Review", "Equations, definitions and misses, spaced", "Exam Practice", 996], ["redo", "♻️", "Redo Mistakes", "Everything you got wrong", "Exam Practice", null], ["t-command", "🗝️", "Command Words", "What each exam word asks for", "Exam Practice", 40], ["t-examiner", "🖊️", "Mark It Yourself", "Be the examiner: mark an answer", "Exam Practice", 369]];
 const GRP = ["Recall", "Understanding", "Calculation", "Exam Practice"];
@@ -511,18 +631,22 @@ const EXF = { paper: 2, mini: 4, mock: 1, qbank: 235, chq: 502, "t-flip": 390 };
 const exN = k => { if (k in EXF) return EXF[k]; const h = hash(k, 100); return h < 12 ? 0 : 6 + h * 4; };   // example answer counts, all time
 const exA = k => .5 + hash(k + "a", 45) / 100;
 const fmtN = n => n.toLocaleString("en-GB");
-const drawTr = g => { $("#tr-all").innerHTML = GRP.filter(x => g === "All" || x === g).map(x => `<div class="grp-h"><h3>${x}</h3><span>10 trainers</span></div><div class="tgrid">${TR.filter(t => t[4] === x).map(([k, i, t, d, , n]) => { const a = exN(k), tried = n ? Math.min(n, k in EXF ? a : Math.round(a * .8)) : 0; return `<a class="tr"><div class="em">${i}</div><div style="flex:1"><b>${t}</b><span>${d}</span>${n ? `<div class="mini"><i style="width:${Math.round(100 * tried / n)}%"></i></div><small>${fmtN(tried)} of ${fmtN(n)} tried</small>` : `<small>${a ? fmtN(a) + " answered" : "Not tried yet"}</small>`}</div></a>`; }).join("")}</div>`).join(""); };
+const drawTr = g => { $("#tr-all").innerHTML = GRP.filter(x => g === "All" || x === g).map(x => `<div class="grp-h"><h3>${x}</h3><span>10 trainers</span></div><div class="tgrid">${TR.filter(t => t[4] === x).map(([k, i, t, d, , n]) => { const a = exN(k), tried = n ? Math.min(n, k in EXF ? a : Math.round(a * .8)) : 0; return `<a class="tr">${glyph(i, GCOL[x])}<div style="flex:1"><b>${t}</b><span>${d}</span>${n ? `<div class="mini"><i style="width:${Math.round(100 * tried / n)}%"></i></div><small>${fmtN(tried)} of ${fmtN(n)} tried</small>` : `<small>${a ? fmtN(a) + " answered" : "Not tried yet"}</small>`}</div></a>`; }).join("")}</div>`).join(""); };
 $("#tr-filter").addEventListener("click", e => { const b = e.target.closest("button"); if (b) drawTr(b.textContent); });
-drawTr("All");
-const drawTrt = (k0, f) => {
+drawTr("Recall"); document.querySelectorAll("#tr-filter button").forEach(b => b.classList.toggle("on", b.textContent === "Recall"));
+iconify(document);
+let trtG = "Recall", trtK = "Week", trtF = .12;
+const drawTrt = (k0 = trtK, f = trtF) => { trtK = k0; trtF = f;
   const rows = TR.map(([k, i, t, d, g, n]) => { const a = Math.round(exN(k) * f); return { k, i, t, d, g, n, a, tried: n ? Math.min(n, k in EXF ? a : Math.round(a * .8)) : a, acc: a ? exA(k) : null, last: a ? (f < .05 ? "today" : ["today", "yesterday", "2 days ago", "4 days ago", "last week"][hash(k, 5)]) : "–" }; });
   const used = rows.filter(r => r.a).length, ans = rows.reduce((s, r) => s + r.a, 0), sc = rows.filter(r => r.acc != null), acc = sc.length ? sc.reduce((s, r) => s + r.acc * r.a, 0) / Math.max(1, ans) : 0;
   const col = v => v == null ? "var(--faint)" : v >= .75 ? "#22b07d" : v >= .5 ? "#e0a11e" : "#e5566f";
-  $("#p-trt").innerHTML = `<div class="sec-h" style="margin:10px 14px 0"><h2>Every trainer · ${k0}</h2></div>
+  $("#p-trt").innerHTML = `<div class="top2"><h2>Every trainer · ${k0}</h2><div class="seg" id="trt-g">${GRP.map(g => `<button class="${g === trtG ? "on" : ""}">${g}</button>`).join("")}</div></div>
     <div class="sumrow"><div><b>${used}<small style="font-size:14px;color:var(--faint)">/40</small></b><span>trainers used</span></div><div><b>${fmtN(ans)}</b><span>answers marked</span></div><div><b>${Math.round(acc * 100)}%</b><span>overall accuracy</span></div></div>
     <div class="head"><span></span><span>Trainer</span><span>Answers</span><span>Tried of pool</span><span>Accuracy</span><span>Last used</span></div>` +
-    GRP.map(g => `<div class="g">${g}</div>` + rows.filter(r => r.g === g).map(r => `<div class="row ${r.a ? "" : "off"}"><span class="em">${r.i}</span><div class="nm"><b>${r.t}</b><span>${r.d}</span></div><span class="num">${fmtN(r.a)}</span><div>${r.n ? `<div class="bar"><i style="width:${Math.round(100 * r.tried / r.n)}%"></i></div><span class="last">${fmtN(r.tried)} / ${fmtN(r.n)}</span>` : `<span class="last">no fixed pool</span>`}</div><span class="acc" style="color:${col(r.acc)}">${r.acc == null ? "–" : Math.round(r.acc * 100) + "%"}</span><span class="last">${r.last}</span></div>`).join("")).join("");
+    [trtG].map(g => rows.filter(r => r.g === g).map(r => `<div class="row ${r.a ? "" : "off"}">${glyph(r.i, GCOL[r.g]).replace("em gi", "em gi sm").replace('width="22" height="22"', 'width="16" height="16"')}<div class="nm" title="${r.d}"><b>${r.t}</b><span>${r.d}</span></div><span class="num">${fmtN(r.a)}</span><div>${r.n ? `<div class="bar"><i style="width:${Math.round(100 * r.tried / r.n)}%"></i></div><span class="last">${fmtN(r.tried)} / ${fmtN(r.n)}</span>` : `<span class="last">no fixed pool</span>`}</div><span class="acc" style="color:${col(r.acc)}">${r.acc == null ? "–" : Math.round(r.acc * 100) + "%"}</span><span class="last">${r.last}</span></div>`).join("")).join("");
+  $("#trt-g").onclick = e => { const b = e.target.closest("button"); if (b) { trtG = b.textContent; drawTrt(); } };
 };
+
 
 // progress (example numbers)
 const P = {
