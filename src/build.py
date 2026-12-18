@@ -76,6 +76,7 @@ for n, C in sorted(CHS.items()):
 for n, Q in qfiles.items():
     putj(f"_Data/q/{n:02d}.json", Q)
 putj("_Data/chapters.json", chapters_json)
+putj("_Data/fields.json", {"fields": [{"name": nm, "icon": ic, "from": a0, "to": b0} for (nm, a0, b0), ic in zip(PARTS, ["🧭", "🪐", "🌈", "🌍", "🔭", "⭐", "💥", "⚡", "🌌"])]})
 putj("_Data/glossary.json", glossary)
 putj("_Data/equations.json", equations)
 putj("_Data/book-spec.json", {"chapters": book_spec})
