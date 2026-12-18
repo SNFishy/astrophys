@@ -247,7 +247,7 @@ def build(chapters, cards_by_ch):
     items = []
     for n in allc:
         C = chapters[n]
-        items.append({"c": n, "q": C["teach"] or f"Explain chapter {n} to a friend.", "a": C["meta"].get("oneline", ""), "pts": [p for g, ps in C["spec"] for p in ps][:6], "rows": 8})
+        items.append({"c": n, "q": C["teach"] or f"Explain chapter {n} to a friend.", "a": C["meta"].get("oneline", ""), "pts": [p for x in C["spec"] for p in x["pts"]][:6], "rows": 8})
         for h, body in re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", C["simple"], flags=re.S | re.M):
             bl = [re.sub(r"\[\[[^|\]]*\|([^\]]+)\]\]", r"\1", re.sub(r"^- ", "", x)).replace("[[", "").replace("]]", "") for x in body.split("\n") if x.startswith("- ")]
             if len(bl) >= 2 and not re.search(r"mistake|related|links", h, re.I):
