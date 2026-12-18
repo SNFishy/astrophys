@@ -12,6 +12,7 @@ const GM_QUESTS = [
   ["sy10", "🧩", "Solve 10 synthesis puzzles", w => w.ok("synth"), 10], ["pp15", "🔮", "Predict 15 products correctly", w => w.ok("predict"), 15], ["gl20", "🔤", "Get 20 glossary terms right", w => w.ok("glossary"), 20],
   ["er20", "🔍", "Judge 20 arrow-error steps correctly", w => w.ok("errors"), 20], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
   ["ct8", "🧫", "Identify 8 unknowns from tests", w => w.ok("tests"), 8], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
+  ["rd8", "📖", "Read 8 subtopics in the notes", w => w.cnt("read"), 8], ["sx6", "🧭", "Practise 6 different subtopics", w => w.subs, 6],
   ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["dm15", "✍️", "Draw 15 mechanism steps", w => w.cnt("drawmech"), 15], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1]];
 const gmEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const gmNum = s => { const t = String(s == null ? "" : s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/); if (f) return 100 * f[1] / f[2]; const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
@@ -24,7 +25,7 @@ const gmQuestsFor = monday => { const r = gmRng(Math.floor(monday / 864e5)); con
 async function gmCompute() {
   const ad = app.vault.adapter;
   const rj = async (p, d) => { try { if (await ad.exists(p)) return JSON.parse(await ad.read(p)); } catch (e) {} return d; };
-  const names = ["activity", "focus", "daily", "drill-results", "spectro-results", "recall", "exam-prep", "glossary-results", "tests-results", "errors-results", "spec-ratings", "teachback", "questions", "chapters", "papers", "spec", "badges", "plan"];
+  const names = ["activity", "focus", "daily", "drill-results", "spectro-results", "recall", "exam-prep", "glossary-results", "tests-results", "errors-results", "spec-ratings", "teachback", "questions", "chapters", "papers", "spec", "badges", "plan", "notes-read", "sections"];
   const V = {}; (await Promise.all(names.map(n => rj(`_Data/${n}.json`, ["activity", "focus", "papers"].includes(n) ? [] : {})))).forEach((v, i) => V[names[i]] = v);
   let cards = []; if (window.ocDecks) { try { cards = await window.ocDecks.all(); } catch (e) {} }
   const act = V.activity, vals = o => Object.values(o || {}), H = V.badges || {}, PR = H.__prestige || {};
@@ -47,7 +48,7 @@ async function gmCompute() {
     return { cnt: k => A.filter(a => a.k === k).length, ok: k => A.filter(a => a.k === k && a.s != null && a.s >= 1).length, focus: V.focus.filter(f => f.t >= mon && f.t < end).reduce((s, f) => s + f.min, 0),
       daily: Object.keys(V.daily).filter(k => V.daily[k].done && new Date(k + "T12:00:00").getTime() >= mon && new Date(k + "T12:00:00").getTime() < end).length,
       days: new Set([...A.map(a => gmYMD(a.t)), ...V.focus.filter(f => f.t >= mon && f.t < end).map(f => gmYMD(f.t))]).size,
-      spec: vals(V["spec-ratings"]).filter(r => r.t >= mon && r.t < end).length }; };
+      spec: vals(V["spec-ratings"]).filter(r => r.t >= mon && r.t < end).length, subs: new Set(A.filter(a => a.x && a.k !== "read").map(a => a.x)).size }; };
   const thisMon = gmMonday(Date.now());
   const quests = gmQuestsFor(thisMon).map(([id, icon, text, f, goal]) => { const v = f(weekStats(thisMon)); return { id, icon, text, v: Math.min(v, goal), goal, done: v >= goal }; });
   const first = Math.min(Date.now(), ...act.map(a => a.t), ...V.focus.map(f => f.t));
@@ -78,6 +79,8 @@ async function gmCompute() {
     return { n, title: V.chapters[n].title, crit, met: crit.filter(c => c[1]).length };
   });
   // tiered badges (value minus prestige base)
+  const secAll = Object.values(V.sections || {}).reduce((s, L) => s + (L.length || 0), 0) || 189;
+  const chRead = Object.entries(V.sections || {}).some(([n, L]) => L.length && L.every(x => V["notes-read"][x[0]]));
   const raw = [["time", "⏳", "Time studied", hours, [1, 5, 15, 40, 100], "h", "Time"], ["focus", "⏱️", "Focus sessions", V.focus.length, [1, 10, 30, 75, 150], "", "Time"],
     ["streak", "🔥", "Best study streak", best, [3, 7, 14, 30, 60], " days", "Time"], ["days", "📆", "Days studied", dayset.size, [5, 20, 50, 100, 200], " days", "Time"],
     ["mastery", "👑", "Chapters at gold or better", CH.filter(c => c.met >= 3).length, [1, 5, 10, 20, 31], "", "Chapters"],
@@ -88,6 +91,9 @@ async function gmCompute() {
     ["predict", "🔮", "Products predicted", okc("predict"), [5, 25, 75, 150, 300], "", "Skills"], ["synth", "🧩", "Synthesis routes solved", okc("synth"), [5, 20, 50, 100, 200], "", "Skills"],
     ["cards", "🃏", "Flashcards learned", learned, [50, 250, 750, 1500, 3000], "", "Skills"], ["recall", "🧠", "Recall checks answered", recallN, [10, 50, 150, 300, 600], "", "Skills"],
     ["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"], ["drawmech", "✍️", "Mechanism steps drawn", cnt("drawmech"), [10, 50, 150, 400, 800], "", "Skills"],
+    ["notes", "📖", "Subtopics read in the notes", Object.keys(V["notes-read"]).length, [10, 40, 90, 150, secAll], "", "Chapters"],
+    ["subtopics", "🧭", "Subtopics practised", new Set(act.filter(a => a.x && a.k !== "read").map(a => a.x)).size, [10, 40, 90, 150, secAll], "", "Chapters"],
+    ["topicpapers", "🗂️", "Topic papers sat", new Set(paperEntries.filter(x => /Topic Papers\//.test(x.p)).map(x => x.p)).size, [1, 3, 6, 12, 18], "", "Exams"],
     ["mocks", "⏱️", "Mock exams sat", cnt("mock"), [1, 3, 8, 15, 30], "", "Exams"], ["papers", "📝", "Papers sat", paperEntries.length, [1, 3, 8, 15, 25], "", "Exams"], ["paperbest", "🏆", "Best paper score", papersBest, [40, 55, 70, 80, 90], "%", "Exams"],
     ["daily", "🌟", "Daily 10s completed", dailyDone.length, [1, 7, 20, 50, 100], "", "Exams"], ["perfect", "💯", "Perfect Daily 10s", perfect, [1, 3, 10, 25, 50], "", "Exams"],
     ["spec", "✅", "Spec points rated green", specGreen, [10, 40, 80, 120, specAll], "", "Exams"], ["teach", "🗣️", "Teach-backs written", Object.keys(V.teachback).length, [1, 5, 10, 20, 31], "", "Exams"],
@@ -106,7 +112,8 @@ async function gmCompute() {
     ["first", "📝", "First paper", "Sit your first timed paper", paperEntries.length > 0], ["ace", "🎯", "Ace", "Score 90%+ on a paper", papersBest >= 90],
     ["synoptic", "🧬", "Synoptic", "Score a synoptic paper", paperEntries.some(x => /Synoptic/.test(x.p))], ["perfect1", "💎", "Flawless", "A perfect Daily 10", perfect > 0],
     ["specall", "📋", "Spec surveyor", "Rate every spec point", Object.keys(V["spec-ratings"]).length >= specAll], ["allch", "🌍", "Full circle", "Every chapter at bronze or better", CH.every(c => c.met >= 1)],
-    ["questwk", "🗺️", "Questing", "Complete all three weekly quests", questWeeks > 0], ["sprint", "🏁", "Sprinter", "Hit 20 days of an exam sprint", !!(sprint && sprint.hit >= 20)]]
+    ["questwk", "🗺️", "Questing", "Complete all three weekly quests", questWeeks > 0], ["sprint", "🏁", "Sprinter", "Hit 20 days of an exam sprint", !!(sprint && sprint.hit >= 20)],
+    ["bookworm", "📚", "Bookworm", "Read every subtopic of one chapter in the notes", chRead], ["topical", "🗂️", "Topical", "Sit your first topic paper", paperEntries.some(x => /Topic Papers\//.test(x.p))]]
     .map(([k, i, n, d, ok]) => ({ k, icon: i, name: n, desc: d, ok }));
   // XP
   let xp = 0; const xpDay = {};

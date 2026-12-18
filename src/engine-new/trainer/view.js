@@ -81,9 +81,9 @@ if (typeof dv !== "undefined") {
     };
     const miss = async (q, a, c) => { let m = await rj("_Data/auto-mistakes.json", []); if (!m.some(x => x.q === q)) m.push({ t: Date.now(), src: T.title, q, a, c }); await wj("_Data/auto-mistakes.json", m.slice(-400)); };
     const record = async (s, qText, aText) => {
-      RES = await rj(TR_RES, {}); const r = R(); const x = r[cur.id] = r[cur.id] || { n: 0, ok: 0 }; x.n++; x.ok += s; x.last_s = s; x.last = Date.now(); x.c = cur.c;
+      RES = await rj(TR_RES, {}); const r = R(); const x = r[cur.id] = r[cur.id] || { n: 0, ok: 0 }; x.n++; x.ok += s; x.last_s = s; x.last = Date.now(); x.c = cur.c; if (cur.sec) x.x = cur.sec;
       await wj(TR_RES, RES);
-      const A = await rj(TR_ACT, []); A.push({ t: Date.now(), k: ID, s, c: cur.c }); await wj(TR_ACT, A.slice(-20000));
+      const A = await rj(TR_ACT, []); A.push({ t: Date.now(), k: ID, s, c: cur.c, q: cur.id, x: cur.sec || undefined }); await wj(TR_ACT, A.slice(-20000));
       round.n++; round.s += s; if (s < 1 && qText) await miss(qText, aText, cur.c);
       drawStats();
     };

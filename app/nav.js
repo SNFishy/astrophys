@@ -245,8 +245,36 @@
     if (scroll) { const b = sizer.querySelector(".oc-subbar"); if (b) { const y = b.getBoundingClientRect().top + scrollY - 90; if (scrollY > y) scrollTo({ top: y, behavior: "smooth" }); } }
   };
 
+  // ---------- reading tracker: a notes section counts as read once its heading has sat on screen for 4 s.
+  // _Data/notes-read.json {"12.3": {s: time read in Simple Notes, f: time read in Full notes}}; each first read of the day also logs {k: "read", c, x} to activity.
+  let readObs = null, readSizer = null, readPath = ""; const readTimers = new Map();
+  const ad = () => window.app && window.app.vault && window.app.vault.adapter;
+  const rjs = async (p, d) => { try { if (await ad().exists(p)) return JSON.parse(await ad().read(p)); } catch (e) {} return d; };
+  const wjs = async (p, x) => { try { if (!(await ad().exists("_Data"))) await ad().mkdir("_Data"); } catch (e) {} await ad().write(p, JSON.stringify(x)); };
+  let readQ = Promise.resolve();
+  const markRead = (n, ids, kind) => { readQ = readQ.then(async () => {
+    if (!ad()) return; const R = await rjs("_Data/notes-read.json", {}), d0 = new Date().setHours(0, 0, 0, 0), add = [];
+    for (const id of ids) { const r = R[id] = R[id] || {}; if (!(r[kind] >= d0) && !(r.s >= d0) && !(r.f >= d0)) add.push(id); r[kind] = Date.now(); }
+    await wjs("_Data/notes-read.json", R);
+    if (add.length) { const A = await rjs("_Data/activity.json", []); for (const x of add) A.push({ t: Date.now(), k: "read", c: n, x, p: kind }); await wjs("_Data/activity.json", A.slice(-20000)); }
+  }).catch(e => console.error(e)); };
+  const watchRead = () => {
+    const sz = $("#oc-page .markdown-preview-sizer"), pth = curInfo().path;
+    if (readObs && sz === readSizer && pth === readPath) return; // chrome() repaints often: keep the running timers
+    readSizer = sz; readPath = pth;
+    if (readObs) { readObs.disconnect(); readObs = null; } for (const t of readTimers.values()) clearTimeout(t); readTimers.clear();
+    const cur = curInfo(), sizer = $("#oc-page .markdown-preview-sizer"); if (!sizer || !cur.n || !NOTES.has(cur.page) || !("IntersectionObserver" in window)) return;
+    const kind = cur.page === "Simple Notes" ? "s" : "f", path = cur.path;
+    readObs = new IntersectionObserver(es => { for (const e of es) {
+      const h = e.target;
+      if (e.isIntersecting) { if (!readTimers.has(h)) readTimers.set(h, setTimeout(() => { readTimers.delete(h); if (curInfo().path !== path || !h.isConnected || h.closest(".oc-subhide")) return; const ids = idsOf(h, cur.page); if (ids.length) { markRead(cur.n, ids, kind); readObs && readObs.unobserve(h); } }, 4000)); }
+      else if (readTimers.has(h)) { clearTimeout(readTimers.get(h)); readTimers.delete(h); }
+    } }, { threshold: 0, rootMargin: "0px 0px -20% 0px" });
+    for (const h of sizer.querySelectorAll("h2")) if (idsOf(h, cur.page).length) readObs.observe(h);
+  };
+
   window.OCNav = {
-    paint: async () => { await load(); apply(); paintSide(); paintTabs(); paintSub(); },
+    paint: async () => { await load(); apply(); paintSide(); paintTabs(); paintSub(); watchRead(); },
     toggle, close, sections: () => SECS,
   };
   addEventListener("resize", apply);

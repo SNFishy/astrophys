@@ -105,6 +105,9 @@ for k, t in TR.items():
     SUB.tag(t["items"])
     putj(f"_Data/tr/{k}.json", t)
 tr_counts = {k: len(t["items"]) for k, t in TR.items()}
+# item -> subtopic lookup for the Progress pages (trainer item i of trainer k is "k-i")
+putj("_Data/sec-index.json", {"tr": {k: "|".join(x.get("sec") or "" for x in t["items"]) for k, t in TR.items()},
+                              "qb": {q["id"]: q.get("sec") or "" for q in QB}})
 pool = {"qbank": len(QB), "chq": n_q, "daily": None, "mini": len(minis), "mock": len(QB), "paper": len(PAPERS), "srs": len(equations) + len(glossary), "redo": None, "glossary": len(glossary)}
 putj("_Data/trainers.json", [{"k": k, "i": i, "t": page, "p": page, "d": d, "g": g, "n": tr_counts.get(k, pool.get(k))} for k, page, i, d, g, s in TRAINERS])
 putj("_Data/home.json", {"mechs": n_derivs, "mols": len(re.findall(r"\bR\(\{\s*id:", "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "engine-new/astro3d/models_*.js"))))), "tables": 0, "tablesOk": 0})

@@ -80,3 +80,27 @@ body .markdown-rendered .zg-sec h2 { font-size: 21px !important; font-weight: 70
 .zg-head { display: none; } .zg-seg { margin-top: 4px; }
 html body .zg a.internal-link, html body .zg a.zg-row, html body .zg a.zg-row b, html body .zg a.zg-mc, html body .zg a.zg-badge { color: var(--zink) !important; text-decoration: none !important; }
 html body .zg .zg-n { color: var(--zink) !important; }
+
+/* every subtopic map */
+.zg-map { margin-top: 16px; }
+.zg-key { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--z-muted); }
+.zg-key span { display: inline-flex; align-items: center; gap: 6px; }
+.zg-key i, .zg-cell { display: inline-block; width: 14px; height: 14px; border-radius: 4px; background: #efedff; }
+.zg-map-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 2px 28px; margin-top: 10px; }
+.zg-mrow { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; grid-template-areas: "n t s" "n c c"; align-items: center; gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid var(--zline, rgba(0,0,0,.06)); }
+.zg-mrow em { grid-area: n; font-style: normal; font-size: 12px; font-weight: 600; color: var(--z-faint); }
+.zg-mrow b { grid-area: t; font-weight: 600; font-size: 13.5px; color: var(--z-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.zg-mrow small { grid-area: s; font-size: 12px; color: var(--z-muted); white-space: nowrap; }
+.zg-cells { grid-area: c; display: flex; flex-wrap: wrap; gap: 4px; }
+#oc-page .zg-cell, .zg-cell { width: 22px; height: 14px; border-radius: 4px; text-decoration: none !important; transition: transform .12s; }
+.zg-cell:hover { transform: scale(1.18); }
+.zg-key i.l1, .zg-cell.l1 { background: #c9c1ff; }
+.zg-key i.l2, .zg-cell.l2 { background: #f6a3b4; }
+.zg-key i.l3, .zg-cell.l3 { background: #ffcf7a; }
+.zg-key i.l4, .zg-cell.l4 { background: #3cc596; }
+html.zd .zg-key i, html.zd .zg-cell { background: #2a2650; }
+html.zd .zg-key i.l1, html.zd .zg-cell.l1 { background: #5a4fb0; }
+html.zd .zg-key i.l2, html.zd .zg-cell.l2 { background: #b8475e; }
+html.zd .zg-key i.l3, html.zd .zg-cell.l3 { background: #c08a26; }
+html.zd .zg-key i.l4, html.zd .zg-cell.l4 { background: #1f9a6f; }
+@media (max-width: 600px) { .zg-map-g { grid-template-columns: 1fr; } }

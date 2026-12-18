@@ -1,4 +1,4 @@
-// Progress overview, StudyZen style: Day / Week / Month / All time, study-time chart, streak ring, day dots, totals, every trainer and badges.
+// Progress overview, StudyZen style: Day / Week / Month / All time, study-time chart, streak ring, day dots, totals, every trainer, every subtopic and badges.
 // Needs, earlier on the page: dv.view("_Scripts/decks", {silent: true}) and dv.view("_Scripts/game", {silent: true}).
 //   await dv.view("_Scripts/zenprog", {trainers: [[key, page, emoji, about, group, pool], ...], totals: {qbank, chq, chapters, papers, minis}})
 if (typeof dv !== "undefined") {
@@ -6,7 +6,15 @@ if (typeof dv !== "undefined") {
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const rj = async (p, d) => { try { if (await ad.exists(p)) return JSON.parse(await ad.read(p)); } catch (e) {} return d; };
   const T = (input && input.trainers) || [], TOT = (input && input.totals) || {};
-  const [act, focus, ep] = await Promise.all([rj("_Data/activity.json", []), rj("_Data/focus.json", []), rj("_Data/exam-prep.json", {})]);
+  const [act, focus, ep, SECS, SIDX, TRR, QBR, READ, PAP, CHS] = await Promise.all([rj("_Data/activity.json", []), rj("_Data/focus.json", []), rj("_Data/exam-prep.json", {}),
+    rj("_Data/sections.json", {}), rj("_Data/sec-index.json", { tr: {}, qb: {} }), rj("_Data/tr-results.json", {}), rj("_Data/qbank-results.json", {}), rj("_Data/notes-read.json", {}), rj("_Data/papers.json", []), rj("_Data/chapters.json", {})]);
+  // every subtopic, all time: read in the notes, answers in the trainers and Question Bank (via _Data/sec-index.json), pool size
+  const SS = {}; const sv = id => (SS[id] = SS[id] || { n: 0, ok: 0, tried: 0, pool: 0, last: 0 });
+  for (const [k, str] of Object.entries(SIDX.tr || {})) { const L = str.split("|"); L.forEach(x => { if (x) sv(x).pool++; }); for (const [id, r] of Object.entries(TRR[k] || {})) { const x = r && (r.x || L[Number(id.slice(k.length + 1))]); if (!x || !r.n) continue; const o = sv(x); o.n += r.n; o.ok += r.ok || 0; o.tried++; o.last = Math.max(o.last, r.last || 0); } }
+  for (const [id, x] of Object.entries(SIDX.qb || {})) { if (!x) continue; const o = sv(x); o.pool++; const r = QBR[id]; if (r && r.marks) { o.n++; o.ok += r.got / r.marks; o.tried++; o.last = Math.max(o.last, r.t || 0); } }
+  const SECL = Object.entries(SECS).flatMap(([n, L]) => L.map(([id, t]) => ({ n: Number(n), id, t })));
+  const secState = x => { const o = SS[x.id], rd = READ[x.id], a = o && o.n ? o.ok / o.n : null; return { o, rd, a, lv: a != null ? (a >= .75 ? 4 : a >= .5 ? 3 : 2) : rd ? 1 : 0, mastered: a != null && a >= .75 && o.tried >= 5 }; };
+  const PKIND = {}; for (const x of PAP) PKIND[x.paper] = x.code.slice(0, 2);
   if (!window.ocIconData) { try { window.ocIconData = JSON.parse(await ad.read("_Scripts/icons/icons.json")); } catch (e) { window.ocIconData = { icons: {}, pages: {} }; } }
   const ID = window.ocIconData, GRAD = ["linear-gradient(135deg,#a99cfb,#7c6cf0)", "linear-gradient(135deg,#6fd6c5,#13a57c)", "linear-gradient(135deg,#ffc27a,#f08a3c)", "linear-gradient(135deg,#ff9fb2,#e14b66)", "linear-gradient(135deg,#8fc7ff,#3d8bfd)", "linear-gradient(135deg,#ffd76a,#e0a21e)", "linear-gradient(135deg,#c4a6ff,#9157f0)"];
   const svgOf = (page, s) => { const n = (ID.pages || {})[page], p = n && (ID.icons || {})[n]; return p ? `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>` : ""; };
@@ -52,17 +60,21 @@ if (typeof dv !== "undefined") {
     const dots = Array.from({ length: 49 }, (_, i) => { const d = today - (48 - i) * DAY, n = perDay[d] || 0, l = n === 0 ? 0 : n <= dmx * .25 ? 1 : n <= dmx * .5 ? 2 : n <= dmx * .75 ? 3 : 4; return `<i class="l${l}" title="${new Date(d).toLocaleDateString("en-GB")}: ${n}"></i>`; }).join("");
     const cnt = k => act.filter(a => a.k === k).length, qset = k => new Set(act.filter(a => a.k === k && a.q != null).map(a => a.q)).size;
     const chs = new Set(act.filter(a => a.c != null).map(a => Number(a.c))).size;
+    const pSat = c => Object.entries(ep.papers || {}).filter(([p, sl]) => PKIND[p] === c && Object.values(sl).some(x => x && x.t)).length;
     const bestP = papers.filter(p => p.v != null).sort((a, b) => b.v - a.v)[0];
     const tiles = [[hm(mins), "studied"], [days, "days studied"], [fmt(ev.length), "things done"], [acc == null ? "–" : acc + "%", "accuracy"],
       [`${best} day${best === 1 ? "" : "s"}`, `best streak · now ${cur}`], [Gm ? `Level ${Gm.lv.L}` : "Level 0", Gm ? `${esc(Gm.lv.title)} · ${fmt(Gm.xp)} XP` : "0 XP"],
       [`${fmt(cs.learned)} / ${fmt(cs.total)}`, `flashcards learned · ${cs.mature} mature · ${cs.due} due`], [`${fmt(qset("qbank") || cnt("qbank"))} / ${fmt(TOT.qbank)}`, "Question Bank answered"],
-      [`${fmt(cnt("chq"))} / ${fmt(TOT.chq)}`, "chapter questions tried"], [`${papers.length} / ${fmt(TOT.papers)}`, `papers sat${bestP ? ` · best ${Math.round(100 * bestP.v)}%` : ""}`],
+      [`${fmt(cnt("chq"))} / ${fmt(TOT.chq)}`, "chapter questions tried"], [`${papers.length}`, `paper attempts${bestP ? ` · best ${Math.round(100 * bestP.v)}%` : ""}`],
+      ...[["CH", "chapter papers sat"], ["PP", "practice papers sat"], ["TP", "topic papers sat"]].map(([c, l]) => [`${pSat(c)} / ${PAP.filter(x => x.code.startsWith(c)).length}`, l]),
+      [`${SECL.filter(x => READ[x.id]).length} / ${SECL.length}`, "subtopics read in the notes"], [`${SECL.filter(x => SS[x.id] && SS[x.id].n).length} / ${SECL.length}`, "subtopics practised"],
+      [`${SECL.filter(x => secState(x).mastered).length} / ${SECL.length}`, "subtopics mastered · 75%+ over 5+ questions"],
       [`${cnt("mini")} / ${fmt(TOT.minis)}`, "mini papers marked"], [cnt("mock"), "mock exams sat"], [`${chs} / ${fmt(TOT.chapters)}`, "chapters practised"],
       [Gm ? Gm.B.filter(b => b.tier > 0).length : 0, "badges started"], [Gm ? Gm.A.filter(a => a.ok).length : 0, "achievements"], [cnt("redo"), "mistakes redone"]];
     // every trainer
     const rows = T.filter(t => t[4] === grp).map(([k, page, emo, about, g, pool]) => {
       const e = ev.filter(a => a.k === k), s = e.filter(a => a.s != null), a = s.length ? Math.round(100 * s.reduce((x, y) => x + Number(y.s), 0) / s.length) : null;
-      const tried = pool ? Math.min(pool, new Set(act.filter(x => x.k === k).map(x => x.q != null ? x.q : x.t)).size) : 0, last = e.length ? e[e.length - 1].t : null;
+      const tried = pool ? Math.min(pool, TRR[k] ? Object.keys(TRR[k]).length : new Set(act.filter(x => x.k === k).map(x => x.q != null ? x.q : x.t)).size) : 0, last = e.length ? e[e.length - 1].t : null;
       return { k, page, emo, g, pool, n: e.length, a, tried, last };
     });
     const gev = ev.filter(a => T.some(t => t[0] === a.k)), gsc = gev.filter(a => a.s != null);
@@ -86,6 +98,13 @@ if (typeof dv !== "undefined") {
       <div class="zg-row zg-rh"><span></span><span>Trainer</span><span>Answers</span><span>Tried of pool</span><span>Accuracy</span><span>Last used</span></div>
       ${rows.map(x => link(x.page, `${tile(x.page, GC[x.g], 16, "zg-ti")}<b>${esc(x.page)}</b><span class="zg-n">${fmt(x.n)}</span><span class="zg-pool"><span class="zg-bar"><i style="width:${x.pool ? Math.min(100, 100 * x.tried / x.pool) : 0}%"></i></span><small>${fmt(x.tried)} / ${fmt(x.pool)}</small></span><span class="zg-acc ${accCol(x.a)}">${x.a == null ? "–" : x.a + "%"}</span><span class="zg-last">${ago(x.last)}</span>`, "zg-row" + (x.n ? "" : " is-off"))).join("")}
     </div>
+    <div class="zg-card zg-map">
+      <div class="zg-trt-h"><h2>Every subtopic · all time</h2><div class="zg-key"><span><i class="l0"></i>Not started</span><span><i class="l1"></i>Read</span><span><i class="l2"></i>Under 50%</span><span><i class="l3"></i>50–74%</span><span><i class="l4"></i>75%+</span></div></div>
+      <div class="zg-map-g">${Object.keys(SECS).map(Number).sort((a, b) => a - b).map(n => { const L = SECL.filter(x => x.n === n), st = L.map(secState), ch = CHS[n] || {};
+        return `<div class="zg-mrow"><em>${n}</em><b title="${esc(ch.title)}">${esc(ch.title || "Chapter " + n)}</b><span class="zg-cells">${L.map((x, i) => { const q = st[i], o = q.o;
+          const tip = `${x.id} ${x.t}\n${q.rd ? `Read ${ago(Math.max(q.rd.s || 0, q.rd.f || 0))}` : "Not read yet"}${o && o.n ? ` · ${fmt(o.n)} answers, ${Math.round(100 * q.a)}%` : ""} · tried ${fmt(o ? o.tried : 0)} of ${fmt(o ? o.pool : 0)} questions`;
+          return `<a class="zg-cell l${q.lv}" data-sub="${esc(x.id)}" data-n="${n}" title="${esc(tip)}" href="#/${encodeURI((ch.folder || "") + "/" + String(n).padStart(2, "0") + " Simple Notes")}"></a>`; }).join("")}</span><small>${st.filter(q => q.rd).length}/${L.length} read · ${st.filter(q => q.o && q.o.n).length}/${L.length} practised</small></div>`; }).join("")}</div>
+    </div>
     ${LITE ? "" : `<div class="zg-sec"><h2>More progress pages</h2></div>
     <div class="zg-more">${[["All-Time Stats", "e-chart", 4, "Everything, all time"], ["Quests and Records", "g-map", 5, "Quests and bests"], ["Badges", "g-medal", 6, "Bronze to diamond"], ["Weak Spots", "i-flame", 0, "Where marks are lost"], ["Progress Report", "g-swap", 1, "This week vs last"], ["Focus Timer", "g-timer", 2, "Timed sessions"], ["Study Plan", "g-compass", 3, "What to do next"], ["Mistake Log", "g-day", 4, "Everything you got wrong"]]
       .map(([p, ic, ci, d]) => link(p, `${tile(p, ci, 20, "oc-gi")}<div><b>${p}</b><span>${d}</span></div>`, "zg-mc")).join("")}</div>`}
@@ -93,6 +112,7 @@ if (typeof dv !== "undefined") {
   };
   paint();
   root.addEventListener("click", e => {
+    const sc = e.target.closest("[data-sub]"); if (sc) { try { sessionStorage.setItem("astro:sub:" + sc.dataset.n, sc.dataset.sub); } catch (er) {} return; }
     const r = e.target.closest("[data-r]"); if (r) { range = r.dataset.r; localStorage.setItem("astro:prog-range", range); paint(); return; }
     const g = e.target.closest("[data-g]"); if (g) { grp = g.dataset.g; localStorage.setItem("astro:prog-grp", grp); paint(); }
   });

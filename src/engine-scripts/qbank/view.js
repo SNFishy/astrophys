@@ -10,7 +10,7 @@ if (typeof dv !== "undefined") {
   const Q = JSON.parse(await ad.read("_Data/qbank.json"));
   const rj = async (p, d) => { try { if (await ad.exists(p)) return JSON.parse(await ad.read(p)); } catch (e) {} return d; };
   const wj = async (p, o) => { if (!(await ad.exists("_Data"))) await ad.mkdir("_Data"); await ad.write(p, JSON.stringify(o)); };
-  const logAct = async (k, s, c) => { const a = await rj(QB_ACT, []); a.push({ t: Date.now(), k, s, c }); await wj(QB_ACT, a.slice(-20000)); };
+  const logAct = async (k, s, c, q, x) => { const a = await rj(QB_ACT, []); a.push({ t: Date.now(), k, s, c, q, x: x || undefined }); await wj(QB_ACT, a.slice(-20000)); };
   const img = p => { const f = app.vault.getAbstractFileByPath(p); return f ? app.vault.getResourcePath(f) : ""; };
   const rich = s => qbEsc(s).replace(/@@img:(.+?)\|(.*?)@@/g, (_, p, c) => `<figure class="qb-fig"><img src="${img(p)}">${c ? `<figcaption>${c}</figcaption>` : ""}</figure>`)
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*\n]+?)\*/g, "$1<i>$2</i>").replace(/\n/g, "<br>");
@@ -45,7 +45,7 @@ if (typeof dv !== "undefined") {
     res = await rj(QB_RES, {}); const x = res[cur.id] = res[cur.id] || { n: 0, box: 0 };
     x.n++; x.got = got; x.marks = cur.marks; x.last = Date.now(); x.ch = cur.chapter; x.type = cur.type;
     x.box = got >= cur.marks ? (x.box || 0) + 1 : got > 0 ? Math.max(1, (x.box || 0) - 1) : 0;
-    await wj(QB_RES, res); await logAct("qbank", cur.marks ? got / cur.marks : 0, cur.chapter);
+    await wj(QB_RES, res); await logAct("qbank", cur.marks ? got / cur.marks : 0, cur.chapter, cur.id, cur.sec);
     if (got < cur.marks) await ocMiss("Question Bank", cur.q.replace(/@@img:.*?@@/g, "(structure)").replace(/\s*\[\d+\]\s*$/, "") + (cur.type === "mcq" && cur.options ? " " + cur.options.map((o, i) => "ABCD"[i] + ") " + o).join("  ") : ""), (cur.type === "mcq" ? cur.answer + ". " : "") + cur.ms.join(" ").replace(/@@img:.*?@@/g, "(structure)"), cur.chapter);
   };
   const drawCard = () => {
