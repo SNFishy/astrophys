@@ -43,18 +43,50 @@ await dv.view("_Scripts/recall", {chapter: 16})
 - 20 $M_\odot$ star; 25 neutrinos; $10^{44}$ J in light vs $10^{46}$ J in neutrinos.
 - [[16 Definitions#Neutronisation|Neutronisation]] $p + e^- \to n + \nu_e$.
 
+**In plain words.** In 1987 a star exploded in the Large Magellanic Cloud, the nearest supernova seen since telescopes were invented. Its progenitor star had been catalogued beforehand, a blue supergiant of about 20 solar masses.
+
+Crucially, about two dozen neutrinos were caught in underground detectors a few hours before the light brightened. That confirmed the theory that a core-collapse supernova is driven by a burst of neutrinos from a newly formed neutron star.
+
+**In plain words.** When a massive star's iron core passes about 1.4 solar masses it collapses in under a second, from Earth-size to about 20 km. Electrons are pushed into protons to make neutrons and neutrinos. The collapse stops suddenly when the core reaches nuclear density, and infalling matter rebounds.
+
+The gravitational energy released, about $10^{46}$ J, comes out mostly as neutrinos. Only about 1% needs to be absorbed by the surrounding layers to blast them outwards, creating the explosion we see.
+
 ## Neutron stars (16.3)
 - 10 km, 1.4–2 $M_\odot$, nuclear density; maximum mass 2–3 $M_\odot$.
 
+**In plain words.** A neutron star is what remains: about 1.4 solar masses squeezed into a ball about 20 km across, with the density of an atomic nucleus, about $10^{17}$ kg m⁻³. A teaspoon would weigh about a billion tonnes.
+
+Neutron degeneracy pressure and nuclear forces hold it up. There is a maximum mass, about 2–3 solar masses, above which nothing can stop collapse to a black hole.
+
 ## Remnants (16.4)
 - Shock, explosive nucleosynthesis, Ni → Co → Fe light curve; Cas A, Crab.
+
+**In plain words.** The explosion throws the star's layers into space at thousands of km per second, creating an expanding supernova remnant that glows for thousands of years in radio, light and X-rays as it sweeps up gas.
+
+The ejected material is rich in elements made by fusion and in the explosion itself, including oxygen, silicon, calcium, iron and many heavier elements. Mixed into new clouds, it becomes part of later stars and planets, including the atoms in our bodies.
 
 ## Pulsars (16.5–16.7)
 - [[16 Definitions#Lighthouse model|Lighthouse model]]; $\omega \propto R^{-2}$, $B \propto R^{-2}$.
 - [[16 Definitions#Spin-down power|$\dot E = 4\pi^2I\dot P/P^3$]]; age $P/2\dot P$; $B \approx 3.2\times10^{15}\sqrt{P\dot P}$ T.
 
+**In plain words.** Pulsars were discovered in 1967 as radio sources ticking with perfectly regular pulses. They are spinning neutron stars that beam radiation from their magnetic poles. Because the magnetic axis is tilted from the spin axis, the beams sweep round like a lighthouse, and we see a pulse each time one crosses Earth.
+
+Periods range from about a millisecond to several seconds. The regularity makes pulsars superb clocks.
+
+**In plain words.** Collapse explains both the fast spin and the strong magnetic field. Angular momentum is conserved, so shrinking from a radius of hundreds of thousands of km to 10 km makes the core spin enormously faster, like a skater pulling in their arms.
+
+Magnetic flux is also conserved, so squeezing the field lines into a tiny area multiplies the field strength by billions, giving about $10^8$ T. Only a neutron star could spin this fast without flying apart.
+
+**In plain words.** A spinning, magnetised neutron star acts like a dynamo, radiating energy and accelerating particles. That energy comes from its rotation, so it gradually slows down. Measuring the period and how fast it increases gives the energy loss rate.
+
+The Crab pulsar, left by the supernova of 1054, loses energy at a rate that exactly matches the power needed to light up the surrounding Crab Nebula with synchrotron radiation.
+
 ## Types (16.8)
 - Ia: exploding white dwarf, standard candle. II/Ib/Ic: core collapse.
+
+**In plain words.** Supernovae are classified by their spectra. Type II show hydrogen lines: core collapse of massive stars that kept their hydrogen envelopes. Types Ib and Ic lack hydrogen (and Ic lacks helium): massive stars that lost their outer layers before collapsing.
+
+Type Ia also lack hydrogen but are different: a white dwarf exploding by runaway carbon fusion, leaving no remnant. Their similar peak brightness makes them standard candles for cosmology.
 
 > [!why] Why it matters
 > Supernovae make and spread heavy elements, leave neutron stars and black holes, and Type Ia explosions measure the expansion of the Universe.
