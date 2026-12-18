@@ -53,7 +53,6 @@ def build(dst, counts):
     # ---------- chapter steps: Mechanisms -> Derivations
     P.rep("chapters/view.js", 'const CP_COLS = ["Source", "Simple", "Mechs", "Cards", "Questions", "Paper"];', 'const CP_COLS = ["Source", "Simple", "Derivs", "Cards", "Questions", "Paper"];')
     P.rep("chapters/view.js", 'Mechs: "Mechanisms"', 'Derivs: "Derivations"')
-    P.rep("chapters/view.js", "${c.mechanisms} mechanisms", "${c.mechanisms} derivations")
     P.rep("home/view.js", 'Mechs: "Mechanisms"', 'Derivs: "Derivations"')
     P.rep("home/view.js", '"Mechs"', '"Derivs"', count=0)
     P.rep("home/view.js", "${ch.mechanisms} mechanisms", "${ch.mechanisms} derivations")

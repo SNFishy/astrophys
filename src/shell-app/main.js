@@ -211,7 +211,6 @@
     // the vault's Look and Feel settings
     try { new Function(await V.read("_Scripts/looks/apply.js"))(); window.__ocLooks = 1; window.ocLooksApply && window.ocLooksApply(); } catch (e) { console.warn(e); }
     await route();
-    window.OCSide && window.OCSide.start();
     document.body.classList.add("oc-booted");
     window.OCSync && window.OCSync.start();
     // a daily backup of everything you've saved, on this device
