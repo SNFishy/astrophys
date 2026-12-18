@@ -117,11 +117,11 @@ def pages(S):
     out[T + "Revision Planner.md"] = tool_page("Revision Planner", "Exam Prep", "A day-by-day plan to your exam date", [dv("planner")])
     out[T + "Spec Checklist.md"] = tool_page("Spec Checklist", "Exam Prep", f"Two checklists: the **Course spec** ({S['spec']} learning outcomes for AstroPhys) and the **Notes spec** (every section of the notes, with its key points)", [dv("spec")],
                                              "Rate each line *Not yet*, *Shaky* or *Got it*. Open a block to see its points, use *read* to jump to that section of the notes, and *practise* to open the Question Bank on that chapter. Your ratings are saved separately for each tab.")
-    out[T + "All-Time Stats.md"] = tool_page("All-Time Stats", "Progress", "Everything you have done, all time", [dv("decks", raw="{silent: true}"), dv("game", raw="{silent: true}"), dv("alltime")])
-    out[T + "Progress Report.md"] = tool_page("Progress Report", "Progress", "This week against last week", [dv("decks", {"silent": True}), dv("progress")])
-    out[T + "Quests and Records.md"] = tool_page("Quests and Records", "Progress", "Weekly quests, personal bests and records", [dv("decks", raw="{silent: true}"), dv("game", raw='{panel: "quests"}')])
-    out[T + "Badges.md"] = tool_page("Badges", "Progress", "Bronze, silver, gold, platinum and diamond, then prestige", [dv("decks", {"silent": True}), dv("badges")])
-    out[T + "Weak Spots.md"] = tool_page("Weak Spots", "Progress", "Where you lose marks, from your papers, trainers, recall checks and mistake log", [dv("heatmap")],
+    out[T + "All-Time Stats.md"] = tool_page("All-Time Stats", "Progress", "Everything you have done, all time", [dv("decks", raw="{silent: true}"), dv("game", raw="{silent: true}"), dv("zenprog", dict(S["zenprog"], range="All time", lite=True)), dv("alltime")])
+    out[T + "Progress Report.md"] = tool_page("Progress Report", "Progress", "This week against last week", [dv("decks", {"silent": True}), dv("game", raw="{silent: true}"), dv("zenprog", dict(S["zenprog"], range="Week", lite=True)), dv("progress")])
+    out[T + "Quests and Records.md"] = tool_page("Quests and Records", "Progress", "Weekly quests, personal bests and records", [dv("decks", raw="{silent: true}"), dv("game", raw="{silent: true}"), dv("zenprog", dict(S["zenprog"], lite=True)), dv("game", raw='{panel: "quests"}')])
+    out[T + "Badges.md"] = tool_page("Badges", "Progress", "Bronze, silver, gold, platinum and diamond, then prestige", [dv("decks", {"silent": True}), dv("game", raw="{silent: true}"), dv("zenprog", dict(S["zenprog"], lite=True)), dv("badges")])
+    out[T + "Weak Spots.md"] = tool_page("Weak Spots", "Progress", "Where you lose marks, from your papers, trainers, recall checks and mistake log", [dv("decks", {"silent": True}), dv("game", raw="{silent: true}"), dv("zenprog", dict(S["zenprog"], lite=True)),dv("heatmap")],
                                          "Red cells are your weakest areas, and grey cells have no data yet. Click a chapter to open it. The *Focus next* list at the top combines every measure.")
     out[T + "Focus Timer.md"] = tool_page("Focus Timer", "Progress", "Timed focus sessions that count towards your level", [dv("focus")])
     out[T + "Study Plan.md"] = tool_page("Study Plan", "Exam Prep", "What to do next, chapter by chapter", [dv("plan")])

@@ -25,7 +25,8 @@ if (typeof dv !== "undefined") {
   let cur = 0; for (let d = perDay[today] ? today : today - DAY; perDay[d]; d -= DAY) cur++;
   const start = allDays[0] || today;
   const GROUPS = ["Recall", "Understanding", "Calculation", "Exam Practice"], GC = { "Recall": 0, "Understanding": 1, "Calculation": 2, "Exam Practice": 3 };
-  let range = localStorage.getItem("astro:prog-range") || "All time", grp = localStorage.getItem("astro:prog-grp") || "Recall";
+  const LITE = !!(input && input.lite);
+  let range = (input && input.range) || localStorage.getItem("astro:prog-range") || "All time", grp = localStorage.getItem("astro:prog-grp") || "Recall";
   const root = dv.container.createDiv({ cls: "zg" });
   const minsIn = (a, b) => new Set(act.filter(x => x.t >= a && x.t < b).map(x => Math.floor(x.t / 6e4))).size + focus.filter(f => f.t >= a && f.t < b).reduce((s, f) => s + (f.min || 0), 0);
   const hm = m => m >= 60 ? `${Math.floor(m / 60)}h ${m % 60}m` : `${m}m`;
@@ -85,10 +86,10 @@ if (typeof dv !== "undefined") {
       <div class="zg-row zg-rh"><span></span><span>Trainer</span><span>Answers</span><span>Tried of pool</span><span>Accuracy</span><span>Last used</span></div>
       ${rows.map(x => link(x.page, `${tile(x.page, GC[x.g], 16, "zg-ti")}<b>${esc(x.page)}</b><span class="zg-n">${fmt(x.n)}</span><span class="zg-pool"><span class="zg-bar"><i style="width:${x.pool ? Math.min(100, 100 * x.tried / x.pool) : 0}%"></i></span><small>${fmt(x.tried)} / ${fmt(x.pool)}</small></span><span class="zg-acc ${accCol(x.a)}">${x.a == null ? "–" : x.a + "%"}</span><span class="zg-last">${ago(x.last)}</span>`, "zg-row" + (x.n ? "" : " is-off"))).join("")}
     </div>
-    <div class="zg-sec"><h2>More progress pages</h2></div>
+    ${LITE ? "" : `<div class="zg-sec"><h2>More progress pages</h2></div>
     <div class="zg-more">${[["All-Time Stats", "e-chart", 4, "Everything, all time"], ["Quests and Records", "g-map", 5, "Quests and bests"], ["Badges", "g-medal", 6, "Bronze to diamond"], ["Weak Spots", "i-flame", 0, "Where marks are lost"], ["Progress Report", "g-swap", 1, "This week vs last"], ["Focus Timer", "g-timer", 2, "Timed sessions"], ["Study Plan", "g-compass", 3, "What to do next"], ["Mistake Log", "g-day", 4, "Everything you got wrong"]]
-      .map(([p, ic, ci, d]) => link(p, `${tile(p, ci, 20, "oc-gi")}<div><b>${p}</b><span>${d}</span></div>`, "zg-mc")).join("")}</div>
-    ${B.length ? `<div class="zg-sec"><h2>Badges</h2>${link("Badges", "All badges")}</div><div class="zg-badges">${B.map(b => { const t = TIER[Math.min(5, b.tier)]; return link("Badges", `<span class="zg-medal" style="background:radial-gradient(circle at 35% 30%, ${t[1]}, ${t[2]})">${esc(b.icon)}</span><b>${esc(b.name)}</b><span>${b.tier ? `${t[0]} · ${fmt(Math.round(b.total || b.v))}${b.unit || ""}` : "Locked"}</span>`, "zg-badge"); }).join("")}</div>` : ""}`;
+      .map(([p, ic, ci, d]) => link(p, `${tile(p, ci, 20, "oc-gi")}<div><b>${p}</b><span>${d}</span></div>`, "zg-mc")).join("")}</div>`}
+    ${!LITE && B.length ? `<div class="zg-sec"><h2>Badges</h2>${link("Badges", "All badges")}</div><div class="zg-badges">${B.map(b => { const t = TIER[Math.min(5, b.tier)]; return link("Badges", `<span class="zg-medal" style="background:radial-gradient(circle at 35% 30%, ${t[1]}, ${t[2]})">${esc(b.icon)}</span><b>${esc(b.name)}</b><span>${b.tier ? `${t[0]} · ${fmt(Math.round(b.total || b.v))}${b.unit || ""}` : "Locked"}</span>`, "zg-badge"); }).join("")}</div>` : ""}`;
   };
   paint();
   root.addEventListener("click", e => {
