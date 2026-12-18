@@ -148,8 +148,14 @@ def fm_of(text):
 
 
 files, hashes, fms = [], {}, {}
+from zen import zen_css
 for rel in sorted(FILES):
     data = FILES[rel]
+    if rel.endswith(".css"):
+        data = zen_css(data.decode("utf-8")).encode("utf-8")
+    elif rel.startswith("_Scripts/") and rel.endswith(".js"):
+        # inline CSS inside the views' templates: the gold accent follows the theme accent
+        data = re.sub(rb'((?:color|background|background-color|border-color|stroke|fill|--c|--a|--tc|--nc)\s*:\s*)#f5c542', rb'\1var(--oc-accent)', data)
     dst = os.path.join(V, rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     open(dst, "wb").write(data)
@@ -160,6 +166,9 @@ for rel in sorted(FILES):
         if f:
             fms[rel] = f
 shutil.copytree(os.path.join(HERE, "shell-app"), os.path.join(OUT, "app"))
+for f in os.listdir(os.path.join(OUT, "app")):
+    if f.endswith(".css") and f != "zen.css":
+        fp = os.path.join(OUT, "app", f); css = zen_css(open(fp, encoding="utf-8").read()); open(fp, "w", encoding="utf-8").write(css)
 ver = hashlib.sha1(json.dumps(hashes, sort_keys=True).encode()).hexdigest()[:10]
 appver = hashlib.sha1(b"".join(open(os.path.join(r, f), "rb").read() for r, d, fs in sorted(os.walk(os.path.join(OUT, "app"))) for f in sorted(fs))).hexdigest()[:10]
 man = {"v": ver, "app": appver, "built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "files": files, "h": [hashes[f] for f in files], "fm": fms}

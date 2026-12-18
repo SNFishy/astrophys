@@ -75,7 +75,7 @@ if (typeof dv !== "undefined") {
   h += `<div class="at2-two">${trainers}${side}</div>`;
   // chapters as tiles
   const done = chs.filter(c => byCh[c]).length;
-  h += `<div class="at2-card"><div class="at2-h"><b>Chapters</b><span>${done}/${chs.length} practised · tap one to open it</span><span class="at2-leg"><i style="background:#fb7185"></i>&lt;50% <i style="background:#f5c542"></i>50–74% <i style="background:#2dd4bf"></i>75%+</span></div>
+  h += `<div class="at2-card"><div class="at2-h"><b>Chapters</b><span>${done}/${chs.length} practised · tap one to open it</span><span class="at2-leg"><i style="background:#fb7185"></i>&lt;50% <i style="background:var(--oc-accent)"></i>50–74% <i style="background:#2dd4bf"></i>75%+</span></div>
     <div class="at2-chs">${chs.map(c => { const x = byCh[c], v = x ? x.s / x.n : null; return `<a class="at2-ch ${x ? "" : "is-off"}" data-l="${String(c).padStart(2, "0")} Simple Notes" style="--c:${colr(v)}" title="${atEsc((chapters[c] || {}).title || "")}"><div class="at2-cht"><b>${c}</b><span>${x ? pc(v) : "–"}</span></div><em>${atEsc((chapters[c] || {}).title || "")}</em><div class="at2-chb"><i style="width:${v == null ? 0 : Math.round(100 * v)}%"></i></div><small>${x ? `${x.n} answer${x.n === 1 ? "" : "s"}` : "not started"}</small></a>`; }).join("")}</div></div>`;
   // ---- sub-tabs: Overview | Questions
   const wrap = dv.container.createDiv({ cls: "ot at at2" });

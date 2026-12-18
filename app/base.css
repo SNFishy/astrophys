@@ -55,7 +55,7 @@ button.mod-cta { background: var(--interactive-accent); color: var(--text-on-acc
 .markdown-rendered a { color: var(--link-color); }
 .markdown-rendered a.internal-link { text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .markdown-rendered a.internal-link.is-unresolved { opacity: .6; }
-.markdown-rendered a.tag { background: rgba(245, 197, 66, .12); color: var(--text-accent); border-radius: 999px; padding: 1px 8px; font-size: .85em; text-decoration: none; }
+.markdown-rendered a.tag { background: rgba(var(--oc-accent-rgb), .12); color: var(--text-accent); border-radius: 999px; padding: 1px 8px; font-size: .85em; text-decoration: none; }
 .markdown-rendered ul, .markdown-rendered ol { padding-inline-start: 1.6em; margin: .6em 0; }
 .markdown-rendered li { margin: .15em 0; }
 .markdown-rendered hr { border: 0; border-top: 1px solid var(--background-modifier-border); margin: 2em 0; }

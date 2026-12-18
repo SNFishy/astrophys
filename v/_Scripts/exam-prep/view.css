@@ -97,4 +97,4 @@
 .ep-pdf { font-size: .8em !important; padding: 4px 12px !important; line-height: 1.2; }
 .ep-pdfs { align-items: center; }
 .ep-mod-head { border-bottom: 1px solid color-mix(in srgb, var(--c) 25%, transparent); }
-.ep-tick { border-color: color-mix(in srgb, var(--c) 55%, var(--background-modifier-border)); color: color-mix(in srgb, var(--c) 70%, #9aa3b2); }
+.ep-tick { border-color: color-mix(in srgb, var(--c) 55%, var(--background-modifier-border)); color: color-mix(in srgb, var(--c) 70%, var(--text-muted)); }

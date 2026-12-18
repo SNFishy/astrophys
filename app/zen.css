@@ -1,0 +1,235 @@
+/* ============================================================
+   AstroPhys "Zen" design (StudyZen-inspired): lavender light theme + indigo dark theme,
+   Plus Jakarta Sans, a floating icon rail on wide screens and a rounded tab bar on phones.
+   Loaded last. Colours in the other stylesheets were turned into variables at build time
+   (lib/zen.py), so the two theme blocks below re-colour the whole site.
+   ============================================================ */
+
+/* ---------- 1. theme variables ---------- */
+html.zl body, html.zl body.theme-dark {
+  --zbg: #ece9fb; --zcard: #ffffff; --zcard2: #f4f2ff; --zink: #1d1a3a; --zmuted: #6b6889; --zfaint: #9a97b5;
+  --ink-rgb: 60, 45, 160; --zline: rgba(80, 70, 160, .10); --zacc: #6c5ce7; --zacc2: #8b7cf6; --zacc-rgb: 108, 92, 231;
+  --zshadow: 0 10px 30px -14px rgba(76, 60, 180, .28), 0 2px 6px rgba(76, 60, 180, .05);
+  --bg-rgb: 244, 242, 255; --shade-rgb: 60, 45, 160; --z-good: #13a57c; --z-bad: #e14b66;
+}
+html.zd body, html.zd body.theme-dark {
+  --zbg: #0f0d1f; --zcard: #1b1833; --zcard2: #252145; --zink: #ecebfa; --zmuted: #a29fc4; --zfaint: #6f6b93;
+  --ink-rgb: 255, 255, 255; --zline: rgba(255, 255, 255, .07); --zacc: #8b7cf6; --zacc2: #a99cfb; --zacc-rgb: 139, 124, 246;
+  --zshadow: 0 12px 32px -14px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 255, 255, .04);
+  --bg-rgb: 15, 13, 31; --shade-rgb: 0, 0, 0; --z-good: #2dd4bf; --z-bad: #fb7185;
+}
+html.zl body, html.zd body, html.zl body.theme-dark, html.zd body.theme-dark,
+html.zl .oc-site.oc-book .markdown-preview-sizer, html.zl .oc-site.oc-exam .markdown-preview-sizer,
+html.zd .oc-site.oc-book .markdown-preview-sizer, html.zd .oc-site.oc-exam .markdown-preview-sizer,
+html.zl .oc-site.oc-book .callout[data-callout="site"], html.zd .oc-site.oc-book .callout[data-callout="site"],
+html.zl .oc-site.oc-exam .callout[data-callout="site"], html.zd .oc-site.oc-exam .callout[data-callout="site"] {
+  --background-primary: var(--zbg); --background-primary-alt: var(--zcard2); --background-secondary: var(--zcard2); --background-secondary-alt: var(--zcard);
+  --background-modifier-border: var(--zline); --background-modifier-border-hover: rgba(var(--ink-rgb), .18); --background-modifier-border-focus: var(--zacc);
+  --background-modifier-hover: rgba(var(--ink-rgb), .06); --background-modifier-active-hover: rgba(var(--zacc-rgb), .14);
+  --background-modifier-form-field: var(--zcard); --background-modifier-form-field-highlighted: var(--zcard);
+  --text-normal: var(--zink); --text-muted: var(--zmuted); --text-faint: var(--zfaint); --text-on-accent: #fff; --text-accent: var(--zacc);
+  --text-selection: rgba(var(--zacc-rgb), .25); --text-highlight-bg: rgba(var(--zacc-rgb), .2);
+  --interactive-normal: var(--zcard); --interactive-hover: var(--zcard2); --interactive-accent: var(--zacc); --interactive-accent-hover: var(--zacc2);
+  --link-color: var(--zacc); --link-external-color: var(--zacc); --code-background: rgba(var(--ink-rgb), .06); --code-normal: var(--zink);
+  --h1-color: var(--zink); --h2-color: var(--zink); --h3-color: var(--zink); --dropdown-background: var(--zcard); --dropdown-background-hover: var(--zcard2);
+  --s-bg: var(--zbg); --s-card: var(--zcard); --s-card-h: var(--zcard2); --s-line: var(--zline); --s-chip: rgba(var(--zacc-rgb), .10); --s-r: 20px;
+  --oc-card: var(--zcard); --oc-border: var(--zline); --oc-radius: 20px;
+  --oc-accent: var(--zacc); --oc-accent-rgb: var(--zacc-rgb); --oc-accent-soft: rgba(var(--zacc-rgb), .12);
+  --oc-gold: var(--zacc); --oc-gold-rgb: var(--zacc-rgb); --oc-violet: var(--zacc);
+  --pg-ink: var(--zink); --pg-muted: var(--zmuted); --pg-faint: var(--zfaint); --pg-line: var(--zline); --pg-tint: var(--zcard2);
+  --bk-blue: var(--zacc); --bk-teal: var(--zacc);
+  --g-1: var(--zink); --g-2: var(--zmuted); --g-3: var(--zmuted); --g-4: var(--zfaint); --g-5: var(--zline); --g-6: var(--zcard2);
+  --font-text-theme: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-interface: var(--font-text-theme); --s-font: var(--font-text-theme);
+  --radius-m: 12px; --radius-l: 18px; --callout-radius: 18px; --button-radius: 999px;
+}
+html.zl { background: #ece9fb; color-scheme: light; }
+html.zd { background: #0f0d1f; color-scheme: dark; }
+html.zl body, html.zd body { color: var(--zink); letter-spacing: .003em; font-feature-settings: "cv11", "ss01"; }
+html.zl body { background: radial-gradient(900px 520px at 85% -5%, #d9d2ff, transparent 60%), radial-gradient(800px 500px at -10% 100%, #dfe8ff, transparent 60%), linear-gradient(180deg, #f1eeff, #e8e5f8) fixed; }
+html.zd body { background: radial-gradient(900px 520px at 85% -5%, rgba(108, 92, 231, .28), transparent 60%), radial-gradient(800px 500px at -10% 100%, rgba(60, 90, 200, .18), transparent 60%), linear-gradient(180deg, #13112a, #0c0a1a) fixed; }
+html.zl .markdown-preview-view, html.zd .markdown-preview-view,
+html.zl .oc-site.oc-book.markdown-preview-view, html.zl .oc-site.oc-book .markdown-preview-view, html.zl .oc-site.oc-exam.markdown-preview-view, html.zl .oc-site.oc-exam .markdown-preview-view,
+html.zd .oc-site.oc-book.markdown-preview-view, html.zd .oc-site.oc-book .markdown-preview-view, html.zd .oc-site.oc-exam.markdown-preview-view, html.zd .oc-site.oc-exam .markdown-preview-view { background: transparent !important; }
+html.zl #oc-splash { background: #ece9fb; } html.zd #oc-splash { background: #0f0d1f; }
+.oc-splash-name { color: var(--zink, #1d1a3a) !important; }
+html.zl body::after, html.zd body::after { background: var(--zacc); }
+
+/* book and exam pages: the sheet becomes one big white card */
+html.zl .oc-site.oc-book .markdown-preview-sizer, html.zl .oc-site.oc-exam .markdown-preview-sizer,
+html.zd .oc-site.oc-book .markdown-preview-sizer, html.zd .oc-site.oc-exam .markdown-preview-sizer {
+  background: var(--zcard) !important; color: var(--zink); border: 0 !important; border-radius: 28px !important; box-shadow: var(--zshadow) !important; --h2-color: var(--zacc); --h3-color: var(--zink);
+}
+
+/* ---------- 2. type ---------- */
+html.zl .oc-site, html.zd .oc-site { font-family: var(--font-text-theme); }
+.oc-site h1, .oc-site .markdown-preview-sizer h1 { font-weight: 800 !important; letter-spacing: -.018em !important; }
+.oc-site h2, .oc-site h3 { letter-spacing: -.012em !important; font-weight: 700 !important; }
+.oc-site b, .oc-site strong, .oc-site td, .oc-site .num { font-variant-numeric: tabular-nums; }
+
+/* ---------- 3. surfaces: cards, callouts, buttons, inputs ---------- */
+.oc-site .callout:not([data-callout="site"]):not([data-callout="subnav"]):not([data-callout="tabs"]):not([data-callout="crumbs"]):not([data-callout="lede"]):not([data-callout="pagefoot"]) {
+  border-radius: 20px !important; border-color: var(--zline) !important; box-shadow: var(--zshadow);
+}
+.oc-site button:not(.clickable-icon), .oc-site .mod-cta, .oc-btn { border-radius: 999px; }
+.oc-site button.mod-cta, .oc-site .mod-cta, .oc-btn, .oc-web .oc-btn { background: var(--zacc) !important; color: #fff !important; box-shadow: 0 10px 22px -10px rgba(var(--zacc-rgb), .9); }
+.oc-site input[type="text"], .oc-site input[type="search"], .oc-site input[type="number"], .oc-site input[type="date"], .oc-site textarea, .oc-site select {
+  border-radius: 14px !important; background: var(--zcard) !important; border: 1px solid var(--zline) !important; color: var(--zink) !important;
+}
+.oc-site input:focus, .oc-site textarea:focus, .oc-site select:focus { outline: 2px solid rgba(var(--zacc-rgb), .35) !important; outline-offset: 1px; }
+.oc-site table { border-radius: 16px; overflow: hidden; }
+.oc-toast { background: var(--zcard) !important; color: var(--zink) !important; border-color: var(--zline) !important; box-shadow: var(--zshadow) !important; border-radius: 16px !important; }
+html.zl ::selection { background: rgba(108, 92, 231, .22); }
+
+/* ---------- 4. top bar: search pill and round icon buttons (sections move to the rail) ---------- */
+.oc-site .markdown-preview-section > div:has(> .callout[data-callout="site"]) { position: sticky; top: 0; z-index: 30; }
+html.zl .oc-site .callout[data-callout="site"], html.zd .oc-site .callout[data-callout="site"],
+html.zl .oc-site.oc-book .callout[data-callout="site"], html.zd .oc-site.oc-book .callout[data-callout="site"],
+html.zl .oc-site.oc-exam .callout[data-callout="site"], html.zd .oc-site.oc-exam .callout[data-callout="site"] {
+  background: transparent !important; box-shadow: none !important; clip-path: none !important; border: 0 !important; margin: 0 !important; padding: 14px 0 6px !important;
+  backdrop-filter: none;
+}
+.oc-site.oc-book .callout[data-callout="site"], .oc-site.oc-exam .callout[data-callout="site"] { margin: 0 -56px !important; padding-inline: 56px !important; }
+.callout[data-callout="site"] > .callout-content { padding: 0 !important; }
+.callout[data-callout="site"] .callout-content p { gap: 12px !important; min-height: 52px !important; }
+/* the search link becomes the pill */
+.callout[data-callout="site"] .callout-content p > a:is([data-href="Search"], [href="Search"]),
+.callout[data-callout="site"] .callout-content p > a:is([data-href="Search"], [href="Search"]):hover {
+  flex: 0 1 460px !important; min-width: 0 !important; margin: 0 !important; display: flex !important; align-items: center; height: 50px; padding: 0 20px 0 48px !important; border-radius: 999px !important;
+  background: var(--zcard) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%239a97b5' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 20px 50% !important;
+  box-shadow: var(--zshadow); color: var(--zfaint) !important; font-weight: 500 !important; font-size: 14px !important; border: 0 !important;
+}
+.oc-appbtns { margin-left: auto !important; gap: 10px !important; }
+.oc-iconbtn { width: 46px !important; height: 46px !important; border-radius: 50% !important; background: var(--zcard) !important; box-shadow: var(--zshadow); color: var(--zink) !important; }
+.oc-iconbtn:hover { color: var(--zacc) !important; }
+.oc-iconbtn svg { width: 19px; height: 19px; }
+.oc-appbtns .oc-searchbtn { display: none !important; }
+.callout[data-callout="site"] .callout-content p .zen-avatar, .zen-avatar { width: 46px !important; height: 46px !important; padding: 0 !important; flex: none; border-radius: 50% !important; display: grid; place-items: center; color: #fff !important; font-weight: 800; text-decoration: none !important;
+  background: linear-gradient(135deg, #8b7cf6, #5b4bd8) !important; box-shadow: 0 8px 20px -8px rgba(108, 92, 231, .8); }
+@media (min-width: 701px) {
+  /* logo and section links live in the rail */
+  .callout[data-callout="site"] .callout-content p > a:first-child,
+  .callout[data-callout="site"] .callout-content p > a:not([data-href="Search"]):not(.oc-iconbtn),
+  .callout[data-callout="site"] .callout-content p > strong { display: none !important; }
+}
+
+/* ---------- 5. rail (wide screens) ---------- */
+#zen-rail { display: none; }
+@media (min-width: 701px) {
+  #zen-rail { position: fixed; z-index: 45; inset: 16px auto 16px 16px; width: 88px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 16px 0;
+    border-radius: 30px; background: color-mix(in srgb, var(--zcard) 82%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: var(--zshadow); overflow-y: auto; scrollbar-width: none; }
+  #zen-rail::-webkit-scrollbar { display: none; }
+  #zen-rail .zr-logo { width: 50px; height: 50px; flex: none; display: grid; place-items: center; margin-bottom: 12px; border-radius: 16px; color: #fff; background: linear-gradient(135deg, #8b7cf6, #5b4bd8); box-shadow: 0 8px 20px -8px rgba(108, 92, 231, .7); }
+  #zen-rail a.zr { width: 66px; flex: none; padding: 8px 0 6px; border-radius: 18px; display: flex; flex-direction: column; align-items: center; gap: 4px; color: var(--zfaint); font: 600 10.5px/1.1 var(--font-text-theme); text-decoration: none; transition: color .25s, background .25s; }
+  #zen-rail a.zr:hover { color: var(--zacc); }
+  #zen-rail a.zr.is-on { color: var(--zacc); background: rgba(var(--zacc-rgb), .12); }
+  #zen-rail a.zr svg { width: 22px; height: 22px; }
+  #zen-rail .zr-sp { flex: 1; min-height: 10px; }
+  body.oc-web #oc-page { padding-left: 112px; }
+  #oc-tabbar { display: none !important; }
+}
+
+/* ---------- 6. phone tab bar ---------- */
+@media (max-width: 700px) {
+  #oc-tabbar { grid-template-columns: repeat(6, 1fr) !important; align-items: center; padding: 8px 6px calc(10px + env(safe-area-inset-bottom)) !important; border-radius: 26px 26px 0 0;
+    background: var(--zcard) !important; border-top: 0 !important; box-shadow: 0 -10px 30px -12px rgba(76, 60, 180, .25); }
+  #oc-tabbar a { color: var(--zfaint) !important; font: 600 10.5px/1.1 var(--font-text-theme) !important; min-height: 50px; justify-content: center; }
+  #oc-tabbar a.is-on { color: var(--zacc) !important; }
+  #oc-tabbar svg { width: 23px !important; height: 23px !important; fill: none; stroke: none !important; }
+  #oc-tabbar a[data-sec="Trainers"] { position: relative; }
+  #oc-tabbar a[data-sec="Trainers"] .zfab { width: 54px; height: 54px; margin-top: -30px; margin-bottom: 2px; border-radius: 50%; display: grid; place-items: center; color: #fff;
+    background: linear-gradient(135deg, #8b7cf6, #5b4bd8); box-shadow: 0 12px 24px -8px rgba(108, 92, 231, .8); border: 5px solid var(--zbg); }
+  #oc-page { padding-bottom: calc(84px + env(safe-area-inset-bottom)) !important; }
+  .callout[data-callout="site"] .callout-content p > a:not(:first-child):not([data-href="Search"]):not(.oc-iconbtn),
+  .callout[data-callout="site"] .callout-content p > strong { display: none !important; }
+  .callout[data-callout="site"] .callout-content p > a:first-child { font-weight: 800 !important; color: var(--zink) !important; }
+  .callout[data-callout="site"] .callout-content p > a:is([data-href="Search"], [href="Search"]) { flex: 1 1 auto !important; height: 42px; font-size: 13px !important; padding: 0 12px 0 40px !important; background-position: 14px 50% !important; margin-left: 6px !important; }
+  .oc-iconbtn, .zen-avatar { width: 40px !important; height: 40px !important; }
+  .oc-appbtns { gap: 8px !important; }
+}
+
+/* ---------- 7. section tabs, crumbs and subnav as soft pills ---------- */
+.oc-site .callout[data-callout="subnav"] .callout-content p, .oc-site .callout[data-callout="tabs"] .callout-content p { gap: 6px !important; border: 0 !important; }
+.oc-site .callout[data-callout="subnav"] .callout-content a, .oc-site .callout[data-callout="tabs"] .callout-content a { border-radius: 999px !important; padding: 8px 16px !important; border: 0 !important; color: var(--zmuted) !important; text-decoration: none !important; }
+.oc-site .callout[data-callout="subnav"] .callout-content a:hover, .oc-site .callout[data-callout="tabs"] .callout-content a:hover { color: var(--zink) !important; background: rgba(var(--ink-rgb), .05); }
+.oc-site .callout[data-callout="subnav"] .callout-content strong a, .oc-site .callout[data-callout="tabs"] .callout-content strong a { background: var(--zacc) !important; color: #fff !important; box-shadow: 0 8px 20px -8px rgba(var(--zacc-rgb), .8); }
+.oc-site .callout[data-callout="subnav"], .oc-site .callout[data-callout="tabs"] { border: 0 !important; }
+.oc-site .callout[data-callout="subnav"] .callout-content > p, .oc-site .callout[data-callout="tabs"] .callout-content > p {
+  display: inline-flex !important; flex-wrap: wrap; padding: 6px !important; border-radius: 26px; background: var(--zcard); box-shadow: var(--zshadow);
+}
+
+/* ---------- 8. icon tiles: gradient squares with white line icons ---------- */
+.oc-site .oc-ico, .oc-site .card-ico, .oc-site .oc-cards .ic { border-radius: 14px !important; }
+
+/* ---------- 9. motion ---------- */
+html.zl body, html.zd body { transition: background-color .4s ease, color .4s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  #oc-page > * { animation: zen-in .45s cubic-bezier(.2, .8, .2, 1); }
+  @keyframes zen-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}
+
+/* tab bar icons keep the bar's own colours (other scripts tint svgs by section) */
+@media (max-width: 700px) {
+  #oc-tabbar a svg, #oc-tabbar a svg * { color: inherit !important; }
+  #oc-tabbar a svg { color: currentColor !important; }
+  #oc-tabbar a[data-sec="Trainers"] .zfab, #oc-tabbar a[data-sec="Trainers"] .zfab svg { color: #fff !important; }
+}
+@media (max-width: 700px) { #oc-tabbar a svg { padding: 0 !important; background: none !important; } }
+
+/* ---------- 10. page families with their own colour variables ---------- */
+html.zl .oc-site.oc-book, html.zd .oc-site.oc-book {
+  --nr-ink: var(--zink); --nr-body: var(--zink); --nr-muted: var(--zmuted); --nr-faint: var(--zfaint); --nr-line: var(--zline); --nr-card: rgba(var(--ink-rgb), .03); --nr-acc: var(--zacc);
+}
+html.zl .fc, html.zd .fc { --fc-ink: var(--zink); --fc-mute: var(--zmuted); --fc-line: var(--zline); --fc-soft: var(--zcard2); --fc-bg: var(--zcard); --fc-acc: var(--zacc); }
+html.zl body, html.zd body { --ribbon-background: var(--zbg); --status-bar-background: var(--zbg); --tab-container-background: var(--zbg); --titlebar-background: var(--zbg); --titlebar-background-focused: var(--zbg); }
+html.zl .oc-site.oc-book, html.zd .oc-site.oc-book, html.zl .oc-site.oc-exam, html.zd .oc-site.oc-exam {
+  --bk-blue: var(--zacc); --bk-teal: var(--zacc); --pg-ink: var(--zink); --pg-muted: var(--zmuted); --pg-faint: var(--zfaint); --pg-line: var(--zline); --pg-tint: var(--zcard2);
+  --text-normal: var(--zink); --text-muted: var(--zmuted); --text-faint: var(--zfaint);
+}
+html.zl .oc-site.oc-book, html.zl .oc-site.oc-exam { --bk-red: #e14b66; }
+.oc-iconbtn { border: 0 !important; }
+
+/* active tab is a <strong> with no link inside */
+html body .oc-site.oc-site.oc-site .callout[data-callout="tabs"] .callout-content p > strong,
+html body .oc-site.oc-site.oc-site .callout[data-callout="subnav"] .callout-content p > strong:not(:has(a)) {
+  background: var(--zacc) !important; color: #fff !important; border-radius: 999px !important; padding: 8px 16px !important; box-shadow: 0 8px 20px -8px rgba(var(--zacc-rgb), .8) !important; border: 0 !important;
+}
+html body .oc-site.oc-site.oc-site .callout[data-callout="tabs"] .callout-content p > strong * { color: #fff !important; }
+/* every round button in the top bar matches */
+#oc-page .oc-appbtns > button, #oc-page .oc-appbtns > a:not(.zen-avatar) {
+  width: 46px !important; height: 46px !important; padding: 0 !important; border-radius: 50% !important; border: 0 !important; display: inline-grid !important; place-items: center;
+  background: var(--zcard) !important; box-shadow: var(--zshadow) !important; color: var(--zink) !important;
+}
+#oc-page .oc-appbtns > button:hover, #oc-page .oc-appbtns > a:not(.zen-avatar):hover { color: var(--zacc) !important; }
+@media (max-width: 700px) {
+  #oc-page .oc-appbtns > button, #oc-page .oc-appbtns > a:not(.zen-avatar) { width: 38px !important; height: 38px !important; }
+  .oc-appbtns .oc-searchbtn { display: inline-grid !important; }
+  .callout[data-callout="site"] .callout-content p > a:is([data-href="Search"], [href="Search"]), .zen-avatar { display: none !important; }
+  .callout[data-callout="site"] .callout-content p > a:first-child { font-size: 17px !important; }
+  .oc-appbtns { gap: 6px !important; }
+}
+@media (min-width: 701px) { .oc-appbtns .oc-searchbtn { display: none !important; } }
+@media (min-width: 701px) { #oc-page .oc-appbtns > a.oc-searchbtn { display: none !important; } }
+@media (max-width: 700px) {
+  .oc-site .callout[data-callout="subnav"] .callout-content > p, .oc-site .callout[data-callout="tabs"] .callout-content > p { background: transparent; box-shadow: none; padding: 0 !important; }
+}
+
+/* ---------- 11. Home: the purple hero card ---------- */
+#oc-page .ld-hero { position: relative; overflow: hidden; border: 0 !important; border-radius: 32px; padding: 36px 36px; color: #fff;
+  background: radial-gradient(420px 260px at 85% 20%, rgba(255,255,255,.22), transparent 65%), linear-gradient(135deg, #8b7cf6 0%, #6c5ce7 55%, #5546d6 100%) !important;
+  box-shadow: 0 30px 60px -28px rgba(108, 92, 231, .75); }
+#oc-page .ld-hero::after { content: ""; position: absolute; right: -40px; top: -50px; width: 220px; height: 220px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle at 35% 30%, #fff4c9 0, #ffb86b 38%, #e2683c 70%, transparent 71%); opacity: .35; }
+#oc-page .ld-hero h1 { color: #fff !important; }
+#oc-page .ld-hero p, #oc-page .ld-hero .ld-eyebrow { color: rgba(255, 255, 255, .85) !important; }
+#oc-page .ld-hero .ld-btn { background: rgba(255, 255, 255, .16); color: #fff !important; border: 0; }
+#oc-page .ld-hero .ld-btn:hover { background: rgba(255, 255, 255, .26); }
+#oc-page .ld-hero .ld-btn.is-main { background: #fff; color: #1d1a3a !important; box-shadow: 0 10px 30px rgba(40, 20, 120, .25); }
+#oc-page .ld-hero .ld-r { position: relative; z-index: 1; background: rgba(255, 255, 255, .14); border: 0; color: #fff; backdrop-filter: blur(6px); }
+#oc-page .ld-hero .ld-lv { background: #fff; color: #5b4bd8; }
+#oc-page .ld-hero .ld-lvt span { color: rgba(255, 255, 255, .8); }
+#oc-page .ld-hero .ld-xpb { background: rgba(255, 255, 255, .3); } #oc-page .ld-hero .ld-xpb i { background: #fff; }
+#oc-page .ld-card, #oc-page .hm-card { border-radius: 24px; border-color: transparent; box-shadow: var(--zshadow); }
+#oc-page .ld-card:hover { border-color: rgba(var(--zacc-rgb), .4); }
+/* continue bar */
+#oc-page .oc-cont { border-radius: 18px; border: 0; box-shadow: var(--zshadow); background: color-mix(in srgb, var(--zcard) 92%, transparent); backdrop-filter: blur(10px); top: 76px; }

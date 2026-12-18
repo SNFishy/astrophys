@@ -59,6 +59,7 @@ def build(dst, counts):
     P.rep("home/view.js", '[["Chapters", chs.length], ["Mechanisms", hs.mechs || 0], ["3D molecules", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Data Book tables", `${tablesOk}/${tables}`],',
           '[["Chapters", chs.length], ["Derivations", hs.mechs || 0], ["3D models", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Trainers", 40],')
     P.rep("home/view.js", "// Home dashboard for the Organic Chemistry vault.", "// Home dashboard for the AstroPhys vault.")
+    P.rep("home/view.js", 'const c = "#f5c542";', 'const c = "#7c6cf0";')
     P.rep("readtrack/view.js", '["Mechs", "Mechanisms", "⚗️"]', '["Derivs", "Derivations", "✍️"]')
     P.rep("plan/view.js", '["Mechs", "Mechanisms", 2]', '["Derivs", "Derivations", 2]')
     P.rep("planner/view.js", '["Mechanisms", "Mechanisms", "🎯", 25]', '["Derivations", "Derivations", "✍️", 25]')

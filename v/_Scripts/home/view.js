@@ -45,7 +45,7 @@ if (typeof dv !== "undefined") {
     else if (nextCh) pick = { label: `Chapter ${nextCh}: ${HM_PAGE[nextCol]}`, why: `Next unticked step in ${chapters[nextCh].title}.`, link: `${hmNN(nextCh)} ${HM_PAGE[nextCol]}` };
     else if (st.due) pick = { label: `Review ${st.due} due flashcards`, why: "Everything is ticked – keep the cards fresh.", run: () => app.commands.executeCommandById("obsidian-spaced-repetition:srs-review-flashcards") };
     else pick = { label: "Weekly interleaved deck", why: "All done – mixed review keeps it all linked.", path: "06 Exam Prep/Weekly Interleaved Deck.md" };
-    const c = "#f5c542";
+    const c = "#7c6cf0";
     let h = `<div class="hm-hero"><div class="hm-ring">${hmRing(pct / 100, c, 128, 13)}<div><b>${pct}%</b><span>complete</span></div></div>
       <div class="hm-stats">
         <div class="hm-stat"><b>${st.due}</b><span>cards due</span></div>

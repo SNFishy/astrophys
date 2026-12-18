@@ -2,7 +2,7 @@
   font-family: "IBM Plex Sans", system-ui, sans-serif; color: inherit; outline: none; margin: 6px 0 18px; }
 .fc button { font: inherit; cursor: pointer; border-radius: 8px; border: 1px solid var(--fc-line); background: var(--fc-bg); color: var(--fc-ink); padding: 6px 12px; box-shadow: none; height: auto; }
 .fc button:hover { border-color: #b9c0cc; }
-.fc button.is-on { background: var(--fc-ink) !important; color: #12151c !important; border-color: var(--fc-ink) !important; }
+.fc button.is-on { background: var(--fc-ink) !important; color: var(--background-primary) !important; border-color: var(--fc-ink) !important; }
 .fc-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
 .fc-prog { display: flex; align-items: center; gap: 6px; font-size: .9em; } .fc-prog span { opacity: .7; }
 .fc-meter { width: 110px; height: 6px; border-radius: 6px; background: var(--fc-line); overflow: hidden; } .fc-meter i { display: block; height: 100%; background: #16a34a; }
@@ -22,7 +22,7 @@
 .fc-md > p:first-child { margin-top: 0; } .fc-md > p:last-child { margin-bottom: 0; } .fc-md ul { margin: 0; padding-left: 1.2em; }
 .fc-md img { max-height: 220px; display: block; margin: 8px 0; }
 .fc-nav { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
-.fc .fc-show { background: #f5c542 !important; color: #1b1405 !important; border-color: #f5c542 !important; min-width: 160px; }
+.fc .fc-show { background: var(--oc-accent) !important; color: var(--text-on-accent) !important; border-color: var(--oc-accent) !important; min-width: 160px; }
 .fc .fc-got { background: #16a34a !important; border-color: #16a34a !important; color: #fff !important; min-width: 110px; } .fc .fc-again { color: var(--fc-red) !important; min-width: 110px; }
 .fc .fc-arrow { min-width: 44px; } .fc .fc-reset { color: var(--fc-mute); font-size: .8em; margin-left: 12px; }
 .fc-list { border: 1px solid var(--fc-line); border-radius: 12px; overflow: hidden; background: var(--fc-bg); }
@@ -38,6 +38,6 @@
 .fc .fc-rate { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; min-width: 92px; padding: 7px 14px; border-radius: 10px; }
 .fc .fc-rate small { font-size: .72em; color: var(--fc-mute); font-weight: 500; }
 .fc .fc-rate span { font-weight: 600; }
-.fc .fc-again span { color: #fb7185; } .fc .fc-hard span { color: #fbbf24; } .fc .fc-good span { color: #4ade80; } .fc .fc-easy span { color: #60a5fa; }
-.fc .fc-rate:hover { border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.04); }
+.fc .fc-again span { color: var(--z-bad); } .fc .fc-hard span { color: #fbbf24; } .fc .fc-good span { color: var(--z-good); } .fc .fc-easy span { color: #60a5fa; }
+.fc .fc-rate:hover { border-color: rgba(var(--ink-rgb),.35); background: rgba(var(--ink-rgb),.04); }
 .fc-q { font-family: "Inter", "IBM Plex Sans", system-ui, sans-serif !important; }

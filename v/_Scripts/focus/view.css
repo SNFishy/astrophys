@@ -7,5 +7,5 @@
 .fo-r { display: grid; grid-template-columns: 130px 70px 1fr; gap: 8px; font-size: .85em; padding: 3px 0; } .fo-r em { color: var(--text-muted); font-style: normal; }
 .fo-mini { display: flex; gap: 10px; align-items: center; padding: 6px 12px; border-radius: 999px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); flex-wrap: wrap; }
 .fo-mini b { font-variant-numeric: tabular-nums; } .fo-mini .ot-muted { font-size: .82em; flex: 1; }
-.fo-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--text-faint); } .fo-dot.is-run { background: #2dd4bf; box-shadow: 0 0 8px #2dd4bf; } .fo-dot.is-run.break { background: #f5c542; }
+.fo-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--text-faint); } .fo-dot.is-run { background: #2dd4bf; box-shadow: 0 0 8px #2dd4bf; } .fo-dot.is-run.break { background: var(--oc-accent); }
 .fo.is-mini { margin: 4px 0 10px; }

@@ -1,6 +1,6 @@
 /* Calm, colour-free navigation: every top-bar button and page tab uses the same neutral tone. */
 html body .callout[data-callout="site"] .callout-content p > *, html body .callout[data-callout="site"] .callout-content p > strong > a,
-html body .callout[data-callout="tabs"] .callout-content p > * { --nc: #e6e8ee !important; --tc: #e6e8ee !important; }
+html body .callout[data-callout="tabs"] .callout-content p > * { --nc: var(--text-normal) !important; --tc: var(--text-normal) !important; }
 html body .callout[data-callout="site"] .callout-content p > a[data-href]:not(:first-child)::before,
 html body .callout[data-callout="tabs"] .callout-content p > a::before { display: none !important; }
 html body .callout[data-callout="site"] .callout-content p > a[data-href]:not(:first-child):not([data-href="Search"]),
