@@ -56,7 +56,7 @@ if (typeof dv !== "undefined") {
   const dt = daily[today] || {}, dAns = Object.keys(dt.ans || {}).length, dPct = dt.done ? 100 : Math.round(100 * dAns / 10);
   const miniToday = act.some(x => x.k === "mini" && ymd(new Date(x.t)) === today);
   const ring = (v, col) => { const r = 22, C = 2 * Math.PI * r; return `<div class="zh-ring"><svg viewBox="0 0 52 52" width="52" height="52"><circle cx="26" cy="26" r="${r}" fill="none" stroke="var(--z-acc-soft)" stroke-width="4"/><circle cx="26" cy="26" r="${r}" fill="none" stroke="${col}" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(C * Math.min(1, v / 100)).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 26 26)"/></svg><b>${Math.round(v)}%</b></div>`; };
-  const nRev = due + Math.min(fresh, 20);
+  const nRev = due;  // same rule in every revision app: only cards that are due today (new cards are not "due")
   const plan = [
     ["Spaced Review", "cards", "g1", "Spaced review", nRev ? `${nRev} cards · ${Math.max(1, Math.round(nRev * 0.3))} min` : "Nothing due · all caught up", nRev ? 0 : 100, "#6c5ce7"],
     ["Daily 10", "target", "g3", "Daily 10", dt.done ? `Done · ${dt.score || 0}/10` : "Mixed questions · 8 min", dPct, "#1f9c74"],
@@ -79,7 +79,7 @@ if (typeof dv !== "undefined") {
     <div class="zh-stats">
       <a class="zh-stat" data-l="Quests and Records"><span class="zh-ic">${I("flame", 20)}</span><b>${G.cur}<small>${G.cur === 1 ? "day" : "days"}</small></b><span>Study streak${best ? ` · best ${best}` : ""}</span></a>
       <a class="zh-stat" data-l="Badges"><span class="zh-ic">${I("bolt", 20)}</span><b>${G.xp.toLocaleString()}<small>XP</small></b><span>Level ${G.lv.L} · ${esc(G.lv.title)}</span></a>
-      <a class="zh-stat" data-l="Spaced Review"><span class="zh-ic">${I("cards", 20)}</span><b>${nRev}<small>due</small></b><span>Flashcards to review today${due ? "" : fresh ? " (new)" : ""}</span></a>
+      <a class="zh-stat" data-l="Spaced Review"><span class="zh-ic">${I("cards", 20)}</span><b>${nRev}<small>due</small></b><span>Flashcards to review today</span></a>
       <a class="zh-stat" data-l="Progress Report"><span class="zh-ic">${I("star", 20)}</span><b>${minWeek}<small>min</small></b><span>Studied this week${minLast ? ` · ${minWeek >= minLast ? "+" : "−"}${Math.abs(minWeek - minLast)}` : ""}</span></a>
     </div>
   </div>
