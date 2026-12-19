@@ -1,0 +1,79 @@
+/* AstroPhys: map the shared home/tile variables onto the Zen palette (light by default, html.zd = dark) */
+.zh, .zb { --z-ink: var(--zink); --z-muted: var(--zmuted); --z-card: var(--zcard); --z-acc: var(--zacc); --z-shadow: var(--zshadow); --z-acc-soft: rgba(var(--zacc-rgb), .14);
+  --z-shadow-h: 0 18px 40px -14px rgba(76, 60, 180, .32); --z-font: var(--font-text-theme, "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif);
+  --g1: linear-gradient(135deg, #8b7cf6, #5b4bd8); --g2: linear-gradient(135deg, #60a5fa, #3b6fd8); --g3: linear-gradient(135deg, #4fd1a5, #1f9c74);
+  --g4: linear-gradient(135deg, #fbbf6a, #e08a1e); --g5: linear-gradient(135deg, #f49ac1, #c94f8a); --g6: linear-gradient(135deg, #5fd0e6, #2a93b8);
+  --t1: #efedff; --t2: #e6f0ff; --t3: #e3f7ef; --t4: #fff3e4; }
+html.zd .zh, html.zd .zb { --z-shadow-h: 0 18px 40px -14px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .07); --t1: #241f47; --t2: #1a2544; --t3: #16302a; --t4: #33261a; }
+.zh svg, .zb svg { color: inherit; }
+.zh :is(.zh-ti, .zh-fi, .zh-av) svg, .zb .zb-i svg { color: #fff; stroke: #fff; }
+.zh { --e: cubic-bezier(.2, .8, .2, 1); font-family: var(--z-font, "Plus Jakarta Sans", sans-serif); color: var(--z-ink); }
+.zh a { color: inherit; text-decoration: none; cursor: pointer; }
+.zh-k { font-size: 13.5px; font-weight: 500; color: var(--z-muted); }
+.zh-hello { display: flex; align-items: center; gap: 16px; margin: 10px 0 0; }
+.zh-av { width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; flex: none; color: #fff; font-weight: 700; font-size: 22px; background: var(--g1); }
+.zh-hello h1 { font-size: 30px !important; font-weight: 700 !important; line-height: 1.15 !important; margin: 0 !important; padding: 0 !important; }
+.zh-top { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; margin-top: 24px; }
+.zh-hero { position: relative; overflow: hidden; border-radius: 32px; padding: 32px; min-height: 300px; display: flex; flex-direction: column; color: #fff !important;
+  background: radial-gradient(420px 260px at 85% 30%, rgba(255, 255, 255, .25), transparent 65%), linear-gradient(135deg, #8b7cf6 0%, #6c5ce7 55%, #5546d6 100%); box-shadow: 0 30px 60px -28px rgba(108, 92, 231, .75); transition: transform .4s var(--e); }
+.zh-hero:hover { transform: translateY(-2px); }
+.zh-hero .zh-k { color: rgba(255, 255, 255, .82); }
+.zh-hero h2 { font-size: 32px !important; font-weight: 600 !important; margin: 8px 0 6px !important; padding: 0 !important; color: #fff !important; max-width: 70%; }
+.zh-hero p { margin: 0 !important; color: rgba(255, 255, 255, .86) !important; font-size: 14.5px; max-width: 60%; }
+.zh-orbit { position: absolute; right: 26px; top: 26px; width: 200px; height: 200px; animation: zh-spin 60s linear infinite; }
+@keyframes zh-spin { to { transform: rotate(360deg); } }
+.zh-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-top: 22px; }
+.zh-bar { flex: 1; max-width: 320px; font-size: 13.5px; color: rgba(255, 255, 255, .92); }
+.zh-bar div { height: 10px; border-radius: 10px; background: rgba(255, 255, 255, .3); overflow: hidden; margin-top: 10px; }
+.zh-bar i { display: block; height: 100%; border-radius: 10px; background: #fff; min-width: 10px; }
+.zh-play { padding: 14px 26px; border-radius: 999px; background: #fff; color: #1d1a3a; font-weight: 600; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 10px 30px rgba(40, 20, 120, .25); flex: none; transition: transform .3s var(--e); }
+.zh-play svg { color: #6c5ce7; }
+.zh-hero:hover .zh-play { transform: scale(1.04); }
+.zh-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.zh-stat { display: flex; flex-direction: column; gap: 3px; padding: 20px 22px; border-radius: 24px; background: var(--t1); transition: transform .3s var(--e); }
+.zh-stat:hover { transform: translateY(-3px); }
+.zh-stat:nth-child(2) { background: var(--t2); } .zh-stat:nth-child(3) { background: var(--t3); } .zh-stat:nth-child(4) { background: var(--t4); }
+.zh-ic { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--z-card); color: #6c5ce7; margin-bottom: 12px; }
+.zh-stat:nth-child(2) .zh-ic { color: #3b82f6; } .zh-stat:nth-child(3) .zh-ic { color: #22b07d; } .zh-stat:nth-child(4) .zh-ic { color: #f59e0b; }
+.zh-stat b { font-size: 30px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.zh-stat b small { font-size: 14px; color: var(--z-muted); font-weight: 500; margin-left: 4px; }
+.zh-stat > span:last-child { font-size: 13px; color: var(--z-muted); }
+.zh-sec { display: flex; align-items: baseline; justify-content: space-between; margin: 30px 0 14px; }
+.zh-sec h2 { font-size: 20px !important; font-weight: 700 !important; margin: 0 !important; padding: 0 !important; }
+.zh-sec a { font-size: 14px; font-weight: 500; }
+.zh-sec a:hover { color: var(--z-acc); }
+.zh-plan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.zh-task { display: flex; align-items: center; gap: 16px; padding: 20px 22px; border-radius: 26px; background: var(--z-card); box-shadow: var(--z-shadow); transition: transform .3s var(--e), box-shadow .3s var(--e); }
+.zh-task:hover, .zh-f:hover { transform: translateY(-3px); box-shadow: var(--z-shadow-h); }
+.zh-ti, .zh-fi { width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center; flex: none; color: #fff; box-shadow: 0 6px 14px -8px rgba(60, 40, 160, .6); }
+.zh-task div { min-width: 0; }
+.zh-task b { display: block; font-weight: 600; font-size: 16px; }
+.zh-task span { font-size: 13px; color: var(--z-muted); }
+.zh-ring { position: relative; margin-left: auto; width: 52px; height: 52px; flex: none; }
+.zh-ring svg { display: block; }
+.zh-ring b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 11.5px !important; font-weight: 700; }
+.zh-fields { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.zh-f { display: flex; flex-direction: column; gap: 16px; justify-content: space-between; min-height: 150px; padding: 18px; border-radius: 26px; background: var(--z-card); box-shadow: var(--z-shadow); transition: transform .3s var(--e), box-shadow .3s var(--e); }
+.zh-fi { width: 48px; height: 48px; border-radius: 16px; }
+.zh-f b { display: block; font-weight: 600; font-size: 16px; }
+.zh-f span { font-size: 12.5px; color: var(--z-muted); }
+@media (max-width: 1100px) { .zh-fields { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px) {
+  .zh-top { grid-template-columns: 1fr; } .zh-plan { grid-template-columns: 1fr; }
+  .zh-hello .zh-av { display: none; } .zh-hello h1 { font-size: 26px !important; }
+  .zh-hero { min-height: 0; padding: 22px; border-radius: 26px; } .zh-hero h2 { font-size: 24px !important; max-width: 75%; } .zh-hero p { max-width: 80%; font-size: 13.5px; }
+  .zh-orbit { width: 110px; height: 110px; right: -14px; top: -10px; opacity: .55; }
+  .zh-foot { flex-direction: column; align-items: stretch; } .zh-play { align-self: flex-end; padding: 11px 20px; }
+  .zh-stats { gap: 10px; } .zh-stat { padding: 16px; border-radius: 20px; } .zh-ic { display: none; } .zh-stat b { font-size: 24px; }
+  .zh-fields { grid-template-columns: 1fr 1fr; gap: 10px; } .zh-f { min-height: 0; padding: 14px; border-radius: 20px; gap: 10px; }
+}
+html.z-dark .zh-play { color: #1d1a3a; }
+html.z-dark .zh-ic { background: rgba(255, 255, 255, .08); }
+/* page-level text colours win over the zen theme's heading colours */
+html body .oc-site .zh .zh-hero :is(h2, p, span, div, b) { color: #fff !important; }
+html body .oc-site .zh .zh-hero .zh-k { color: rgba(255, 255, 255, .82) !important; }
+html body .oc-site .zh .zh-hero .zh-play { color: #1d1a3a !important; }
+html body .oc-site .zh .zh-hero .zh-play svg { color: #6c5ce7 !important; stroke: none !important; }
+html body .oc-site .zh .zh-hero h2 { font-size: 32px !important; font-weight: 600 !important; margin: 8px 0 6px !important; }
+html body .oc-site .zh :is(.zh-hello h1, .zh-sec h2) { color: var(--zink) !important; }
+@media (max-width: 900px) { html body .oc-site .zh .zh-hero h2 { font-size: 24px !important; } }

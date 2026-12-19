@@ -19,7 +19,7 @@
     logo: `<circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="10" ry="3.4" transform="rotate(-24 12 12)" fill="none" stroke="currentColor" stroke-width="1.6"/>`,
   };
   const svg = (k, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true">${ICONS[k]}</svg>`;
-  const SECTIONS = [["home", "Home", "00 Home", "✦ AstroPhys"], ["chapters", "Chapters", "Chapters", "Chapters"], ["trainers", "Trainers", "Trainers", "Trainers"], ["lookup", "Look Up", "Look Up", "Look Up"],
+  const SECTIONS = [["home", "Home", "00 Home", "✦ AstroPhys"], ["chapters", "Learn", "Chapters", "Chapters"], ["trainers", "Practise", "Trainers", "Trainers"], ["lookup", "Look Up", "Look Up", "Look Up"],
     ["models", "3D", "3D Models", "3D"], ["explore", "Explore", "Explore", "Explore"], ["exams", "Exams", "Exam Prep", "Exams"], ["progress", "Progress", "Progress", "Progress"]];
 
   // ---------- theme
@@ -41,14 +41,14 @@
     `<div class="zr-sp"></div><a class="zr" data-sec="Settings" href="#!settings">${svg("settings")}<span>Settings</span></a>`;
   const mount = () => { if (!rail.isConnected) document.body.prepend(rail); };
 
-  // ---------- phone tab bar: new icons, Trainers in the middle as the big button
+  // ---------- phone tab bar: new icons, Practise (Trainers) in the middle as the big button
   const bar = () => {
     const b = document.getElementById("oc-tabbar"); if (!b || b.dataset.zen) return; b.dataset.zen = "1";
     const map = { "✦ AstroPhys": "home", "Chapters": "chapters", "Trainers": "trainers", "Look Up": "lookup", "Progress": "progress", "More": "more" };
-    const order = ["✦ AstroPhys", "Chapters", "Trainers", "Look Up", "Progress", "More"];
-    const as = [...b.querySelectorAll("a")]; as.sort((x, y) => order.indexOf(x.dataset.sec) - order.indexOf(y.dataset.sec)); as.forEach(a => b.append(a));
-    const ord2 = ["✦ AstroPhys", "Chapters", "Trainers", "Look Up", "Progress", "More"]; // Trainers sits third: the centre of six
-    ord2.forEach(s => { const a = b.querySelector(`a[data-sec="${s}"]`); if (a) b.append(a); });
+    // same five as the other revision apps: Home, Learn, [Practise], Progress, More (Look Up is under More)
+    const order = ["✦ AstroPhys", "Chapters", "Trainers", "Progress", "More"];
+    const lu = b.querySelector('a[data-sec="Look Up"]'); if (lu) lu.remove();
+    order.forEach(s => { const a = b.querySelector(`a[data-sec="${s}"]`); if (a) b.append(a); });
     for (const a of b.querySelectorAll("a")) {
       const k = map[a.dataset.sec]; const old = a.querySelector("svg"); if (!k || !old) continue;
       const t = document.createElement("span"); t.innerHTML = svg(k, 23); const ns = t.firstChild;

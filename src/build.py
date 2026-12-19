@@ -116,7 +116,7 @@ putj("_Data/objects.json", potd.objects_json())
 putj("_Data/explore.json", refpages.explore_json(CHS))
 
 # ------------------------------------------------------------------ hubs, tools, reference pages
-S = {"chapters": N, "parts": [p for p in PARTS if p[1] <= TOTAL], "defs": len(glossary), "eqns": len(equations), "derivs": n_derivs, "qbank": len(QB), "chq": n_q,
+S = {"chapters": N, "cards": n_cards, "parts": [p for p in PARTS if p[1] <= TOTAL], "defs": len(glossary), "eqns": len(equations), "derivs": n_derivs, "qbank": len(QB), "chq": n_q,
      "papers": len(PAPERS), "minis": len(minis), "spec": sum(len(m["points"]) for m in spec_modules), "tr_counts": tr_counts, "tr_about": {k: t["about"] for k, t in TR.items()},
      "paper_list": papers.list_block(PAPERS),
      "zenprog": {"trainers": [[k, page, i, d, g, tr_counts.get(k, pool.get(k)) or 0] for k, page, i, d, g, s in TRAINERS],

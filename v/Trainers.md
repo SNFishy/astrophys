@@ -17,14 +17,14 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Trai
 # Trainers
 
 > [!lede]
-> Forty trainers, ten for each way of revising, plus the question banks. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.
+> 40 trainers, ten for each way of revising, plus the question banks. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/game", {strip: true})
+await dv.view("_Scripts/zbig", {"items": [["Spaced Review", "cards", "Flashcards", "5,754 cards with spaced review"], ["Question Bank", "target", "Question bank", "824 exam-style questions, auto-marked"], ["Numeric Drill", "calc", "Calculations", "1,000 calculations, every chapter"], ["Past Papers", "paper", "Papers", "82 papers, 50 mini papers"]]})
 ```
 
-## Review
+## More ways in
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/cards", {"items": [["Spaced Review", "🔁", "Equations, definitions and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"], ["Build the Derivation", "✍️", "Put each derivation in order"], ["Redo Mistakes", "♻️", "Everything you got wrong, spaced out"]]})
