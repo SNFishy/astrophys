@@ -56,10 +56,10 @@ def pages(S):
     out["00 Home.md"] = join(
         fm(["oc-dash", "oc-site", "oc-home"], ["oc/home"]),
         site(None),
-        dv("countdown"), dv("continue"), dv("decks", raw="{silent: true}"), dv("landing"),
+        dv("decks", raw="{silent: true}"), dv("zhome", {"parts": S["parts"]}),
+        "## Exam countdown and weak spots\n" + dv("countdown"),
         "## Object of the day\n" + dv("astro3d", raw="{potd: true}"),
-        "## Today\n" + dv("home", {"target": 40}),
-        "## Sections\n" + cards([["Chapters", "📚", f"{nch} chapters"], ["Trainers", "🎯", "40 trainers + question banks"], ["Look Up", "🔎", "Data sheets, Data Book, spec"],
+        "## Everything in AstroPhys\n" + cards([["Chapters", "📚", f"{nch} chapters"], ["Trainers", "🎯", f"{len(TRAINERS)} trainers + question banks"], ["Look Up", "🔎", "Data sheets, Data Book, spec"],
                                 ["3D Models", "🧊", "Orbits, stars, black holes and galaxies in 3D"], ["Explore", "🔭", "Labs, scale models, mind maps"],
                                 ["Exam Prep", "📝", f"{S['papers']} past papers, {S['minis']} mini papers"], ["Progress", "🏆", "Level, badges, quests"]]))
     out["Chapters.md"] = hub_page("Chapters", f"All {nch} chapters of AstroPhys, from scales and orbits to stars, high-energy processes, galaxies and cosmology. Open one to read its notes, work through its derivations and test yourself.", [
@@ -67,9 +67,10 @@ def pages(S):
         "## Across all chapters\n" + cards([["All Definitions", "📖", f"{S['defs']:,} definitions"], ["All Equations", "🧮", f"{S['eqns']} equations"], ["Derivation Index", "✍️", f"{S['derivs']} derivations"],
                                            ["Data Book", "📒", "Stars, planets, galaxies, cosmology"]]),
         "## Data sheets\n" + cards([["Physics Data Sheet", "📋", "Constants, units, prefixes and formulae"], ["Astrophysics Data Sheet", "🌌", "Astrophysics constants and formulae"], ["Data Book", "📒", "Every table of numbers"]])])
-    out["Trainers.md"] = hub_page("Trainers", "Forty trainers, ten for each way of revising, plus the question banks. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.", [
-        dv("game", raw="{strip: true}"),
-        "## Review\n" + cards([["Spaced Review", "🔁", "Equations, definitions and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"],
+    out["Trainers.md"] = hub_page("Trainers", f"{len(TRAINERS)} trainers, ten for each way of revising, plus the question banks. Written answers are typed and auto-marked: you can always change the mark or mark it yourself.", [
+        dv("zbig", {"items": [["Spaced Review", "cards", "Flashcards", f"{S['cards']:,} cards with spaced review"], ["Question Bank", "target", "Question bank", f"{S['qbank']:,} exam-style questions, auto-marked"],
+                              ["Numeric Drill", "calc", "Calculations", f"{S['tr_counts'].get('t-numeric', 0):,} calculations, every chapter"], ["Past Papers", "paper", "Papers", f"{S['papers']} papers, {S['minis']} mini papers"]]}),
+        "## More ways in\n" + cards([["Spaced Review", "🔁", "Equations, definitions and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"],
                               ["Build the Derivation", "✍️", "Put each derivation in order"], ["Redo Mistakes", "♻️", "Everything you got wrong, spaced out"]]),
         *[f"## {g}\n> [!lede]\n> {d}\n\n" + trainer_cards(g) for g, d in GROUPS]])
     out["Look Up.md"] = hub_page("Look Up", "Reference pages for when you need a value, an equation or a definition quickly.", [
@@ -94,7 +95,6 @@ def pages(S):
         "## Revision tools\n" + dv("revstats"), dv("xmark", raw="{summary: true}"),
         cards([["All-Time Stats", "📈", "Everything, all time"], ["Quests and Records", "🗺️", "Quests and bests"], ["Badges", "🏅", "Bronze to diamond"], ["Weak Spots", "🔥", "Where marks are lost"],
                ["Progress Report", "📊", "This week vs last"], ["Focus Timer", "⏱️", "Timed sessions"]])])
-    out["Practise.md"] = join(fm(["oc-wide", "oc-site", "oc-hub"], ["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Practise"]]), "# Practise", lede("Moved: everything is on the Trainers page."), cards([["Trainers", "🎯", "Open Trainers"]]))
 
     T = "08 Study Tools/"
     keys = dv("keys")

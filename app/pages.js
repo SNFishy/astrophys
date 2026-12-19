@@ -174,7 +174,7 @@
     title: "More",
     async render(el, comp) {
       header(el, "More");
-      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Reference pages and the Data Book"], ["3D Models", "🧊", "Orbits, stars and galaxies in 3D"], ["Explore", "🔭", "Labs and chapter mind maps"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Practise", "✍️", "Every practice tool"], ["Study Plan", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
+      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Reference pages and the Data Book"], ["3D Models", "🧊", "Orbits, stars and galaxies in 3D"], ["Explore", "🔭", "Labs and chapter mind maps"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Trainers", "✍️", "Every practice tool"], ["Study Plan", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
       const g = el.createDiv({ cls: "oc-more-grid" });
       for (const [p, ic, d, nm] of items) {
         const isApp = p.startsWith("!"), a = g.createEl("a", { cls: "oc-more-item" + (isApp ? "" : " internal-link"), href: isApp ? "#" + p : "#/" + p, attr: isApp ? {} : { "data-href": p } });

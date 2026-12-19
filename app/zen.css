@@ -137,6 +137,7 @@ html.zl .oc-site.oc-exam .callout[data-callout="site"], html.zd .oc-site.oc-exam
   #oc-tabbar a.is-on { color: var(--zacc) !important; }
   #oc-tabbar svg { width: 23px !important; height: 23px !important; fill: none; stroke: none !important; }
   #oc-tabbar a[data-sec="Trainers"] { position: relative; }
+  #oc-tabbar a[data-sec="Trainers"] > span:not(.zfab) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   #oc-tabbar a[data-sec="Trainers"] .zfab { width: 54px; height: 54px; margin-top: -30px; margin-bottom: 2px; border-radius: 50%; display: grid; place-items: center; color: #fff;
     background: linear-gradient(135deg, #8b7cf6, #5b4bd8); box-shadow: 0 12px 24px -8px rgba(108, 92, 231, .8); border: 5px solid var(--zbg); }
   #oc-page { padding-bottom: calc(84px + env(safe-area-inset-bottom)) !important; }

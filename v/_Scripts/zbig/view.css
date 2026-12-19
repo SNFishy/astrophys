@@ -1,0 +1,16 @@
+/* AstroPhys: map the shared home/tile variables onto the Zen palette (light by default, html.zd = dark) */
+.zh, .zb { --z-ink: var(--zink); --z-muted: var(--zmuted); --z-card: var(--zcard); --z-acc: var(--zacc); --z-shadow: var(--zshadow); --z-acc-soft: rgba(var(--zacc-rgb), .14);
+  --z-shadow-h: 0 18px 40px -14px rgba(76, 60, 180, .32); --z-font: var(--font-text-theme, "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif);
+  --g1: linear-gradient(135deg, #8b7cf6, #5b4bd8); --g2: linear-gradient(135deg, #60a5fa, #3b6fd8); --g3: linear-gradient(135deg, #4fd1a5, #1f9c74);
+  --g4: linear-gradient(135deg, #fbbf6a, #e08a1e); --g5: linear-gradient(135deg, #f49ac1, #c94f8a); --g6: linear-gradient(135deg, #5fd0e6, #2a93b8);
+  --t1: #efedff; --t2: #e6f0ff; --t3: #e3f7ef; --t4: #fff3e4; }
+html.zd .zh, html.zd .zb { --z-shadow-h: 0 18px 40px -14px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .07); --t1: #241f47; --t2: #1a2544; --t3: #16302a; --t4: #33261a; }
+.zh svg, .zb svg { color: inherit; }
+.zh :is(.zh-ti, .zh-fi, .zh-av) svg, .zb .zb-i svg { color: #fff; stroke: #fff; }
+.zb { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 18px 0 8px; font-family: var(--z-font); }
+.zb-c { display: flex; flex-direction: column; gap: 6px; padding: 22px; border-radius: 26px; background: var(--z-card); box-shadow: var(--z-shadow); color: var(--z-ink) !important; text-decoration: none !important; cursor: pointer; transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s; }
+.zb-c:hover { transform: translateY(-3px); box-shadow: var(--z-shadow-h); }
+.zb-i { width: 54px; height: 54px; border-radius: 18px; display: grid; place-items: center; color: #fff; margin-bottom: 14px; box-shadow: 0 6px 14px -8px rgba(60, 40, 160, .6); }
+.zb-c b { font-weight: 600; font-size: 16px; }
+.zb-c > span:last-child { font-size: 13px; color: var(--z-muted); }
+@media (max-width: 900px) { .zb { grid-template-columns: 1fr 1fr; gap: 10px; } .zb-c { padding: 16px; border-radius: 22px; } .zb-i { width: 44px; height: 44px; border-radius: 14px; margin-bottom: 8px; } }
