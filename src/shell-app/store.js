@@ -31,9 +31,8 @@
   });
   const all = store => new Promise(res => {
     if (!db) return res([]);
-    const out = []; const t = db.transaction(store, "readonly"); const c = t.objectStore(store).openCursor();
-    c.onsuccess = () => { const cur = c.result; if (cur) { out.push([cur.key, cur.value]); cur.continue(); } };
-    t.oncomplete = () => res(out); t.onerror = () => res(out);
+    const t = db.transaction(store, "readonly"), s = t.objectStore(store), k = s.getAllKeys(), v = s.getAll();
+    t.oncomplete = () => res(k.result.map((x, i) => [x, v.result[i]])); t.onerror = () => res([]);
   });
 
   // ---- this site shares its web address with other revision sites, so every key it keeps in localStorage is
@@ -44,15 +43,18 @@
     const NS = "astro:", SHARED = /^sb-orgchem-auth/, P = Storage.prototype, L = window.localStorage;
     const g = P.getItem, s = P.setItem, r = P.removeItem, k = P.key, c = P.clear;
     const lenDesc = Object.getOwnPropertyDescriptor(P, "length");
-    const mine = () => { const out = []; const n = lenDesc.get.call(L); for (let i = 0; i < n; i++) { const x = k.call(L, i); if (x && x.startsWith(NS)) out.push(x.slice(NS.length)); } return out; };
+    // the list of this site's keys is kept until one is added or removed: walking every key for each key(i) is slow
+    let list = null;
+    window.addEventListener("storage", () => { list = null; });
+    const mine = () => { if (list) return list; const out = []; const n = lenDesc.get.call(L); for (let i = 0; i < n; i++) { const x = k.call(L, i); if (x && x.startsWith(NS)) out.push(x.slice(NS.length)); } return list = out; };
     const ns = key => SHARED.test(String(key)) ? String(key) : NS + key;
     P.getItem = function (key) { return this === L ? g.call(this, ns(key)) : g.call(this, key); };
-    P.setItem = function (key, v) { return this === L ? s.call(this, ns(key), v) : s.call(this, key, v); };
-    P.removeItem = function (key) { return this === L ? r.call(this, ns(key)) : r.call(this, key); };
+    P.setItem = function (key, v) { if (this === L && list && g.call(L, ns(key)) === null) list = null; return this === L ? s.call(this, ns(key), v) : s.call(this, key, v); };
+    P.removeItem = function (key) { if (this === L) list = null; return this === L ? r.call(this, ns(key)) : r.call(this, key); };
     // carry over a sign-in made before the sign-in was shared
     try { const old = g.call(L, NS + "sb-astrophys-auth"); if (old && !g.call(L, "sb-orgchem-auth")) s.call(L, "sb-orgchem-auth", old); } catch (e) {}
     P.key = function (i) { return this === L ? (mine()[i] ?? null) : k.call(this, i); };
-    P.clear = function () { if (this !== L) return c.call(this); for (const x of mine()) r.call(this, NS + x); };
+    P.clear = function () { if (this !== L) return c.call(this); for (const x of mine()) r.call(this, NS + x); list = null; };
     Object.defineProperty(P, "length", { configurable: true, get() { return this === L ? mine().length : lenDesc.get.call(this); } });
   })();
   // ---- localStorage hook: every write by a tool is timestamped and mirrored to IndexedDB
@@ -76,9 +78,10 @@
     emit(ev) { for (const fn of listeners) { try { fn(ev); } catch (e) { console.error(e); } } },
     async init() {
       db = await openDB();
-      for (const [k, v] of await all("files")) mem.files.set(k, v);
-      for (const [k, v] of await all("kv")) mem.kv.set(k, v);
-      for (const [k, v] of await all("meta")) mem.meta.set(k, v);
+      const [f0, k0, m0] = await Promise.all([all("files"), all("kv"), all("meta")]);
+      for (const [k, v] of f0) mem.files.set(k, v);
+      for (const [k, v] of k0) mem.kv.set(k, v);
+      for (const [k, v] of m0) mem.meta.set(k, v);
       // restore anything localStorage lost (cleared site data, private mode) from the durable copy, and adopt
       // anything localStorage has that the durable copy lacks (first run, or written before this hook existed)
       hooking = false;
@@ -93,7 +96,7 @@
         }
       } catch (e) { console.warn(e); }
       hooking = true;
-      try { if (navigator.storage && navigator.storage.persist) this.persisted = await navigator.storage.persist(); } catch (e) {}
+      try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().then(p => { this.persisted = p; }, () => {}); } catch (e) {} // the browser may take its time, so don't wait
     },
     kvChanged(k, v) {
       const rec = { v, t: Date.now() };
